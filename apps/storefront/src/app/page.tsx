@@ -3,6 +3,7 @@
 import React, { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
+import { RotateCcw, ShieldCheck, Truck, Wallet } from 'lucide-react'
 import { categories, products, getProductsByCategory } from '@/lib/data'
 import ProductCard from '@/components/product-card'
 import Hero from '@/components/hero'
@@ -115,98 +116,60 @@ export default function HomePage() {
 
       {/* ── 2. Trust Bar ──────────────────────────────── */}
       <section className="bg-white border-b border-[#E3E1DA]">
-        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-7 flex flex-wrap gap-6 sm:gap-12 justify-between">
-          <div className="flex items-center gap-3.5 min-w-[220px] flex-1">
-            <span className="w-11 h-11 rounded-full bg-[#F5EAF8] flex items-center justify-center shrink-0">
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#5D0261"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M5 12l4 4 10-10" />
-              </svg>
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-8 py-6 sm:py-7 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+          <div className="flex items-center gap-3 rounded-xl border border-[#E3E1DA] bg-[#F9F8F5] p-3 sm:p-3.5">
+            <span className="w-10 h-10 rounded-full bg-[#F5EAF8] text-[#5D0261] flex items-center justify-center shrink-0">
+              <ShieldCheck size={20} strokeWidth={1.9} aria-hidden="true" />
             </span>
-            <div>
-              <div className="font-semibold text-[15px] text-[#0E1116]">Batch tested</div>
-              <div className="text-xs text-[#5B6470]">Public lab report for every batch</div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3.5 min-w-[220px] flex-1">
-            <span className="w-11 h-11 rounded-full bg-[#F5EAF8] flex items-center justify-center shrink-0">
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#5D0261"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M5 12l4 4 10-10" />
-              </svg>
-            </span>
-            <div>
-              <div className="font-semibold text-[15px] text-[#0E1116]">
-                Tracked USA &amp; Worldwide delivery
+            <div className="min-w-0">
+              <div className="font-semibold text-xs sm:text-[15px] text-[#0E1116] leading-tight">
+                Batch tested
               </div>
-              <div className="text-xs text-[#5B6470]">
-                USPS Priority $15 · UPS/FedEx Express $35
+              <div className="text-[11px] sm:text-xs text-[#5B6470] mt-0.5">
+                Public lab report for every batch
               </div>
             </div>
           </div>
 
-          <div className="flex items-center gap-3.5 min-w-[220px] flex-1">
-            <span className="w-11 h-11 rounded-full bg-[#F5EAF8] flex items-center justify-center shrink-0">
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#5D0261"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M5 12l4 4 10-10" />
-              </svg>
+          <div className="flex items-center gap-3 rounded-xl border border-[#E3E1DA] bg-[#F9F8F5] p-3 sm:p-3.5">
+            <span className="w-10 h-10 rounded-full bg-[#F5EAF8] text-[#5D0261] flex items-center justify-center shrink-0">
+              <Truck size={20} strokeWidth={1.9} aria-hidden="true" />
             </span>
-            <div>
-              <div className="font-semibold text-[15px] text-[#0E1116]">Flexible payment</div>
-              <div className="text-xs text-[#5B6470]">
-                Cash App, Zelle, Chime, Bank Transfer &amp; Crypto
+            <div className="min-w-0">
+              <div className="font-semibold text-xs sm:text-[15px] text-[#0E1116] leading-tight">
+                Tracked USA &amp; Worldwide
+              </div>
+              <div className="text-[11px] sm:text-xs text-[#5B6470] mt-0.5">
+                USPS $15 · Express $35
               </div>
             </div>
           </div>
 
-          <div className="flex items-center gap-3.5 min-w-[220px] flex-1">
-            <span className="w-11 h-11 rounded-full bg-[#F5EAF8] flex items-center justify-center shrink-0">
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#5D0261"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M5 12l4 4 10-10" />
-              </svg>
+          <div className="flex items-center gap-3 rounded-xl border border-[#E3E1DA] bg-[#F9F8F5] p-3 sm:p-3.5">
+            <span className="w-10 h-10 rounded-full bg-[#F5EAF8] text-[#5D0261] flex items-center justify-center shrink-0">
+              <Wallet size={20} strokeWidth={1.9} aria-hidden="true" />
             </span>
-            <div>
-              <div className="font-semibold text-[15px] text-[#0E1116]">30-day returns</div>
-              <div className="text-xs text-[#5B6470]">On unopened products</div>
+            <div className="min-w-0">
+              <div className="font-semibold text-xs sm:text-[15px] text-[#0E1116] leading-tight">
+                Flexible payment
+              </div>
+              <div className="text-[11px] sm:text-xs text-[#5B6470] mt-0.5">
+                Cash App, Zelle, Chime, Bank &amp; Crypto
+              </div>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-3 rounded-xl border border-[#E3E1DA] bg-[#F9F8F5] p-3 sm:p-3.5">
+            <span className="w-10 h-10 rounded-full bg-[#F5EAF8] text-[#5D0261] flex items-center justify-center shrink-0">
+              <RotateCcw size={20} strokeWidth={1.9} aria-hidden="true" />
+            </span>
+            <div className="min-w-0">
+              <div className="font-semibold text-xs sm:text-[15px] text-[#0E1116] leading-tight">
+                30-day returns
+              </div>
+              <div className="text-[11px] sm:text-xs text-[#5B6470] mt-0.5">
+                On unopened products
+              </div>
             </div>
           </div>
         </div>
@@ -226,7 +189,7 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5">
           {categories.map((c) => {
             const repImg = getProductsByCategory(c.slug).find((p) => Boolean(p.image))?.image
             const isPharmagrade = c.slug === 'pharmagrade'
@@ -234,14 +197,14 @@ export default function HomePage() {
               <Link
                 key={c.slug}
                 href={`/category/${c.slug}`}
-                className={`group rounded-xl p-5 flex flex-col gap-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md hover:border-accent ${
+                className={`group rounded-xl p-3.5 sm:p-5 flex flex-col gap-3 sm:gap-4 transition-all duration-200 hover:-translate-y-1 hover:shadow-md hover:border-accent ${
                   isPharmagrade
                     ? 'bg-[#0E1116] text-white border-2 border-[#19C3A6]/70 shadow-sm'
                     : 'bg-white border border-[#E3E1DA]'
                 }`}
               >
                 <div
-                  className={`rounded-lg h-40 flex items-center justify-center overflow-hidden p-3 relative ${
+                  className={`rounded-lg h-32 sm:h-40 flex items-center justify-center overflow-hidden p-3 relative ${
                     isPharmagrade ? 'bg-[#1A2029]' : 'bg-[#ECEAE4]'
                   }`}
                 >
@@ -327,7 +290,7 @@ export default function HomePage() {
         <h2 className="font-display font-bold text-xl sm:text-2xl uppercase tracking-[0.02em] text-[#0E1116]">
           Best sellers
         </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
           {bestSellers.map((p) => (
             <ProductCard key={p.id} product={p} />
           ))}

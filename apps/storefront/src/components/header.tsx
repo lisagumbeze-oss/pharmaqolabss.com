@@ -73,8 +73,8 @@ export default function Header() {
       </div>
 
       {/* Main Header */}
-      <header className="bg-white border-b border-[#E3E1DA]">
-        <div className="max-w-[1280px] w-full mx-auto px-4 sm:px-8 h-[76px] flex items-center justify-between gap-6 sm:gap-10">
+      <header className="bg-white/95 backdrop-blur-md border-b border-[#E3E1DA]">
+        <div className="max-w-[1280px] w-full mx-auto px-4 sm:px-8 h-[64px] sm:h-[76px] flex items-center justify-between gap-4 sm:gap-10">
           {/* Brand Logo */}
           <Link href="/" aria-label={brand.name} className="shrink-0 flex items-center">
             <Image

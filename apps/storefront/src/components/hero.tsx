@@ -1,9 +1,21 @@
 'use client'
 
-import React, { useState } from 'react'
+import React, { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowRight, CheckCircle2, Layers, ShieldCheck } from 'lucide-react'
+import {
+  ArrowRight,
+  Check,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  Layers,
+  Search,
+  ShieldCheck,
+  Truck,
+  Wallet,
+  X,
+} from 'lucide-react'
 import { categories, products } from '@/lib/data'
 import { useCart } from '@/context/cart-context'
 import {
@@ -13,10 +25,23 @@ import {
 } from '@/lib/wholesale'
 import { TubGraphic } from '@pharmaqo/ui'
 
+const QUICK_CATEGORY_SLUGS = [
+  'pharmagrade',
+  'injectable-steroids',
+  'oral-steroids',
+  'sarms',
+  'pct',
+  'testosterone',
+]
+
 export default function Hero() {
   const { addItem, wholesaleConfig } = useCart()
-  const featured = products.filter((p) => Boolean(p.image)).slice(0, 4)
+  const featured = useMemo(() => products.filter((p) => Boolean(p.image)).slice(0, 5), [])
   const [activeIndex, setActiveIndex] = useState(0)
+  const [addedId, setAddedId] = useState<string | null>(null)
+  const [query, setQuery] = useState('')
+  const [searchFocused, setSearchFocused] = useState(false)
+  const searchBoxRef = useRef<HTMLDivElement>(null)
 
   const activeProduct = featured[activeIndex] ?? products[0]
   const maxDiscount = wholesaleConfig.tiers.reduce((m, t) => Math.max(m, t.discountPercent), 0)
@@ -28,74 +53,239 @@ export default function Hero() {
     ? getProductFromPriceMinor(activeProduct, wholesaleConfig)
     : 0
 
+  const quickCategories = useMemo(
+    () =>
+      QUICK_CATEGORY_SLUGS.map((slug) => categories.find((c) => c.slug === slug)).filter(
+        (c): c is NonNullable<typeof c> => Boolean(c),
+      ),
+    [],
+  )
+
+  const searchResults = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    if (q.length < 2) return []
+    return products
+      .filter(
+        (p) =>
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.servingSize.toLowerCase().includes(q),
+      )
+      .slice(0, 5)
+  }, [query])
+
+  useEffect(() => {
+    const handleOutside = (e: MouseEvent) => {
+      if (searchBoxRef.current && !searchBoxRef.current.contains(e.target as Node)) {
+        setSearchFocused(false)
+      }
+    }
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setSearchFocused(false)
+      }
+    }
+    document.addEventListener('mousedown', handleOutside)
+    document.addEventListener('keydown', handleKey)
+    return () => {
+      document.removeEventListener('mousedown', handleOutside)
+      document.removeEventListener('keydown', handleKey)
+    }
+  }, [])
+
+  const handlePrev = () => {
+    if (featured.length === 0) return
+    setActiveIndex((prev) => (prev - 1 + featured.length) % featured.length)
+  }
+
+  const handleNext = () => {
+    if (featured.length === 0) return
+    setActiveIndex((prev) => (prev + 1) % featured.length)
+  }
+
+  const handleQuickAdd = () => {
+    if (!activeProduct) return
+    addItem({
+      id: activeProduct.id,
+      name: activeProduct.name,
+      price: activeProduct.price,
+      baseUnitPrice: activeProduct.price,
+      image: activeProduct.image,
+      variant: 'Standard',
+    })
+    setAddedId(activeProduct.id)
+    window.setTimeout(() => {
+      setAddedId((cur) => (cur === activeProduct.id ? null : cur))
+    }, 1500)
+  }
+
+  const showDropdown = searchFocused && query.trim().length >= 2
+
   return (
-    <section className="relative overflow-hidden bg-[#0E1116] text-[#F6F5F1] border-b border-[#2B3440]">
-      {/* Background Training Image */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-        <Image
-          src="/images/brand/gym-coaching.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[center_20%] opacity-60"
-        />
-      </div>
-
-      {/* Directional Protective Scrim (keeps background photo clearly visible while preserving text contrast) */}
+    <section className="relative overflow-hidden bg-gradient-to-b from-white via-[#F9F8F5] to-[#F6F5F1] text-[#0E1116] border-b border-[#E3E1DA]">
+      {/* Architectural light-canvas dot grid & soft ambient accents */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0E1116]/85 via-[#0E1116]/50 to-[#0E1116]/25"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(#5d026114_1px,transparent_1px)] [background-size:24px_24px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0E1116]/85 via-transparent to-[#0E1116]/20"
+        className="pointer-events-none absolute -top-32 -left-24 h-[420px] w-[420px] rounded-full bg-[#D98CE6]/20 blur-[110px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-28 right-0 h-[380px] w-[380px] rounded-full bg-[#19C3A6]/15 blur-[110px]"
       />
 
-      {/* Architectural ambient backdrop */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(#d98ce626_1px,transparent_1px)] [background-size:26px_26px] opacity-40"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-36 -left-32 h-[460px] w-[460px] rounded-full bg-[#690278]/35 blur-[120px]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 right-0 h-[420px] w-[420px] rounded-full bg-[#5D0261]/35 blur-[120px]"
-      />
-
-      <div className="relative z-10 max-w-[1280px] mx-auto px-6 sm:px-8 py-14 sm:py-20 lg:py-24 grid gap-12 lg:grid-cols-12 items-center">
-        {/* ── Left Column: Editorial Typography & Dual CTAs ── */}
-        <div className="lg:col-span-7 flex flex-col gap-6">
-          <div className="inline-flex w-fit items-center gap-2.5 rounded-full border border-accent-on-dark/35 bg-[#690278]/30 px-4 py-1.5 backdrop-blur-sm">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-on-dark opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-on-dark" />
+      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-8 py-8 sm:py-14 lg:py-16 grid gap-8 lg:gap-12 lg:grid-cols-12 items-center">
+        {/* ── Left Column: Light-Canvas Editorial + Instant Search + Mobile-First CTAs ── */}
+        <div className="lg:col-span-7 flex flex-col gap-5 sm:gap-6">
+          <div className="inline-flex w-fit items-center gap-2.5 rounded-full border border-[#E3E1DA] bg-white px-3.5 py-1.5 shadow-sm">
+            <span className="relative flex h-2 w-2 shrink-0">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#19C3A6] opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#19C3A6]" />
             </span>
-            <span className="font-display text-xs font-bold uppercase tracking-[0.16em] text-accent-on-dark">
-              Pharmaqo Labs USA · Direct Storefront
+            <span className="font-display text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#0E1116]">
+              USA Direct Fulfillment · Worldwide Shipping
             </span>
           </div>
 
-          <h1 className="font-display font-bold text-2xl sm:text-3xl lg:text-4xl leading-[0.96] tracking-[0.01em] uppercase text-white">
-            Pharmaqo Labs USA
-            <span className="block text-accent-on-dark">Pharmaceutical Precision.</span>
-            <span className="block text-[#F6F5F1]">Lab Verified.</span>
+          <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-[58px] leading-[0.95] tracking-tight uppercase text-[#0E1116]">
+            Pharmaceutical Grade.
+            <span className="block text-[#5D0261]">Lab Verified.</span>
+            <span className="block text-[#0E1116]">Shipped USA &amp; Worldwide.</span>
           </h1>
 
-          <p className="text-base sm:text-lg leading-relaxed text-[#C9CDD2] max-w-[540px]">
-            Browse {products.length} authentic formulations across {categories.length} categories —
-            from injectables and orals to SARMs, peptides, and PCT — with public batch checking and
-            automatic wholesale savings up to {maxDiscount}%.
+          <p className="text-sm sm:text-lg leading-relaxed text-[#3D4650] max-w-[560px]">
+            Shop {products.length} lab-tested Pharmaqo Labs formulations across {categories.length}{' '}
+            categories in USD — with public ISO/IEC 17025 batch reports and automatic wholesale
+            savings up to {maxDiscount}%.
           </p>
 
-          {/* Actions */}
-          <div className="flex flex-wrap items-center gap-3.5 pt-1">
+          {/* Instant Live Product Search */}
+          <div ref={searchBoxRef} className="relative max-w-[560px] w-full">
+            <div className="relative flex items-center">
+              <Search
+                size={18}
+                aria-hidden="true"
+                className="pointer-events-none absolute left-4 text-[#5B6470]"
+              />
+              <input
+                type="search"
+                value={query}
+                onFocus={() => setSearchFocused(true)}
+                onChange={(e) => {
+                  setQuery(e.target.value)
+                  setSearchFocused(true)
+                }}
+                placeholder="Search products, compounds, or categories (e.g. Anavar, Test)..."
+                aria-label="Search Pharmaqo products"
+                className="w-full h-12 sm:h-[52px] pl-11 pr-11 rounded-xl border border-[#D4D1C7] bg-white text-sm text-[#0E1116] placeholder:text-[#5B6470] shadow-sm focus:border-accent focus:outline-none"
+              />
+              {query.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setQuery('')}
+                  aria-label="Clear search"
+                  className="absolute right-2 w-8 h-8 rounded-lg flex items-center justify-center text-[#5B6470] hover:text-[#0E1116] hover:bg-[#F6F5F1]"
+                >
+                  <X size={16} />
+                </button>
+              )}
+            </div>
+
+            {showDropdown && (
+              <div
+                role="listbox"
+                aria-label="Search results"
+                className="absolute left-0 right-0 top-[calc(100%+8px)] z-30 rounded-xl border border-[#E3E1DA] bg-white shadow-xl overflow-hidden divide-y divide-[#F1EFE9]"
+              >
+                {searchResults.length > 0 ? (
+                  <>
+                    {searchResults.map((item) => (
+                      <Link
+                        key={item.id}
+                        href={`/product/${item.handle}`}
+                        onClick={() => setSearchFocused(false)}
+                        className="flex items-center gap-3 px-4 py-2.5 hover:bg-[#F9F8F5] transition-colors"
+                      >
+                        <div className="w-10 h-10 rounded-lg bg-[#F6F5F1] flex items-center justify-center shrink-0 p-1 overflow-hidden">
+                          {item.image ? (
+                            <Image
+                              src={item.image}
+                              alt=""
+                              width={36}
+                              height={36}
+                              className="max-h-full max-w-full w-auto h-auto object-contain"
+                            />
+                          ) : (
+                            <TubGraphic tubColor="#5D0261" size="sm" className="h-7" />
+                          )}
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="text-sm font-semibold text-[#0E1116] truncate">
+                            {item.name}
+                          </div>
+                          <div className="text-xs text-[#5B6470] truncate">{item.category}</div>
+                        </div>
+                        <span className="text-sm font-bold text-[#5D0261] shrink-0">
+                          {formatWholesalePrice(item.price, wholesaleConfig)}
+                        </span>
+                      </Link>
+                    ))}
+                    <Link
+                      href="/shop"
+                      onClick={() => setSearchFocused(false)}
+                      className="flex items-center justify-between px-4 py-2.5 bg-[#F9F8F5] text-xs font-display font-bold uppercase tracking-wider text-[#5D0261] hover:bg-[#F5EAF8] transition-colors"
+                    >
+                      <span>View all products in catalog</span>
+                      <ArrowRight size={14} />
+                    </Link>
+                  </>
+                ) : (
+                  <div className="px-4 py-3.5 text-xs text-[#5B6470] flex items-center justify-between gap-3">
+                    <span>No matching formulations for &ldquo;{query.trim()}&rdquo;.</span>
+                    <Link
+                      href="/shop"
+                      onClick={() => setSearchFocused(false)}
+                      className="font-semibold text-[#5D0261] underline shrink-0"
+                    >
+                      Browse all →
+                    </Link>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+
+          {/* 1-Tap Quick-Category Chips (horizontally scrollable on mobile) */}
+          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 -mx-1 px-1">
+            {quickCategories.map((cat) => {
+              const isPharmagrade = cat.slug === 'pharmagrade'
+              return (
+                <Link
+                  key={cat.slug}
+                  href={`/category/${cat.slug}`}
+                  className={`inline-flex items-center gap-1.5 min-h-[38px] px-3.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all shrink-0 ${
+                    isPharmagrade
+                      ? 'bg-[#0E1116] text-white border border-[#0E1116] hover:bg-[#5D0261] hover:border-[#5D0261]'
+                      : 'bg-white text-[#0E1116] border border-[#E3E1DA] hover:border-[#5D0261] hover:text-[#5D0261]'
+                  }`}
+                >
+                  {isPharmagrade && (
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#19C3A6]" aria-hidden="true" />
+                  )}
+                  {cat.name}
+                </Link>
+              )
+            })}
+          </div>
+
+          {/* Mobile-First CTAs */}
+          <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-3 pt-1">
             <Link
               href="/shop"
-              className="group inline-flex items-center justify-center gap-2.5 min-h-[54px] px-7 bg-accent text-white font-display font-bold text-sm uppercase tracking-wider rounded-lg hover:bg-accent-bright transition-all shadow-[0_8px_24px_rgba(93,2,97,0.45)] border border-accent-on-dark/25"
+              className="group inline-flex items-center justify-center gap-2.5 min-h-[52px] px-7 bg-[#5D0261] text-white font-display font-bold text-sm uppercase tracking-wider rounded-xl hover:bg-[#47014A] transition-all shadow-[0_8px_22px_rgba(93,2,97,0.28)]"
             >
               Shop All Products
               <ArrowRight
@@ -107,89 +297,93 @@ export default function Hero() {
             {wholesaleConfig.enabled && (
               <Link
                 href="/wholesale"
-                className="inline-flex items-center justify-center gap-2 min-h-[54px] px-7 border border-[#3A4452] bg-white/5 text-[#F6F5F1] font-display font-bold text-sm uppercase tracking-wider rounded-lg hover:border-accent-on-dark hover:bg-white/10 transition-all backdrop-blur-sm"
+                className="inline-flex items-center justify-center gap-2 min-h-[52px] px-7 border-[1.5px] border-[#0E1116] bg-white text-[#0E1116] font-display font-bold text-sm uppercase tracking-wider rounded-xl hover:bg-[#0E1116] hover:text-white transition-all"
               >
-                <Layers size={16} className="text-accent-on-dark" />
+                <Layers size={16} />
                 Wholesale Bulk (−{maxDiscount}%)
               </Link>
             )}
 
             <Link
               href="/lab-test"
-              className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-xs font-semibold uppercase tracking-wider text-[#9CA3AF] hover:text-accent-on-dark transition-colors"
+              className="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] px-2 text-xs font-semibold uppercase tracking-wider text-[#3D4650] hover:text-[#5D0261] transition-colors"
             >
-              <ShieldCheck size={15} className="text-accent-on-dark" />
-              Lab Tests
+              <ShieldCheck size={16} className="text-[#5D0261]" />
+              Verify Lab Reports
             </Link>
-          </div>
-
-          {/* Live Catalog Metric Bar */}
-          <div className="grid grid-cols-3 gap-4 border-t border-[#2B3440] pt-6 mt-2 max-w-[520px]">
-            <div>
-              <div className="font-display font-bold text-2xl sm:text-3xl text-white">
-                {products.length}
-              </div>
-              <div className="text-xs text-[#9CA3AF]">Pharmaqo SKUs</div>
-            </div>
-            <div>
-              <div className="font-display font-bold text-2xl sm:text-3xl text-accent-on-dark">
-                Up to {maxDiscount}%
-              </div>
-              <div className="text-xs text-[#9CA3AF]">Bulk Tier Off ({wholesaleConfig.moq}+)</div>
-            </div>
-            <div>
-              <div className="font-display font-bold text-2xl sm:text-3xl text-white">
-                USA &amp; Global
-              </div>
-              <div className="text-xs text-[#9CA3AF]">Tracked Courier</div>
-            </div>
           </div>
         </div>
 
-        {/* ── Right Column: Interactive Bento Product Spotlight ── */}
+        {/* ── Right Column: Dark-Ink Bento Product Spotlight + 2-Tile Feature Strip ── */}
         {activeProduct && (
           <div className="lg:col-span-5 flex flex-col gap-3">
-            {/* Spotlight Card */}
-            <div className="relative rounded-2xl border border-[#2B3440] bg-gradient-to-b from-[#1A2029] to-[#13171F] p-5 sm:p-6 shadow-2xl">
-              {/* Top Meta Badges */}
+            {/* Dark-Ink Spotlight Card */}
+            <div className="relative rounded-2xl border border-[#2B3440] bg-[#0E1116] text-[#F6F5F1] p-5 sm:p-6 shadow-xl">
+              {/* Header Row: Badges + Prev/Next Controls */}
               <div className="flex items-center justify-between gap-2 mb-4">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0E1116] border border-[#2B3440] px-3 py-1 text-[11px] font-semibold text-[#F6F5F1]">
-                  <CheckCircle2 size={13} className="text-accent-on-dark" />
-                  {activeProduct.category}
-                </span>
-                <span className="rounded-full bg-[#690278]/35 border border-accent-on-dark/35 px-3 py-1 text-[11px] font-bold text-accent-on-dark">
-                  {wholesaleConfig.moq}+ Bulk:{' '}
-                  {bulkSample
-                    ? formatWholesalePrice(bulkSample.unitPriceMinor, wholesaleConfig)
-                    : ''}
-                </span>
+                <div className="flex items-center gap-2 min-w-0 flex-wrap">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1A2029] border border-[#2B3440] px-2.5 py-1 text-[11px] font-semibold text-[#F6F5F1] truncate max-w-[160px]">
+                    <CheckCircle2 size={12} className="text-[#D98CE6] shrink-0" />
+                    <span className="truncate">{activeProduct.category}</span>
+                  </span>
+                  <span className="inline-flex items-center rounded-full bg-[#19C3A6]/15 border border-[#19C3A6]/40 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#19C3A6]">
+                    ISO 17025 Verified
+                  </span>
+                </div>
+
+                {featured.length > 1 && (
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    <button
+                      type="button"
+                      onClick={handlePrev}
+                      aria-label="Previous featured product"
+                      className="w-9 h-9 rounded-full border border-[#2B3440] bg-[#1A2029] flex items-center justify-center text-[#F6F5F1] hover:border-[#D98CE6] hover:text-[#D98CE6] transition-colors"
+                    >
+                      <ChevronLeft size={16} />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleNext}
+                      aria-label="Next featured product"
+                      className="w-9 h-9 rounded-full border border-[#2B3440] bg-[#1A2029] flex items-center justify-center text-[#F6F5F1] hover:border-[#D98CE6] hover:text-[#D98CE6] transition-colors"
+                    >
+                      <ChevronRight size={16} />
+                    </button>
+                  </div>
+                )}
               </div>
 
-              {/* Product Visual Frame */}
+              {/* Crisp Light Product Stage */}
               <Link
                 href={`/product/${activeProduct.handle}`}
-                className="group relative flex h-64 sm:h-72 w-full items-center justify-center rounded-xl bg-[#F6F5F1] p-6 overflow-hidden"
+                className="group relative flex h-56 sm:h-64 w-full items-center justify-center rounded-xl bg-white p-5 overflow-hidden"
               >
+                {bulkSample && (
+                  <span className="absolute top-3 right-3 z-10 rounded-full bg-[#F5EAF8] border border-[#5D0261]/25 px-3 py-1 text-[11px] font-bold text-[#5D0261]">
+                    {wholesaleConfig.moq}+ Bulk:{' '}
+                    {formatWholesalePrice(bulkSample.unitPriceMinor, wholesaleConfig)}
+                  </span>
+                )}
                 {activeProduct.image ? (
                   <Image
                     src={activeProduct.image}
                     alt={activeProduct.name}
-                    width={280}
-                    height={260}
+                    width={260}
+                    height={240}
                     priority
                     className="max-h-full max-w-full w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-105"
                   />
                 ) : (
-                  <TubGraphic tubColor="#5D0261" size="xl" className="h-48" />
+                  <TubGraphic tubColor="#5D0261" size="xl" className="h-44" />
                 )}
               </Link>
 
               {/* Details & Instant Actions */}
-              <div className="mt-5 flex flex-col gap-3">
+              <div className="mt-4 flex flex-col gap-3">
                 <div>
                   <Link
                     href={`/product/${activeProduct.handle}`}
-                    className="font-display font-bold text-lg sm:text-xl uppercase tracking-wide text-white hover:text-accent-on-dark transition-colors line-clamp-1"
+                    className="font-display font-bold text-lg sm:text-xl uppercase tracking-wide text-white hover:text-[#D98CE6] transition-colors line-clamp-1"
                   >
                     {activeProduct.name}
                   </Link>
@@ -198,12 +392,12 @@ export default function Hero() {
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between gap-3 pt-2 border-t border-[#2B3440]">
+                <div className="flex items-center justify-between gap-3 pt-3 border-t border-[#2B3440]">
                   <div>
                     <div className="text-xl font-bold text-white">
                       {formatWholesalePrice(activeProduct.price, wholesaleConfig)}
                     </div>
-                    <div className="text-[11px] text-accent-on-dark font-medium">
+                    <div className="text-[11px] text-[#D98CE6] font-medium">
                       From {formatWholesalePrice(lowestBulkMinor, wholesaleConfig)} at 100+
                     </div>
                   </div>
@@ -211,66 +405,87 @@ export default function Hero() {
                   <div className="flex items-center gap-2">
                     <Link
                       href={`/product/${activeProduct.handle}`}
-                      className="inline-flex items-center justify-center min-h-[44px] px-4 rounded-lg border border-[#3A4452] text-xs font-display font-bold uppercase tracking-wider text-[#F6F5F1] hover:border-accent-on-dark transition-colors"
+                      className="inline-flex items-center justify-center min-h-[44px] px-4 rounded-lg border border-[#3A4452] text-xs font-display font-bold uppercase tracking-wider text-[#F6F5F1] hover:border-[#D98CE6] transition-colors"
                     >
                       Specs
                     </Link>
                     <button
                       type="button"
-                      onClick={() =>
-                        addItem({
-                          id: activeProduct.id,
-                          name: activeProduct.name,
-                          price: activeProduct.price,
-                          baseUnitPrice: activeProduct.price,
-                          image: activeProduct.image,
-                          variant: 'Standard',
-                        })
-                      }
-                      className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-lg bg-accent text-white font-display font-bold text-xs uppercase tracking-wider hover:bg-accent-bright transition-colors"
+                      onClick={handleQuickAdd}
+                      className={`inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 rounded-lg font-display font-bold text-xs uppercase tracking-wider transition-colors ${
+                        addedId === activeProduct.id
+                          ? 'bg-[#19C3A6] text-[#0E1116]'
+                          : 'bg-[#5D0261] text-white hover:bg-[#690278]'
+                      }`}
                     >
-                      Add
+                      {addedId === activeProduct.id ? (
+                        <>
+                          Added <Check size={14} />
+                        </>
+                      ) : (
+                        'Add'
+                      )}
                     </button>
                   </div>
                 </div>
               </div>
+
+              {/* Compact Indicator Strip */}
+              {featured.length > 1 && (
+                <div
+                  className="mt-4 flex items-center justify-center gap-1.5"
+                  role="tablist"
+                  aria-label="Featured products"
+                >
+                  {featured.map((item, idx) => {
+                    const isSelected = idx === activeIndex
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        role="tab"
+                        aria-selected={isSelected}
+                        aria-label={`Spotlight ${item.name}`}
+                        onClick={() => setActiveIndex(idx)}
+                        className={`h-2 rounded-full transition-all ${
+                          isSelected ? 'w-6 bg-[#D98CE6]' : 'w-2 bg-[#3A4452] hover:bg-[#5B6470]'
+                        }`}
+                      />
+                    )
+                  })}
+                </div>
+              )}
             </div>
 
-            {/* Interactive Switcher Strip */}
-            <div className="grid grid-cols-4 gap-2.5" role="tablist" aria-label="Featured products">
-              {featured.map((item, idx) => {
-                const isSelected = idx === activeIndex
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={isSelected}
-                    aria-label={`Spotlight ${item.name}`}
-                    onClick={() => setActiveIndex(idx)}
-                    className={`group rounded-xl p-2 flex flex-col items-center gap-1.5 border transition-all min-h-[76px] ${
-                      isSelected
-                        ? 'border-accent-on-dark bg-[#1A2029] shadow-[0_0_0_1px_#D98CE6]'
-                        : 'border-[#2B3440] bg-[#13171F] hover:border-[#5B6470]'
-                    }`}
-                  >
-                    <div className="h-11 w-full rounded-md bg-white/95 flex items-center justify-center p-1 overflow-hidden">
-                      {item.image && (
-                        <Image
-                          src={item.image}
-                          alt=""
-                          width={44}
-                          height={44}
-                          className="max-h-full max-w-full w-auto h-auto object-contain"
-                        />
-                      )}
-                    </div>
-                    <span className="text-[10px] font-semibold text-[#C9CDD2] line-clamp-1 w-full text-center">
-                      {item.name}
-                    </span>
-                  </button>
-                )
-              })}
+            {/* 2-Tile Bento Feature Strip */}
+            <div className="grid grid-cols-2 gap-3">
+              <div className="rounded-xl border border-[#E3E1DA] bg-white p-3.5 sm:p-4 shadow-sm flex items-start gap-2.5">
+                <span className="w-8 h-8 rounded-lg bg-[#F5EAF8] text-[#5D0261] flex items-center justify-center shrink-0">
+                  <Wallet size={16} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <div className="font-display font-bold text-xs sm:text-sm uppercase text-[#0E1116]">
+                    Crypto 5% Off
+                  </div>
+                  <p className="text-[11px] leading-snug text-[#5B6470] mt-0.5">
+                    Under $100: Crypto · $100+: Cash App, Zelle, Chime, Bank
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-[#5D0261]/20 bg-[#F5EAF8] p-3.5 sm:p-4 shadow-sm flex items-start gap-2.5">
+                <span className="w-8 h-8 rounded-lg bg-[#5D0261] text-white flex items-center justify-center shrink-0">
+                  <Truck size={16} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <div className="font-display font-bold text-xs sm:text-sm uppercase text-[#0E1116]">
+                    Fast USA Dispatch
+                  </div>
+                  <p className="text-[11px] leading-snug text-[#3D4650] mt-0.5">
+                    USPS $15 · Express $35 · Worldwide
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         )}

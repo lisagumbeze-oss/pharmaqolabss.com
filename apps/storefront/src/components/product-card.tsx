@@ -64,16 +64,16 @@ export default function ProductCard({ product, showFromTierPrice = false }: Prod
   }
 
   return (
-    <article className="bg-white border border-[#E3E1DA] rounded-xl p-4 flex flex-col gap-3 shadow-sm hover:border-accent transition-all duration-200">
+    <article className="bg-white border border-[#E3E1DA] rounded-xl p-3.5 sm:p-4 flex flex-col gap-2.5 sm:gap-3 shadow-sm hover:border-accent transition-all duration-200">
       <Link
         href={`/product/${product.handle || product.id}`}
-        className="relative bg-[#ECEAE4] rounded-lg h-56 sm:h-64 flex items-center justify-center overflow-hidden group p-3"
+        className="relative bg-[#ECEAE4] rounded-lg h-44 sm:h-60 flex items-center justify-center overflow-hidden group p-2.5 sm:p-3"
       >
-        <span className="absolute top-3 left-3 bg-[#0E1116] text-[#F6F5F1] text-[11px] font-semibold px-2.5 py-0.5 rounded-full z-10">
+        <span className="absolute top-2 left-2 sm:top-3 sm:left-3 bg-[#0E1116] text-[#F6F5F1] text-[10px] sm:text-[11px] font-semibold px-2 sm:px-2.5 py-0.5 rounded-full z-10">
           Lab tested
         </span>
         {eligible && bestDiscount > 0 && (
-          <span className="absolute top-3 right-3 bg-[#F5EAF8] text-[#5D0261] border border-[#5D0261]/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full z-10">
+          <span className="hidden sm:inline-flex absolute top-3 right-3 bg-[#F5EAF8] text-[#5D0261] border border-[#5D0261]/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full z-10">
             Buy {wholesaleConfig.moq}+ · Save {bestDiscount}%
           </span>
         )}
@@ -156,13 +156,13 @@ export default function ProductCard({ product, showFromTierPrice = false }: Prod
       </div>
 
       {/* Quick quantity stepper + Add CTA */}
-      <div className="flex items-center gap-2 mt-auto">
-        <div className="flex items-center border border-[#CFCDC5] rounded-md h-11 bg-white">
+      <div className="flex items-center gap-1.5 sm:gap-2 mt-auto">
+        <div className="flex items-center border border-[#CFCDC5] rounded-md h-10 sm:h-11 bg-white">
           <button
             type="button"
             onClick={() => setQty((prev) => Math.max(1, prev - 1))}
             aria-label={`Decrease quantity for ${product.name}`}
-            className="w-9 h-full flex items-center justify-center text-sm font-bold text-[#0E1116] hover:bg-paper"
+            className="w-7 sm:w-9 h-full flex items-center justify-center text-sm font-bold text-[#0E1116] hover:bg-paper"
           >
             −
           </button>
@@ -174,13 +174,13 @@ export default function ProductCard({ product, showFromTierPrice = false }: Prod
             aria-label={`Quantity for ${product.name}`}
             value={qty}
             onChange={(e) => handleQtyChange(e.target.value)}
-            className="w-11 h-full text-center text-xs font-bold text-[#0E1116] focus:outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+            className="w-8 sm:w-11 h-full text-center text-xs font-bold text-[#0E1116] focus:outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
           />
           <button
             type="button"
             onClick={() => setQty((prev) => prev + 1)}
             aria-label={`Increase quantity for ${product.name}`}
-            className="w-9 h-full flex items-center justify-center text-sm font-bold text-[#0E1116] hover:bg-paper"
+            className="w-7 sm:w-9 h-full flex items-center justify-center text-sm font-bold text-[#0E1116] hover:bg-paper"
           >
             +
           </button>
@@ -201,7 +201,7 @@ export default function ProductCard({ product, showFromTierPrice = false }: Prod
               variant: 'Standard',
             })
           }}
-          className="flex-1 inline-flex items-center justify-center h-11 px-3 bg-accent text-white font-display font-bold text-xs uppercase tracking-wider rounded-md hover:bg-accent-hover transition-colors"
+          className="flex-1 inline-flex items-center justify-center h-10 sm:h-11 px-2 sm:px-3 bg-accent text-white font-display font-bold text-xs uppercase tracking-wider rounded-md hover:bg-accent-hover transition-colors"
         >
           Add{qty > 1 ? ` (${qty})` : ''}
         </button>
