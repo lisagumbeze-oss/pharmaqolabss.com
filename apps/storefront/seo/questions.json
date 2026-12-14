@@ -1,10 +1,10 @@
 {
   "updatedAt": "2026-12-10T06:15:00Z",
-  "notes": "Single source of truth for Question SEO on pharmaqo.co.uk. Every 'ready' question traces to a verified fact in seo/facts.json or src/lib/pharmaqo_catalog.json. Questions marked 'needs-fact' are parked until verified details are added to seo/facts.json. Run `pnpm --filter storefront questions:build` to regenerate seo/question-plan.json.",
+  "notes": "Single source of truth for Question SEO on pharmaqolabss.com. Every 'ready' question traces to a verified fact in seo/facts.json or src/lib/pharmaqo_catalog.json. Questions marked 'needs-fact' are parked until verified details are added to seo/facts.json. Run `pnpm --filter storefront questions:build` to regenerate seo/question-plan.json.",
   "questions": [
     {
       "id": "q-0001",
-      "question": "How do I order {product} online in the UK?",
+      "question": "How do I order {product} online in the USA?",
       "type": "how",
       "intent": "transactional",
       "priority": 1,
@@ -16,7 +16,7 @@
     },
     {
       "id": "q-0002",
-      "question": "Where to buy {product} in the UK and Europe?",
+      "question": "Where to buy {product} in the USA, UK, and Europe?",
       "type": "where",
       "intent": "transactional",
       "priority": 1,
@@ -34,7 +34,7 @@
       "priority": 1,
       "appliesTo": ["product"],
       "needs": ["catalog.product.price", "wholesale.tiers"],
-      "answerSource": "catalog.product.price_gbp + facts.wholesale.tiers",
+      "answerSource": "catalog.product.price_usd + facts.wholesale.tiers",
       "status": "ready",
       "source": "template"
     },
@@ -88,7 +88,7 @@
     },
     {
       "id": "q-0008",
-      "question": "How long does delivery take for {product} in the UK and EU?",
+      "question": "How long does delivery take for {product} in the USA and worldwide?",
       "type": "how",
       "intent": "transactional",
       "priority": 1,
@@ -106,7 +106,7 @@
       "priority": 1,
       "appliesTo": ["product"],
       "needs": ["wholesale.minOrder", "wholesale.tiers", "wholesale.customQuoteThreshold"],
-      "answerSource": "facts.wholesale + catalog.product.price_gbp",
+      "answerSource": "facts.wholesale + catalog.product.price_usd",
       "status": "ready",
       "source": "template"
     },
@@ -160,7 +160,7 @@
     },
     {
       "id": "q-0014",
-      "question": "Does {brand} ship {product} internationally outside the UK?",
+      "question": "Does {brand} ship {product} internationally outside the USA (UK, Europe & worldwide)?",
       "type": "does",
       "intent": "transactional",
       "priority": 2,
@@ -196,7 +196,7 @@
     },
     {
       "id": "q-0017",
-      "question": "Where can I buy authentic {brand} {category} in the UK?",
+      "question": "Where can I buy authentic {brand} {category} in the USA?",
       "type": "where",
       "intent": "transactional",
       "priority": 1,
@@ -280,7 +280,7 @@
     },
     {
       "id": "q-0024",
-      "question": "How do I filter, compare and order products in the {brand} UK shop?",
+      "question": "How do I filter, compare and order products in the {brand} USA shop?",
       "type": "how",
       "intent": "informational",
       "priority": 1,
@@ -352,7 +352,7 @@
     },
     {
       "id": "q-0030",
-      "question": "Why choose {brand} for UK and EU lab-tested formulations?",
+      "question": "Why choose {brand} for USA and worldwide lab-tested formulations?",
       "type": "why",
       "intent": "commercial",
       "priority": 2,
@@ -400,7 +400,7 @@
     },
     {
       "id": "q-0034",
-      "question": "How much is UK, EU and worldwide shipping from {brand}?",
+      "question": "How much is USA, UK, Europe and worldwide shipping from {brand}?",
       "type": "how",
       "intent": "transactional",
       "priority": 1,
@@ -412,7 +412,7 @@
     },
     {
       "id": "q-0035",
-      "question": "When is the same-day dispatch cut-off time for UK orders?",
+      "question": "When is the same-day dispatch cut-off time for USA orders?",
       "type": "when",
       "intent": "transactional",
       "priority": 1,
@@ -424,7 +424,7 @@
     },
     {
       "id": "q-0036",
-      "question": "Where does {brand} deliver outside the United Kingdom?",
+      "question": "Where does {brand} deliver outside the United States (UK, Europe & worldwide)?",
       "type": "where",
       "intent": "transactional",
       "priority": 1,
@@ -448,7 +448,7 @@
     },
     {
       "id": "q-0038",
-      "question": "Which courier services are used for UK and European parcels?",
+      "question": "Which courier services are used for USA, UK, and European parcels?",
       "type": "which",
       "intent": "informational",
       "priority": 2,
@@ -472,7 +472,7 @@
     },
     {
       "id": "q-0040",
-      "question": "Can I place an order or request bank transfer details via WhatsApp?",
+      "question": "Can I place an order or request Cash App, Zelle, Chime, or bank transfer details via WhatsApp?",
       "type": "can",
       "intent": "transactional",
       "priority": 1,
@@ -508,7 +508,7 @@
     },
     {
       "id": "q-0043",
-      "question": "Where can I track my Royal Mail, DPD or DHL parcel after dispatch?",
+      "question": "Where can I track my USPS, UPS, FedEx or DHL parcel after dispatch?",
       "type": "where",
       "intent": "informational",
       "priority": 2,
@@ -520,7 +520,7 @@
     },
     {
       "id": "q-0044",
-      "question": "When is {brand} customer support open (UK working hours)?",
+      "question": "When is {brand} customer support open (USA EST working hours)?",
       "type": "when",
       "intent": "informational",
       "priority": 3,
@@ -556,7 +556,7 @@
     },
     {
       "id": "q-0047",
-      "question": "Where can I pick up my order in person in London?",
+      "question": "Where can I pick up my order in person in the USA?",
       "type": "where",
       "intent": "informational",
       "priority": 3,
@@ -580,7 +580,7 @@
     },
     {
       "id": "q-0049",
-      "question": "Is there a free shipping threshold on UK or EU orders?",
+      "question": "Is there a free shipping threshold on USA or international orders?",
       "type": "is",
       "intent": "transactional",
       "priority": 2,
@@ -604,7 +604,7 @@
     },
     {
       "id": "q-0051",
-      "question": "Where do I download my VAT invoice or order receipt?",
+      "question": "Where do I download my pro-forma invoice or order receipt?",
       "type": "where",
       "intent": "informational",
       "priority": 3,

@@ -4,15 +4,15 @@
   "postsPerWeek": 3,
   "publishDays": ["Monday", "Wednesday", "Friday"],
   "publishTime": "09:00",
-  "timezone": "Europe/London",
+  "timezone": "America/New_York",
   "generateLeadDays": 2,
   "minWords": 1200,
   "maxWords": 2000,
-  "languages": ["en-GB"],
+  "languages": ["en-US"],
   "author": {
     "name": "Pharmaqo Editorial Team",
-    "role": "UK Quality & Formulation Desk",
-    "bio": "UK-based catalog, laboratory verification, and fulfillment editorial desk for Pharmaqo Supplements Ltd (London, UK).",
+    "role": "USA Quality & Formulation Desk",
+    "bio": "USA-based catalog, laboratory verification, and fulfillment editorial desk for Pharmaqo Labs USA LLC (Wilmington, DE, USA).",
     "url": "/about"
   },
   "aiAssistedDisclosure": true,
@@ -39,6 +39,6 @@
     "maxSimilarityScore": 0.72
   },
   "notifications": {
-    "email": "info@pharmaqo.co.uk"
+    "email": "info@pharmaqolabss.com"
   }
 }

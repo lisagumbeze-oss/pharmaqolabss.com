@@ -32,8 +32,8 @@ function slugify(raw) {
     .replace(/(^-|-$)/g, '')
 }
 
-function formatGbp(pence) {
-  return `£${(Number(pence || 0) / 100).toFixed(2)}`
+function formatUsd(cents) {
+  return `$${(Number(cents || 0) / 100).toFixed(2)}`
 }
 
 function countWords(text) {
@@ -72,9 +72,9 @@ function buildProductQuickAnswer(prod, index, facts) {
   const name = prod.name
   const catName = prod.categoryName
   const catPath = `/category/${prod.categorySlug}`
-  const priceStr = formatGbp(prod.priceGbp)
-  const bulk10Price = formatGbp(Math.round(prod.priceGbp * 0.95))
-  const bulk100Price = formatGbp(Math.round(prod.priceGbp * 0.85))
+  const priceStr = formatUsd(prod.priceUsd)
+  const bulk10Price = formatUsd(Math.round(prod.priceUsd * 0.95))
+  const bulk100Price = formatUsd(Math.round(prod.priceUsd * 0.85))
 
   const active = getSpec(prod.specs, /active ingredient|compound/i)
   const form = getSpec(prod.specs, /^form$|type|packaging/i)
@@ -98,12 +98,12 @@ function buildProductQuickAnswer(prod, index, facts) {
   const specClause =
     detailParts.length > 0
       ? `Its profile lists ${detailParts.slice(0, 1).join(', ')}.`
-      : `Stocked in the ${catName} range for UK and EU dispatch.`
+      : `Stocked in the ${catName} range for USA domestic, UK, European, and worldwide dispatch.`
 
-  // Rotate natural question & sentence phrasing deterministically to keep all 96 products distinct
+  // Rotate natural question & sentence phrasing deterministically to keep all products distinct
   const variant = index % 4
   const questions = [
-    `What is ${name} and how do I order it in the UK?`,
+    `What is ${name} and how do I order it in the USA?`,
     `Where can I buy ${name} by ${facts.brand.brandLine} online?`,
     `What are the key details and bulk pricing for ${name}?`,
     `How is ${name} supplied and shipped from ${facts.brand.domain}?`,
@@ -115,16 +115,16 @@ function buildProductQuickAnswer(prod, index, facts) {
 
   if (variant === 0) {
     link = { href: '/lab-test', anchor: 'Pharmaqo lab test results' }
-    answer = `${name} is a ${facts.brand.brandLine} ${catName.toLowerCase()} product priced at ${priceStr} per unit on ${facts.brand.domain}. ${specClause} Orders of 10+ units drop to ${bulk10Price} each with tracked UK Royal Mail and DPD delivery. Review specifications below or check ${link.anchor} before ordering.`
+    answer = `${name} is a ${facts.brand.brandLine} ${catName.toLowerCase()} product priced at ${priceStr} per unit on ${facts.brand.domain}. ${specClause} Orders of 10+ units drop to ${bulk10Price} each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check ${link.anchor} before ordering.`
   } else if (variant === 1) {
     link = { href: catPath, anchor: `${catName} catalog` }
-    answer = `${name} is stocked on ${facts.brand.domain} for UK, European, and worldwide tracked delivery at ${priceStr} per unit. ${specClause} Automatic bulk tiers reduce pricing to ${bulk100Price} at 100 units, with 5% off via Cryptocurrency. Compare options in the ${link.anchor} below.`
+    answer = `${name} is stocked on ${facts.brand.domain} for USA, UK, European, and worldwide tracked delivery at ${priceStr} per unit. ${specClause} Automatic bulk tiers reduce pricing to ${bulk100Price} at 100 units, with 5% off via Cryptocurrency. Compare options in the ${link.anchor} below.`
   } else if (variant === 2) {
     link = { href: '/wholesale', anchor: 'wholesale bulk tier pricing' }
-    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in the ${catName} range, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Bank Transfer or Cryptocurrency (5% off). Explore ${link.anchor} or review full product specs below.`
+    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in the ${catName} range, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore ${link.anchor} or review product specs below.`
   } else {
-    link = { href: '/shipping', anchor: 'UK and EU shipping rates' }
-    answer = `${facts.brand.domain} supplies ${name} in the ${catName} category at ${priceStr} per unit, dispatched same working day for UK orders before 2 pm. ${specClause} Independent third-party testing covers purity and potency. Review ${link.anchor} and 30-day unopened return terms before checkout.`
+    link = { href: '/shipping', anchor: 'USA and worldwide shipping rates' }
+    answer = `${facts.brand.domain} supplies ${name} in the ${catName} category at ${priceStr} per unit, dispatched same business day for USA orders before 2 pm EST. ${specClause} Independent third-party testing covers purity and potency. Review ${link.anchor} and 30-day unopened return terms before checkout.`
   }
 
   return {
@@ -169,7 +169,7 @@ function main() {
     }
   }
 
-  const nowDate = '2026-12-10'
+  const nowDate = '2026-12-14'
   const entries = {}
 
   function addDone(url, templateType, data) {
@@ -213,18 +213,18 @@ function main() {
   // 1. Static qualifying pages (10 pages)
   addDone('/', 'home', {
     id: 'qa-home',
-    question: 'What is Pharmaqo Labs UK and what does pharmaqo.co.uk offer?',
+    question: 'What is Pharmaqo Labs USA and what does pharmaqolabss.com offer?',
     answer:
-      'Pharmaqo (pharmaqo.co.uk) is the UK storefront operated by Pharmaqo Supplements Ltd, supplying 96 lab-tested Pharmaqo Labs formulations across 10 categories with automatic 5% to 15% bulk discounts from 10 units and tracked UK, European, and worldwide shipping. Browse the Pharmaqo UK shop or check published batch reports below.',
-    link: { href: '/shop', anchor: 'Pharmaqo UK shop' },
+      'Pharmaqo (pharmaqolabss.com) is the USA-based storefront operated by Pharmaqo Labs USA LLC, supplying 101 lab-tested Pharmaqo Labs formulations across 11 categories in USD with automatic 5% to 15% bulk discounts from 10 units and tracked USA, UK, European, and worldwide shipping. Browse the Pharmaqo USA shop or check published batch reports below.',
+    link: { href: '/shop', anchor: 'Pharmaqo USA shop' },
     source: 'seo/facts.json',
   })
 
   addDone('/shop', 'shop', {
     id: 'qa-shop',
-    question: 'What products can I buy in the Pharmaqo UK online shop?',
+    question: 'What products can I buy in the Pharmaqo USA online shop?',
     answer:
-      'The Pharmaqo UK shop stocks all 96 Pharmaqo Labs formulations across 10 categories, including injectables, oral tablets, SARMs, PCT, testosterone, and bundle deals. Automatic bulk pricing saves 5% at 10 units, 10% at 50 units, and 15% at 100 units, plus 5% off with Cryptocurrency. Compare categories or open the bulk order builder.',
+      'The Pharmaqo USA shop stocks all 101 Pharmaqo Labs formulations across 11 categories, including injectables, oral tablets, SARMs, PCT, testosterone, and bundle deals. Automatic bulk pricing saves 5% at 10 units, 10% at 50 units, and 15% at 100 units, plus 5% off with Cryptocurrency. Compare categories or open the bulk order builder.',
     link: { href: '/wholesale', anchor: 'bulk order builder' },
     source: 'seo/facts.json + catalog',
   })
@@ -233,8 +233,8 @@ function main() {
     id: 'qa-wholesale',
     question: 'How do I order Pharmaqo Labs products in bulk or wholesale quantities?',
     answer:
-      'Pharmaqo offers public wholesale tier pricing with no trade login required: save 5% at 10 to 49 units, 10% at 50 to 99 units, and 15% at 100 or more units directly in the Bulk Order Builder. For 500 or more units, submit the trade inquiry form or review UK and EU shipping rates.',
-    link: { href: '/shipping', anchor: 'UK and EU shipping rates' },
+      'Pharmaqo offers public wholesale tier pricing with no trade login required: save 5% at 10 to 49 units, 10% at 50 to 99 units, and 15% at 100 or more units directly in the Bulk Order Builder. For 500 or more units, submit the trade inquiry form or review USA and worldwide shipping rates.',
+    link: { href: '/shipping', anchor: 'USA and worldwide shipping rates' },
     source: 'seo/facts.json',
   })
 
@@ -242,7 +242,7 @@ function main() {
     id: 'qa-lab-test',
     question: 'How does Pharmaqo Labs verify product purity and potency?',
     answer:
-      'Pharmaqo Supplements Ltd publishes independent third-party laboratory test certificates covering chemical purity, active ingredient potency, shelf-life stability, and microbiological safety. Customers can review full certificate scans on this page before ordering or verify a specific tub code on the batch results lookup page.',
+      'Pharmaqo Labs USA LLC publishes independent third-party laboratory test certificates covering chemical purity, active ingredient potency, shelf-life stability, and microbiological safety. Customers can review full certificate scans on this page before ordering or verify a specific tub code on the batch results lookup page.',
     link: { href: '/batch-results', anchor: 'batch results lookup' },
     source: 'seo/facts.json',
   })
@@ -251,7 +251,7 @@ function main() {
     id: 'qa-batch-results',
     question: 'How do I check a Pharmaqo tub batch code for a Certificate of Analysis?',
     answer:
-      'Locate the 6-character batch code printed beside the expiry date on your tub (such as PQ-2401) and enter it into the verification form below to inspect the UKAS ISO 17025 lab report for potency, heavy metals, and microbial screening. You can also view all published certificates under Pharmaqo lab test results.',
+      'Locate the 6-character batch code printed beside the expiry date on your tub (such as PQ-2401) and enter it into the verification form below to inspect the ISO/IEC 17025 lab report for potency, heavy metals, and microbial screening. You can also view all published certificates under Pharmaqo lab test results.',
     link: { href: '/lab-test', anchor: 'Pharmaqo lab test results' },
     source: 'seo/facts.json',
   })
@@ -260,7 +260,7 @@ function main() {
     id: 'qa-calculators',
     question: 'What do the Pharmaqo macro and serving calculators estimate?',
     answer:
-      'The Pharmaqo calculators estimate daily calorie, protein, carbohydrate, and fat targets using the Mifflin-St Jeor formula alongside daily serving duration and cost-per-day breakdowns in GBP. All inputs stay inside your browser session and are never sold. Adjust your metrics below or browse the full Pharmaqo catalog.',
+      'The Pharmaqo calculators estimate daily calorie, protein, carbohydrate, and fat targets using the Mifflin-St Jeor formula alongside daily serving duration and cost-per-day breakdowns in USD. All inputs stay inside your browser session and are never sold. Adjust your metrics below or browse the full Pharmaqo catalog.',
     link: { href: '/shop', anchor: 'full Pharmaqo catalog' },
     source: 'on-page content + seo/facts.json',
   })
@@ -269,7 +269,7 @@ function main() {
     id: 'qa-about',
     question: 'Who operates Pharmaqo and what are its quality standards?',
     answer:
-      'Pharmaqo (pharmaqo.co.uk) is operated by Pharmaqo Supplements Ltd, registered in England and Wales at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ. Every batch undergoes independent UKAS ISO 17025 third-party testing for purity, potency, and microbial safety. Inspect published Pharmaqo lab test results or contact our UK team.',
+      'Pharmaqo (pharmaqolabss.com) is operated by Pharmaqo Labs USA LLC at 1209 Orange Street, Wilmington, DE 19801, United States. Every batch undergoes independent ISO/IEC 17025 third-party testing for purity, potency, and microbial safety. Inspect published Pharmaqo lab test results or contact our USA team.',
     link: { href: '/lab-test', anchor: 'Pharmaqo lab test results' },
     source: 'seo/facts.json',
   })
@@ -278,30 +278,30 @@ function main() {
     id: 'qa-shipping',
     question: 'Where does Pharmaqo deliver and how much does shipping cost?',
     answer:
-      'Pharmaqo dispatches UK orders placed before 2 pm the same working day via Royal Mail Tracked 48 (£15.00, 2 to 3 business days) or DPD Next Day (£30.00). European delivery ships via DPD Europe (£25.00 road or £45.00 air), and worldwide parcels ship from £35.00. Unopened sealed items qualify for 30-day returns; see our Pharmaqo FAQ.',
+      'Pharmaqo dispatches USA orders placed before 2 pm EST the same business day via USPS Priority Mail Tracked ($15.00, 2 to 4 business days) or UPS/FedEx Express ($35.00). Canada ships from $25.00, and UK, Europe, and worldwide parcels ship from $35.00. Unopened sealed items qualify for 30-day returns; see our Pharmaqo FAQ.',
     link: { href: '/faq', anchor: 'Pharmaqo FAQ' },
     source: 'seo/facts.json',
   })
 
   addDone('/faq', 'faq', {
     id: 'qa-faq',
-    question: 'What are the most common questions about ordering from Pharmaqo UK?',
+    question: 'What are the most common questions about ordering from Pharmaqo USA?',
     answer:
-      'Customers most often ask how to verify tub batch codes, UK and EU courier rates (from £15.00 via Royal Mail Tracked 48 or £30.00 DPD Next Day), Bank Transfer and Cryptocurrency (5% off) payments, and our 30-day unopened return guarantee. Read the answers below or contact Pharmaqo UK support for help.',
-    link: { href: '/contact', anchor: 'contact Pharmaqo UK support' },
+      'Customers most often ask how to verify tub batch codes, USA and worldwide courier rates (from $15.00 via USPS Priority or $35.00 UPS/FedEx Express), payment methods (Cash App, Zelle, Chime, Bank Transfer for $100+, and Crypto 5% off required under $100), and our 30-day returns. Read below or contact Pharmaqo USA support.',
+    link: { href: '/contact', anchor: 'contact Pharmaqo USA support' },
     source: 'seo/facts.json',
   })
 
   addDone('/contact', 'contact', {
     id: 'qa-contact',
-    question: 'How can I contact Pharmaqo UK customer support?',
+    question: 'How can I contact Pharmaqo USA customer support?',
     answer:
-      'Reach Pharmaqo Supplements Ltd via the online support form below, by email at info@pharmaqo.co.uk, or through our on-site WhatsApp chat link for Bank Transfer details and order assistance. Our UK support desk responds within 24 business hours. You can also check UK and EU shipping rates before messaging.',
-    link: { href: '/shipping', anchor: 'UK and EU shipping rates' },
+      'Reach Pharmaqo Labs USA LLC via the online support form below, by email at info@pharmaqolabss.com, or through our on-site WhatsApp chat link for Cash App, Zelle, Chime, Bank Transfer, or Crypto payment details and order assistance. Our USA support desk responds within 24 business hours; check USA and worldwide shipping rates below.',
+    link: { href: '/shipping', anchor: 'USA and worldwide shipping rates' },
     source: 'seo/facts.json',
   })
 
-  // 2. Category pages (10 pages)
+  // 2. Category pages (11 pages)
   const productsByCat = new Map()
   const products = catalog.products.map((p) => {
     const catName = p.category_breadcrumb?.[0] || 'Injectable Steroids'
@@ -311,7 +311,7 @@ function main() {
       name: cleanTitle(p.title),
       categoryName: catName,
       categorySlug: catSlug,
-      priceGbp: p.price_gbp || 3500,
+      priceUsd: p.price_usd || p.price_gbp || 4500,
       specs: p.specs || [],
     }
     if (!productsByCat.has(catSlug)) productsByCat.set(catSlug, [])
@@ -321,9 +321,9 @@ function main() {
 
   for (const cat of catalog.meta.categories) {
     const list = productsByCat.get(cat.slug) || []
-    const prices = list.map((p) => p.priceGbp)
-    const minP = prices.length ? formatGbp(Math.min(...prices)) : '£35.00'
-    const maxP = prices.length ? formatGbp(Math.max(...prices)) : '£65.00'
+    const prices = list.map((p) => p.priceUsd)
+    const minP = prices.length ? formatUsd(Math.min(...prices)) : '$45.00'
+    const maxP = prices.length ? formatUsd(Math.max(...prices)) : '$85.00'
     const sampleNames = list
       .slice(0, 2)
       .map((p) => p.name)
@@ -332,8 +332,8 @@ function main() {
 
     addDone(`/category/${cat.slug}`, 'category', {
       id: `qa-cat-${cat.slug}`,
-      question: `What ${cat.name} products are stocked on Pharmaqo UK?`,
-      answer: `The Pharmaqo ${cat.name} collection includes ${list.length} UK-stocked ${list.length === 1 ? 'formulation' : 'formulations'} ${priceClause}${sampleNames ? `, including ${sampleNames}` : ''}. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.`,
+      question: `What ${cat.name} products are stocked on Pharmaqo USA?`,
+      answer: `The Pharmaqo ${cat.name} collection includes ${list.length} US-stocked ${list.length === 1 ? 'formulation' : 'formulations'} ${priceClause}${sampleNames ? `, including ${sampleNames}` : ''}. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.`,
       link: { href: '/lab-test', anchor: 'Pharmaqo lab test results' },
       source: 'catalog.category + seo/facts.json',
     })

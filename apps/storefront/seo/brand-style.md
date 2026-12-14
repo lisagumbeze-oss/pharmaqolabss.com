@@ -6,7 +6,7 @@
 - **Light Surface / Paper:** `#F6F5F1` (warm laboratory off-white)
 - **Brand Accent:** `#5D0261` / `#690278` (deep laboratory violet) with subtle `#D98CE6` highlight on dark surfaces
 - **Support Accent:** `#0B6B5B` / `#19C3A6` (analytical verification teal for QA/testing visuals)
-- **Lighting & Mood:** Clean, clinical UK analytical laboratory photography, crisp studio lighting, minimalist architectural depth, high contrast, editorial precision.
+- **Lighting & Mood:** Clean, clinical USA analytical laboratory photography, crisp studio lighting, minimalist architectural depth, high contrast, editorial precision.
 
 ## Subject Rules
 

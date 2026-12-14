@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "inputHash": "68eda52e678ade0b",
-  "updatedAt": "2026-12-10",
+  "inputHash": "cec8c3a1dd428784",
+  "updatedAt": "2026-12-14",
   "summary": {
     "totalUrls": 128,
     "done": 122,
@@ -15,16 +15,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-home",
-      "question": "What is Pharmaqo Labs UK and what does pharmaqo.co.uk offer?",
-      "answer": "Pharmaqo (pharmaqo.co.uk) is the UK storefront operated by Pharmaqo Supplements Ltd, supplying 96 lab-tested Pharmaqo Labs formulations across 10 categories with automatic 5% to 15% bulk discounts from 10 units and tracked UK, European, and worldwide shipping. Browse the Pharmaqo UK shop or check published batch reports below.",
+      "question": "What is Pharmaqo Labs USA and what does pharmaqolabss.com offer?",
+      "answer": "Pharmaqo (pharmaqolabss.com) is the USA-based storefront operated by Pharmaqo Labs USA LLC, supplying 101 lab-tested Pharmaqo Labs formulations across 11 categories in USD with automatic 5% to 15% bulk discounts from 10 units and tracked USA, UK, European, and worldwide shipping. Browse the Pharmaqo USA shop or check published batch reports below.",
       "link": {
         "href": "/shop",
-        "anchor": "Pharmaqo UK shop"
+        "anchor": "Pharmaqo USA shop"
       },
-      "wordCount": 48,
+      "wordCount": 52,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/shop": {
       "url": "/shop",
@@ -32,8 +32,8 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-shop",
-      "question": "What products can I buy in the Pharmaqo UK online shop?",
-      "answer": "The Pharmaqo UK shop stocks all 96 Pharmaqo Labs formulations across 10 categories, including injectables, oral tablets, SARMs, PCT, testosterone, and bundle deals. Automatic bulk pricing saves 5% at 10 units, 10% at 50 units, and 15% at 100 units, plus 5% off with Cryptocurrency. Compare categories or open the bulk order builder.",
+      "question": "What products can I buy in the Pharmaqo USA online shop?",
+      "answer": "The Pharmaqo USA shop stocks all 101 Pharmaqo Labs formulations across 11 categories, including injectables, oral tablets, SARMs, PCT, testosterone, and bundle deals. Automatic bulk pricing saves 5% at 10 units, 10% at 50 units, and 15% at 100 units, plus 5% off with Cryptocurrency. Compare categories or open the bulk order builder.",
       "link": {
         "href": "/wholesale",
         "anchor": "bulk order builder"
@@ -41,7 +41,7 @@
       "wordCount": 53,
       "source": "seo/facts.json + catalog",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/wholesale": {
       "url": "/wholesale",
@@ -50,15 +50,15 @@
       "exclusionReason": null,
       "id": "qa-wholesale",
       "question": "How do I order Pharmaqo Labs products in bulk or wholesale quantities?",
-      "answer": "Pharmaqo offers public wholesale tier pricing with no trade login required: save 5% at 10 to 49 units, 10% at 50 to 99 units, and 15% at 100 or more units directly in the Bulk Order Builder. For 500 or more units, submit the trade inquiry form or review UK and EU shipping rates.",
+      "answer": "Pharmaqo offers public wholesale tier pricing with no trade login required: save 5% at 10 to 49 units, 10% at 50 to 99 units, and 15% at 100 or more units directly in the Bulk Order Builder. For 500 or more units, submit the trade inquiry form or review USA and worldwide shipping rates.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
       "wordCount": 54,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/lab-test": {
       "url": "/lab-test",
@@ -67,15 +67,15 @@
       "exclusionReason": null,
       "id": "qa-lab-test",
       "question": "How does Pharmaqo Labs verify product purity and potency?",
-      "answer": "Pharmaqo Supplements Ltd publishes independent third-party laboratory test certificates covering chemical purity, active ingredient potency, shelf-life stability, and microbiological safety. Customers can review full certificate scans on this page before ordering or verify a specific tub code on the batch results lookup page.",
+      "answer": "Pharmaqo Labs USA LLC publishes independent third-party laboratory test certificates covering chemical purity, active ingredient potency, shelf-life stability, and microbiological safety. Customers can review full certificate scans on this page before ordering or verify a specific tub code on the batch results lookup page.",
       "link": {
         "href": "/batch-results",
         "anchor": "batch results lookup"
       },
-      "wordCount": 43,
+      "wordCount": 44,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/batch-results": {
       "url": "/batch-results",
@@ -84,15 +84,15 @@
       "exclusionReason": null,
       "id": "qa-batch-results",
       "question": "How do I check a Pharmaqo tub batch code for a Certificate of Analysis?",
-      "answer": "Locate the 6-character batch code printed beside the expiry date on your tub (such as PQ-2401) and enter it into the verification form below to inspect the UKAS ISO 17025 lab report for potency, heavy metals, and microbial screening. You can also view all published certificates under Pharmaqo lab test results.",
+      "answer": "Locate the 6-character batch code printed beside the expiry date on your tub (such as PQ-2401) and enter it into the verification form below to inspect the ISO/IEC 17025 lab report for potency, heavy metals, and microbial screening. You can also view all published certificates under Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 51,
+      "wordCount": 50,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/calculators": {
       "url": "/calculators",
@@ -101,7 +101,7 @@
       "exclusionReason": null,
       "id": "qa-calculators",
       "question": "What do the Pharmaqo macro and serving calculators estimate?",
-      "answer": "The Pharmaqo calculators estimate daily calorie, protein, carbohydrate, and fat targets using the Mifflin-St Jeor formula alongside daily serving duration and cost-per-day breakdowns in GBP. All inputs stay inside your browser session and are never sold. Adjust your metrics below or browse the full Pharmaqo catalog.",
+      "answer": "The Pharmaqo calculators estimate daily calorie, protein, carbohydrate, and fat targets using the Mifflin-St Jeor formula alongside daily serving duration and cost-per-day breakdowns in USD. All inputs stay inside your browser session and are never sold. Adjust your metrics below or browse the full Pharmaqo catalog.",
       "link": {
         "href": "/shop",
         "anchor": "full Pharmaqo catalog"
@@ -109,7 +109,7 @@
       "wordCount": 46,
       "source": "on-page content + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/about": {
       "url": "/about",
@@ -118,15 +118,15 @@
       "exclusionReason": null,
       "id": "qa-about",
       "question": "Who operates Pharmaqo and what are its quality standards?",
-      "answer": "Pharmaqo (pharmaqo.co.uk) is operated by Pharmaqo Supplements Ltd, registered in England and Wales at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ. Every batch undergoes independent UKAS ISO 17025 third-party testing for purity, potency, and microbial safety. Inspect published Pharmaqo lab test results or contact our UK team.",
+      "answer": "Pharmaqo (pharmaqolabss.com) is operated by Pharmaqo Labs USA LLC at 1209 Orange Street, Wilmington, DE 19801, United States. Every batch undergoes independent ISO/IEC 17025 third-party testing for purity, potency, and microbial safety. Inspect published Pharmaqo lab test results or contact our USA team.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 48,
+      "wordCount": 43,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/shipping": {
       "url": "/shipping",
@@ -135,15 +135,15 @@
       "exclusionReason": null,
       "id": "qa-shipping",
       "question": "Where does Pharmaqo deliver and how much does shipping cost?",
-      "answer": "Pharmaqo dispatches UK orders placed before 2 pm the same working day via Royal Mail Tracked 48 (£15.00, 2 to 3 business days) or DPD Next Day (£30.00). European delivery ships via DPD Europe (£25.00 road or £45.00 air), and worldwide parcels ship from £35.00. Unopened sealed items qualify for 30-day returns; see our Pharmaqo FAQ.",
+      "answer": "Pharmaqo dispatches USA orders placed before 2 pm EST the same business day via USPS Priority Mail Tracked ($15.00, 2 to 4 business days) or UPS/FedEx Express ($35.00). Canada ships from $25.00, and UK, Europe, and worldwide parcels ship from $35.00. Unopened sealed items qualify for 30-day returns; see our Pharmaqo FAQ.",
       "link": {
         "href": "/faq",
         "anchor": "Pharmaqo FAQ"
       },
-      "wordCount": 56,
+      "wordCount": 52,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/faq": {
       "url": "/faq",
@@ -151,16 +151,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-faq",
-      "question": "What are the most common questions about ordering from Pharmaqo UK?",
-      "answer": "Customers most often ask how to verify tub batch codes, UK and EU courier rates (from £15.00 via Royal Mail Tracked 48 or £30.00 DPD Next Day), Bank Transfer and Cryptocurrency (5% off) payments, and our 30-day unopened return guarantee. Read the answers below or contact Pharmaqo UK support for help.",
+      "question": "What are the most common questions about ordering from Pharmaqo USA?",
+      "answer": "Customers most often ask how to verify tub batch codes, USA and worldwide courier rates (from $15.00 via USPS Priority or $35.00 UPS/FedEx Express), payment methods (Cash App, Zelle, Chime, Bank Transfer for $100+, and Crypto 5% off required under $100), and our 30-day returns. Read below or contact Pharmaqo USA support.",
       "link": {
         "href": "/contact",
-        "anchor": "contact Pharmaqo UK support"
+        "anchor": "contact Pharmaqo USA support"
       },
-      "wordCount": 51,
+      "wordCount": 52,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/contact": {
       "url": "/contact",
@@ -168,16 +168,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-contact",
-      "question": "How can I contact Pharmaqo UK customer support?",
-      "answer": "Reach Pharmaqo Supplements Ltd via the online support form below, by email at info@pharmaqo.co.uk, or through our on-site WhatsApp chat link for Bank Transfer details and order assistance. Our UK support desk responds within 24 business hours. You can also check UK and EU shipping rates before messaging.",
+      "question": "How can I contact Pharmaqo USA customer support?",
+      "answer": "Reach Pharmaqo Labs USA LLC via the online support form below, by email at info@pharmaqolabss.com, or through our on-site WhatsApp chat link for Cash App, Zelle, Chime, Bank Transfer, or Crypto payment details and order assistance. Our USA support desk responds within 24 business hours; check USA and worldwide shipping rates below.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 48,
+      "wordCount": 52,
       "source": "seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/category/pharmagrade": {
       "url": "/category/pharmagrade",
@@ -185,25 +185,8 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-pharmagrade",
-      "question": "What PHARMAGRADE products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo PHARMAGRADE collection includes 5 UK-stocked formulations ranging from £182.00 to £618.00, including Old School Cut Cycle and Beginner Cut Cycle. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
-      "link": {
-        "href": "/lab-test",
-        "anchor": "Pharmaqo lab test results"
-      },
-      "wordCount": 54,
-      "source": "catalog.category + seo/facts.json",
-      "schemaOk": true,
-      "lastGenerated": "2026-12-10"
-    },
-    "/category/injectable-steroids": {
-      "url": "/category/injectable-steroids",
-      "templateType": "category",
-      "status": "done",
-      "exclusionReason": null,
-      "id": "qa-cat-injectable-steroids",
-      "question": "What Injectable Steroids products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Injectable Steroids collection includes 52 UK-stocked formulations ranging from £32.90 to £250.00, including Testosterone-E 300 – Test E and Tri Ester Test 400. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What PHARMAGRADE products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo PHARMAGRADE collection includes 5 US-stocked formulations ranging from $231.14 to $784.86, including Old School Cut Cycle and Beginner Cut Cycle. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
@@ -211,7 +194,24 @@
       "wordCount": 57,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
+    },
+    "/category/injectable-steroids": {
+      "url": "/category/injectable-steroids",
+      "templateType": "category",
+      "status": "done",
+      "exclusionReason": null,
+      "id": "qa-cat-injectable-steroids",
+      "question": "What Injectable Steroids products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Injectable Steroids collection includes 52 US-stocked formulations ranging from $41.78 to $317.50, including Testosterone-E 300 – Test E and Tri Ester Test 400. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
+      "link": {
+        "href": "/lab-test",
+        "anchor": "Pharmaqo lab test results"
+      },
+      "wordCount": 60,
+      "source": "catalog.category + seo/facts.json",
+      "schemaOk": true,
+      "lastGenerated": "2026-12-14"
     },
     "/category/oral-steroids": {
       "url": "/category/oral-steroids",
@@ -219,16 +219,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-oral-steroids",
-      "question": "What Oral Steroids products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Oral Steroids collection includes 24 UK-stocked formulations ranging from £31.90 to £81.90, including Anavar 10mg and Anavar 50mg. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What Oral Steroids products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Oral Steroids collection includes 24 US-stocked formulations ranging from $40.51 to $104.01, including Anavar 10mg and Anavar 50mg. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 52,
+      "wordCount": 55,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/category/bundle-deals": {
       "url": "/category/bundle-deals",
@@ -236,16 +236,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-bundle-deals",
-      "question": "What Bundle Deals products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Bundle Deals collection includes 7 UK-stocked formulations ranging from £112.88 to £248.67, including Bulking Tablets Stack (Oral only) and Cutting Stack (Injectable + Tablets). Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What Bundle Deals products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Bundle Deals collection includes 7 US-stocked formulations ranging from $143.36 to $315.81, including Bulking Tablets Stack (Oral only) and Cutting Stack (Injectable + Tablets). Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 58,
+      "wordCount": 61,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/category/sarms": {
       "url": "/category/sarms",
@@ -253,42 +253,8 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-sarms",
-      "question": "What Sarms products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Sarms collection includes 5 UK-stocked formulations ranging from £38.90 to £195.00, including QOMATROPIN HGH 100IU and RAD 140 20mg. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
-      "link": {
-        "href": "/lab-test",
-        "anchor": "Pharmaqo lab test results"
-      },
-      "wordCount": 53,
-      "source": "catalog.category + seo/facts.json",
-      "schemaOk": true,
-      "lastGenerated": "2026-12-10"
-    },
-    "/category/growth-hormone": {
-      "url": "/category/growth-hormone",
-      "templateType": "category",
-      "status": "done",
-      "exclusionReason": null,
-      "id": "qa-cat-growth-hormone",
-      "question": "What Growth Hormone products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Growth Hormone collection includes 2 UK-stocked formulations ranging from £38.90 to £195.00, including IGF1-DES 1-3 and IGF1-LR3. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
-      "link": {
-        "href": "/lab-test",
-        "anchor": "Pharmaqo lab test results"
-      },
-      "wordCount": 51,
-      "source": "catalog.category + seo/facts.json",
-      "schemaOk": true,
-      "lastGenerated": "2026-12-10"
-    },
-    "/category/fat-burner": {
-      "url": "/category/fat-burner",
-      "templateType": "category",
-      "status": "done",
-      "exclusionReason": null,
-      "id": "qa-cat-fat-burner",
-      "question": "What Fat Burner products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Fat Burner collection includes 2 UK-stocked formulations ranging from £61.90 to £130.00, including Sarms Advanced Hardness Stack and GW 501516 Cardarine 20mg. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What Sarms products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Sarms collection includes 5 US-stocked formulations ranging from $49.40 to $247.65, including QOMATROPIN HGH 100IU and RAD 140 20mg. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
@@ -296,7 +262,41 @@
       "wordCount": 56,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
+    },
+    "/category/growth-hormone": {
+      "url": "/category/growth-hormone",
+      "templateType": "category",
+      "status": "done",
+      "exclusionReason": null,
+      "id": "qa-cat-growth-hormone",
+      "question": "What Growth Hormone products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Growth Hormone collection includes 2 US-stocked formulations ranging from $49.40 to $247.65, including IGF1-DES 1-3 and IGF1-LR3. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
+      "link": {
+        "href": "/lab-test",
+        "anchor": "Pharmaqo lab test results"
+      },
+      "wordCount": 54,
+      "source": "catalog.category + seo/facts.json",
+      "schemaOk": true,
+      "lastGenerated": "2026-12-14"
+    },
+    "/category/fat-burner": {
+      "url": "/category/fat-burner",
+      "templateType": "category",
+      "status": "done",
+      "exclusionReason": null,
+      "id": "qa-cat-fat-burner",
+      "question": "What Fat Burner products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Fat Burner collection includes 2 US-stocked formulations ranging from $78.61 to $165.10, including Sarms Advanced Hardness Stack and GW 501516 Cardarine 20mg. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
+      "link": {
+        "href": "/lab-test",
+        "anchor": "Pharmaqo lab test results"
+      },
+      "wordCount": 59,
+      "source": "catalog.category + seo/facts.json",
+      "schemaOk": true,
+      "lastGenerated": "2026-12-14"
     },
     "/category/pct": {
       "url": "/category/pct",
@@ -304,16 +304,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-pct",
-      "question": "What PCT products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo PCT collection includes 1 UK-stocked formulation priced at £52.90, including PCT Tabs – Pharmaqo Labs [60tab/100mg]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What PCT products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo PCT collection includes 1 US-stocked formulation priced at $67.18, including PCT Tabs – Pharmaqo Labs [60tab/100mg]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 50,
+      "wordCount": 53,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/category/testosterone": {
       "url": "/category/testosterone",
@@ -321,16 +321,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-testosterone",
-      "question": "What Testosterone products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Testosterone collection includes 1 UK-stocked formulation priced at £48.90, including Testosterone C 200mg – PharmaQo Labs [Amps]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What Testosterone products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Testosterone collection includes 1 US-stocked formulation priced at $62.10, including Testosterone C 200mg – PharmaQo Labs [Amps]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 51,
+      "wordCount": 54,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/category/needles-and-syringes": {
       "url": "/category/needles-and-syringes",
@@ -338,16 +338,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-needles-and-syringes",
-      "question": "What Needles and Syringes products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Needles and Syringes collection includes 1 UK-stocked formulation priced at £48.90, including TB-500 – PharmaQo Labs [10mg]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What Needles and Syringes products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Needles and Syringes collection includes 1 US-stocked formulation priced at $62.10, including TB-500 – PharmaQo Labs [10mg]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 51,
+      "wordCount": 54,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/category/sustanon": {
       "url": "/category/sustanon",
@@ -355,16 +355,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-cat-sustanon",
-      "question": "What Sustanon products are stocked on Pharmaqo UK?",
-      "answer": "The Pharmaqo Sustanon collection includes 1 UK-stocked formulation priced at £44.90, including Sustanon 250 – PharmaQo Labs [Amps]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked UK and European shipping dispatches same day before 2 pm. Filter options below or review Pharmaqo lab test results.",
+      "question": "What Sustanon products are stocked on Pharmaqo USA?",
+      "answer": "The Pharmaqo Sustanon collection includes 1 US-stocked formulation priced at $57.02, including Sustanon 250 – PharmaQo Labs [Amps]. Automatic bulk discounts apply from 10 units (5% to 15% off), and tracked USA, UK, European, and worldwide shipping dispatches same day before 2 pm EST. Filter options below or review Pharmaqo lab test results.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 50,
+      "wordCount": 53,
       "source": "catalog.category + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testosterone-e-300-test-e-pharmaqo-labs": {
       "url": "/product/testosterone-e-300-test-e-pharmaqo-labs",
@@ -372,16 +372,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-testosterone-e-300-test-e-pharmaqo-labs",
-      "question": "What is Testosterone-E 300 – Test E and how do I order it in the UK?",
-      "answer": "Testosterone-E 300 – Test E is a Pharmaqo Labs injectable steroids product priced at £41.99 per unit on pharmaqo.co.uk. Its profile lists active compound Testosterone Enanthate (300 mg/mL). Orders of 10+ units drop to £39.89 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Testosterone-E 300 – Test E and how do I order it in the USA?",
+      "answer": "Testosterone-E 300 – Test E is a Pharmaqo Labs injectable steroids product priced at $53.33 per unit on pharmaqolabss.com. Its profile lists active compound Testosterone Enanthate (300 mg/mL). Orders of 10+ units drop to $50.66 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 55,
+      "wordCount": 57,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/anavar-10mg-pharmaqo-labs": {
       "url": "/product/anavar-10mg-pharmaqo-labs",
@@ -390,15 +390,15 @@
       "exclusionReason": null,
       "id": "qa-prod-anavar-10mg-pharmaqo-labs",
       "question": "Where can I buy Anavar 10mg by Pharmaqo Labs online?",
-      "answer": "Anavar 10mg is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £46.99 per unit. Its profile lists active compound Oxandrolone. Automatic bulk tiers reduce pricing to £39.94 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "Anavar 10mg is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $59.68 per unit. Its profile lists active compound Oxandrolone. Automatic bulk tiers reduce pricing to $50.73 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 46,
+      "wordCount": 47,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/anavar-50mg-pharmaqo-labs": {
       "url": "/product/anavar-50mg-pharmaqo-labs",
@@ -407,15 +407,15 @@
       "exclusionReason": null,
       "id": "qa-prod-anavar-50mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Anavar 50mg?",
-      "answer": "Anavar 50mg by Pharmaqo Labs retails at £81.90 in the Oral Steroids range, scaling to £77.81 at 10 units and £69.62 at 100 units. Stocked in the Oral Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Anavar 50mg by Pharmaqo Labs retails at $104.01 in the Oral Steroids range, scaling to $98.81 at 10 units and $88.41 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 54,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/tri-ester-test-400-pharmaqo-labs": {
       "url": "/product/tri-ester-test-400-pharmaqo-labs",
@@ -423,16 +423,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-tri-ester-test-400-pharmaqo-labs",
-      "question": "How is Tri Ester Test 400 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Tri Ester Test 400 in the Injectable Steroids category at £43.99 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists active compound Testosterone Cypionate and Enanthate, Decanoate esters. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Tri Ester Test 400 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Tri Ester Test 400 in the Injectable Steroids category at $55.87 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists active compound Testosterone Cypionate and Enanthate, Decanoate esters. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 56,
+      "wordCount": 57,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/supersus-400-pharmaqo-labs": {
       "url": "/product/supersus-400-pharmaqo-labs",
@@ -440,16 +440,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-supersus-400-pharmaqo-labs",
-      "question": "What is Supersus 400 and how do I order it in the UK?",
-      "answer": "Supersus 400 is a Pharmaqo Labs injectable steroids product priced at £43.90 per unit on pharmaqo.co.uk. Its profile lists active compound Testosterone acetate, testosterone propionate, testosterone phenylpropionate, testosterone cypionate, and testosterone decanoate.. Orders of 10+ units drop to £41.71 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Supersus 400 and how do I order it in the USA?",
+      "answer": "Supersus 400 is a Pharmaqo Labs injectable steroids product priced at $55.75 per unit on pharmaqolabss.com. Its profile lists active compound Testosterone acetate, testosterone propionate, testosterone phenylpropionate, testosterone cypionate, and testosterone decanoate.. Orders of 10+ units drop to $52.96 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 59,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/masteron-e-200-pharmaqo-labs": {
       "url": "/product/masteron-e-200-pharmaqo-labs",
@@ -458,15 +458,15 @@
       "exclusionReason": null,
       "id": "qa-prod-masteron-e-200-pharmaqo-labs",
       "question": "Where can I buy Masteron-E 200 by Pharmaqo Labs online?",
-      "answer": "Masteron-E 200 is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £59.90 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £50.92 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Masteron-E 200 is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $76.07 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $64.66 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/clenbuterol-pharmaqo-labs": {
       "url": "/product/clenbuterol-pharmaqo-labs",
@@ -475,15 +475,15 @@
       "exclusionReason": null,
       "id": "qa-prod-clenbuterol-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Clenbuterol (Clen) 40mg?",
-      "answer": "Clenbuterol (Clen) 40mg by Pharmaqo Labs retails at £32.49 in the Oral Steroids range, scaling to £30.87 at 10 units and £27.62 at 100 units. Its profile lists supplied as tablet. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Clenbuterol (Clen) 40mg by Pharmaqo Labs retails at $41.26 in the Oral Steroids range, scaling to $39.20 at 10 units and $35.07 at 100 units. Its profile lists supplied as tablet. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 50,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenabolone-ace-pharmaqo-labs": {
       "url": "/product/trenabolone-ace-pharmaqo-labs",
@@ -491,16 +491,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-trenabolone-ace-pharmaqo-labs",
-      "question": "How is Trenabolone Ace. supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Trenabolone Ace. in the Injectable Steroids category at £43.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Trenabolone Ace. supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Trenabolone Ace. in the Injectable Steroids category at $55.75 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/dianabol-10mg-pharmaqo-labs": {
       "url": "/product/dianabol-10mg-pharmaqo-labs",
@@ -508,16 +508,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-dianabol-10mg-pharmaqo-labs",
-      "question": "What is Dianabol 10mg and how do I order it in the UK?",
-      "answer": "Dianabol 10mg is a Pharmaqo Labs oral steroids product priced at £32.99 per unit on pharmaqo.co.uk. Its profile lists active compound Methandienone or Methandrostenolone. Orders of 10+ units drop to £31.34 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Dianabol 10mg and how do I order it in the USA?",
+      "answer": "Dianabol 10mg is a Pharmaqo Labs oral steroids product priced at $41.90 per unit on pharmaqolabss.com. Its profile lists active compound Methandienone or Methandrostenolone. Orders of 10+ units drop to $39.81 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 51,
+      "wordCount": 53,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testex-c-200-pharmaqo-labs": {
       "url": "/product/testex-c-200-pharmaqo-labs",
@@ -526,15 +526,15 @@
       "exclusionReason": null,
       "id": "qa-prod-testex-c-200-pharmaqo-labs",
       "question": "Where can I buy Testex-C 200 by Pharmaqo Labs online?",
-      "answer": "Testex-C 200 is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £38.90 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £33.07 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Testex-C 200 is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $49.40 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $41.99 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs": {
       "url": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
@@ -543,15 +543,15 @@
       "exclusionReason": null,
       "id": "qa-prod-tamoxifen-nolvadex-20mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Tamoxifen / Nolvadex 20mg?",
-      "answer": "Tamoxifen / Nolvadex 20mg by Pharmaqo Labs retails at £34.90 in the Oral Steroids range, scaling to £33.16 at 10 units and £29.67 at 100 units. Stocked in the Oral Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Tamoxifen / Nolvadex 20mg by Pharmaqo Labs retails at $44.32 in the Oral Steroids range, scaling to $42.10 at 10 units and $37.67 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 56,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/sustanon-250-pharmaqo-labs": {
       "url": "/product/sustanon-250-pharmaqo-labs",
@@ -559,16 +559,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-sustanon-250-pharmaqo-labs",
-      "question": "How is Sustanon 250 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Sustanon 250 in the Injectable Steroids category at £38.90 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists active compound Testosterone propionate, testosterone phenylpropionate, testosterone isocaproate, and testosterone decanoate.. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Sustanon 250 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Sustanon 250 in the Injectable Steroids category at $49.40 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists active compound Testosterone propionate, testosterone phenylpropionate, testosterone isocaproate, and testosterone decanoate.. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 57,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/superbolan-400-pharmaqo-labs": {
       "url": "/product/superbolan-400-pharmaqo-labs",
@@ -576,16 +576,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-superbolan-400-pharmaqo-labs",
-      "question": "What is Superbolan 400 and how do I order it in the UK?",
-      "answer": "Superbolan 400 is a Pharmaqo Labs injectable steroids product priced at £59.90 per unit on pharmaqo.co.uk. Its profile lists supplied as injectable advanced anabolic blend. Orders of 10+ units drop to £56.91 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Superbolan 400 and how do I order it in the USA?",
+      "answer": "Superbolan 400 is a Pharmaqo Labs injectable steroids product priced at $76.07 per unit on pharmaqolabss.com. Its profile lists supplied as injectable advanced anabolic blend. Orders of 10+ units drop to $72.27 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 52,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/pct-tabs-pharmaqo-labs-60tab100mg": {
       "url": "/product/pct-tabs-pharmaqo-labs-60tab100mg",
@@ -594,15 +594,15 @@
       "exclusionReason": null,
       "id": "qa-prod-pct-tabs-pharmaqo-labs-60tab100mg",
       "question": "Where can I buy PCT Tabs – Pharmaqo Labs [60tab/100mg] by Pharmaqo Labs online?",
-      "answer": "PCT Tabs – Pharmaqo Labs [60tab/100mg] is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £52.90 per unit. Stocked in the PCT range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £44.97 at 100 units, with 5% off via Cryptocurrency. Compare options in the PCT catalog below.",
+      "answer": "PCT Tabs – Pharmaqo Labs [60tab/100mg] is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $67.18 per unit. Stocked in the PCT range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $57.10 at 100 units, with 5% off via Cryptocurrency. Compare options in the PCT catalog below.",
       "link": {
         "href": "/category/pct",
         "anchor": "PCT catalog"
       },
-      "wordCount": 53,
+      "wordCount": 57,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenbolone-e-200-pharmaqo-labs": {
       "url": "/product/trenbolone-e-200-pharmaqo-labs",
@@ -611,15 +611,15 @@
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-e-200-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Trenbolone-E 200?",
-      "answer": "Trenbolone-E 200 by Pharmaqo Labs retails at £55.90 in the Injectable Steroids range, scaling to £53.11 at 10 units and £47.52 at 100 units. Its profile lists active compound Trenbolone Enanthate. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Trenbolone-E 200 by Pharmaqo Labs retails at $70.99 in the Injectable Steroids range, scaling to $67.44 at 10 units and $60.34 at 100 units. Its profile lists active compound Trenbolone Enanthate. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 50,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/boldenone-300-pharmaqo-labs": {
       "url": "/product/boldenone-300-pharmaqo-labs",
@@ -627,16 +627,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-boldenone-300-pharmaqo-labs",
-      "question": "How is Boldenone 300 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Boldenone 300 in the Injectable Steroids category at £41.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Boldenone 300 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Boldenone 300 in the Injectable Steroids category at $53.21 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/winstrol-50mg-pharmaqo-labs": {
       "url": "/product/winstrol-50mg-pharmaqo-labs",
@@ -644,16 +644,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-winstrol-50mg-pharmaqo-labs",
-      "question": "What is Winstrol 50mg and how do I order it in the UK?",
-      "answer": "Winstrol 50mg is a Pharmaqo Labs oral steroids product priced at £60.00 per unit on pharmaqo.co.uk. Its profile lists active compound Stanozolol. Orders of 10+ units drop to £57.00 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Winstrol 50mg and how do I order it in the USA?",
+      "answer": "Winstrol 50mg is a Pharmaqo Labs oral steroids product priced at $76.20 per unit on pharmaqolabss.com. Its profile lists active compound Stanozolol. Orders of 10+ units drop to $72.39 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 49,
+      "wordCount": 51,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/arimidex-1mg-pharmaqo-labs": {
       "url": "/product/arimidex-1mg-pharmaqo-labs",
@@ -662,15 +662,15 @@
       "exclusionReason": null,
       "id": "qa-prod-arimidex-1mg-pharmaqo-labs",
       "question": "Where can I buy Arimidex 1mg by Pharmaqo Labs online?",
-      "answer": "Arimidex 1mg is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £43.88 per unit. Stocked in the Oral Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £37.30 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "Arimidex 1mg is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $55.73 per unit. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $47.37 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/nandrodec-300-pharmaqo-labs": {
       "url": "/product/nandrodec-300-pharmaqo-labs",
@@ -679,15 +679,15 @@
       "exclusionReason": null,
       "id": "qa-prod-nandrodec-300-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Nandrodec 300?",
-      "answer": "Nandrodec 300 by Pharmaqo Labs retails at £43.90 in the Injectable Steroids range, scaling to £41.71 at 10 units and £37.32 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Nandrodec 300 by Pharmaqo Labs retails at $55.75 in the Injectable Steroids range, scaling to $52.96 at 10 units and $47.39 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 54,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/hcg-5000iu-pharmaqo-labs": {
       "url": "/product/hcg-5000iu-pharmaqo-labs",
@@ -695,16 +695,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-hcg-5000iu-pharmaqo-labs",
-      "question": "How is HCG 5000IU supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies HCG 5000IU in the Injectable Steroids category at £43.90 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists listed at 5000IU per vial. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is HCG 5000IU supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies HCG 5000IU in the Injectable Steroids category at $55.75 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists listed at 5000IU per vial. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 51,
+      "wordCount": 52,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/winstrol-10mg-pharmaqo-labs": {
       "url": "/product/winstrol-10mg-pharmaqo-labs",
@@ -712,16 +712,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-winstrol-10mg-pharmaqo-labs",
-      "question": "What is Winstrol 10mg and how do I order it in the UK?",
-      "answer": "Winstrol 10mg is a Pharmaqo Labs oral steroids product priced at £33.90 per unit on pharmaqo.co.uk. Its profile lists active compound Stanozolol. Orders of 10+ units drop to £32.21 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Winstrol 10mg and how do I order it in the USA?",
+      "answer": "Winstrol 10mg is a Pharmaqo Labs oral steroids product priced at $43.05 per unit on pharmaqolabss.com. Its profile lists active compound Stanozolol. Orders of 10+ units drop to $40.90 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 49,
+      "wordCount": 51,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/qomatropin-hgh-100iu-pharmaqo-labs": {
       "url": "/product/qomatropin-hgh-100iu-pharmaqo-labs",
@@ -730,15 +730,15 @@
       "exclusionReason": null,
       "id": "qa-prod-qomatropin-hgh-100iu-pharmaqo-labs",
       "question": "Where can I buy QOMATROPIN HGH 100IU by Pharmaqo Labs online?",
-      "answer": "QOMATROPIN HGH 100IU is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £195.00 per unit. Its profile lists supplied as injectable human growth hormone. Automatic bulk tiers reduce pricing to £165.75 at 100 units, with 5% off via Cryptocurrency. Compare options in the Sarms catalog below.",
+      "answer": "QOMATROPIN HGH 100IU is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $247.65 per unit. Its profile lists supplied as injectable human growth hormone. Automatic bulk tiers reduce pricing to $210.50 at 100 units, with 5% off via Cryptocurrency. Compare options in the Sarms catalog below.",
       "link": {
         "href": "/category/sarms",
         "anchor": "Sarms catalog"
       },
-      "wordCount": 49,
+      "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/anadrol-50mg-pharmaqo-labs": {
       "url": "/product/anadrol-50mg-pharmaqo-labs",
@@ -747,15 +747,15 @@
       "exclusionReason": null,
       "id": "qa-prod-anadrol-50mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Anadrol 50mg?",
-      "answer": "Anadrol 50mg by Pharmaqo Labs retails at £52.00 in the Oral Steroids range, scaling to £49.40 at 10 units and £44.20 at 100 units. Its profile lists active compound OXYMETHOLONE. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Anadrol 50mg by Pharmaqo Labs retails at $66.04 in the Oral Steroids range, scaling to $62.74 at 10 units and $56.13 at 100 units. Its profile lists active compound OXYMETHOLONE. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 49,
+      "wordCount": 53,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenbolone-hexy-pharmaqo-labs": {
       "url": "/product/trenbolone-hexy-pharmaqo-labs",
@@ -763,16 +763,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-hexy-pharmaqo-labs",
-      "question": "How is Trenbolone Hexy supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Trenbolone Hexy in the Injectable Steroids category at £59.90 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists active compound trenbolone hexahydrobenzylcarbonate. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Trenbolone Hexy supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Trenbolone Hexy in the Injectable Steroids category at $76.07 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists active compound trenbolone hexahydrobenzylcarbonate. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 50,
+      "wordCount": 51,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/rad-140-20mg-pharmaqo-labs": {
       "url": "/product/rad-140-20mg-pharmaqo-labs",
@@ -780,16 +780,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-rad-140-20mg-pharmaqo-labs",
-      "question": "What is RAD 140 20mg and how do I order it in the UK?",
-      "answer": "RAD 140 20mg is a Pharmaqo Labs sarms product priced at £87.90 per unit on pharmaqo.co.uk. Its profile lists supplied as oral capsules. Orders of 10+ units drop to £83.51 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is RAD 140 20mg and how do I order it in the USA?",
+      "answer": "RAD 140 20mg is a Pharmaqo Labs sarms product priced at $111.63 per unit on pharmaqolabss.com. Its profile lists supplied as oral capsules. Orders of 10+ units drop to $106.05 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 50,
+      "wordCount": 52,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/superdrol-25-pharmaqo-labs": {
       "url": "/product/superdrol-25-pharmaqo-labs",
@@ -798,15 +798,15 @@
       "exclusionReason": null,
       "id": "qa-prod-superdrol-25-pharmaqo-labs",
       "question": "Where can I buy Superdrol 25 by Pharmaqo Labs online?",
-      "answer": "Superdrol 25 is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £70.88 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £60.25 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Superdrol 25 is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $90.02 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $76.52 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/turinabol-10mg-pharmaqo-labs": {
       "url": "/product/turinabol-10mg-pharmaqo-labs",
@@ -815,15 +815,15 @@
       "exclusionReason": null,
       "id": "qa-prod-turinabol-10mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Turinabol 10mg?",
-      "answer": "Turinabol 10mg by Pharmaqo Labs retails at £48.90 in the Oral Steroids range, scaling to £46.46 at 10 units and £41.57 at 100 units. Stocked in the Oral Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Turinabol 10mg by Pharmaqo Labs retails at $62.10 in the Oral Steroids range, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 54,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/tri-tren-pharmaqo-labs": {
       "url": "/product/tri-tren-pharmaqo-labs",
@@ -831,16 +831,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-tri-tren-pharmaqo-labs",
-      "question": "How is Tri-Tren supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Tri-Tren in the Injectable Steroids category at £59.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Tri-Tren supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Tri-Tren in the Injectable Steroids category at $76.07 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 53,
+      "wordCount": 57,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/proviron-pharmaqo-labs-50tab-25mg": {
       "url": "/product/proviron-pharmaqo-labs-50tab-25mg",
@@ -848,16 +848,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-proviron-pharmaqo-labs-50tab-25mg",
-      "question": "What is Proviron – Pharmaqo Labs [50tab/25mg] and how do I order it in the UK?",
-      "answer": "Proviron – Pharmaqo Labs [50tab/25mg] is a Pharmaqo Labs oral steroids product priced at £38.90 per unit on pharmaqo.co.uk. Stocked in the Oral Steroids range for UK and EU dispatch. Orders of 10+ units drop to £36.96 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Proviron – Pharmaqo Labs [50tab/25mg] and how do I order it in the USA?",
+      "answer": "Proviron – Pharmaqo Labs [50tab/25mg] is a Pharmaqo Labs oral steroids product priced at $49.40 per unit on pharmaqolabss.com. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $46.93 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 57,
+      "wordCount": 62,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/igf1-des-1-3-pharmaqo-labs": {
       "url": "/product/igf1-des-1-3-pharmaqo-labs",
@@ -866,15 +866,15 @@
       "exclusionReason": null,
       "id": "qa-prod-igf1-des-1-3-pharmaqo-labs",
       "question": "Where can I buy IGF1-DES 1-3 by Pharmaqo Labs online?",
-      "answer": "IGF1-DES 1-3 is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £38.90 per unit. Its profile lists listed at 50-150 mcg a day. Automatic bulk tiers reduce pricing to £33.07 at 100 units, with 5% off via Cryptocurrency. Compare options in the Growth Hormone catalog below.",
+      "answer": "IGF1-DES 1-3 is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $49.40 per unit. Its profile lists listed at 50-150 mcg a day. Automatic bulk tiers reduce pricing to $41.99 at 100 units, with 5% off via Cryptocurrency. Compare options in the Growth Hormone catalog below.",
       "link": {
         "href": "/category/growth-hormone",
         "anchor": "Growth Hormone catalog"
       },
-      "wordCount": 49,
+      "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/semaglutide-5mg-pharmaqo": {
       "url": "/product/semaglutide-5mg-pharmaqo",
@@ -883,15 +883,15 @@
       "exclusionReason": null,
       "id": "qa-prod-semaglutide-5mg-pharmaqo",
       "question": "What are the key details and bulk pricing for Semaglutide 5MG – PharmaQo?",
-      "answer": "Semaglutide 5MG – PharmaQo by Pharmaqo Labs retails at £85.91 in the Injectable Steroids range, scaling to £81.61 at 10 units and £73.02 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Semaglutide 5MG – PharmaQo by Pharmaqo Labs retails at $109.11 in the Injectable Steroids range, scaling to $103.65 at 10 units and $92.74 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 56,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/igf1-lr3-pharmaqo-labs": {
       "url": "/product/igf1-lr3-pharmaqo-labs",
@@ -899,16 +899,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-igf1-lr3-pharmaqo-labs",
-      "question": "How is IGF1-LR3 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies IGF1-LR3 in the Growth Hormone category at £195.00 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists listed at 0.1 mg per vial (10 vials). Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is IGF1-LR3 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies IGF1-LR3 in the Growth Hormone category at $247.65 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists listed at 0.1 mg per vial (10 vials). Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 53,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/oxydrol-pharmaqo-labs": {
       "url": "/product/oxydrol-pharmaqo-labs",
@@ -916,16 +916,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-oxydrol-pharmaqo-labs",
-      "question": "What is Oxydrol and how do I order it in the UK?",
-      "answer": "Oxydrol is a Pharmaqo Labs injectable steroids product priced at £43.90 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £41.71 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Oxydrol and how do I order it in the USA?",
+      "answer": "Oxydrol is a Pharmaqo Labs injectable steroids product priced at $55.75 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $52.96 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 53,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/buy-t3-pharmaqo-online-uk": {
       "url": "/product/buy-t3-pharmaqo-online-uk",
@@ -934,15 +934,15 @@
       "exclusionReason": null,
       "id": "qa-prod-buy-t3-pharmaqo-online-uk",
       "question": "Where can I buy T3 – PharmaQo 25mcg by Pharmaqo Labs online?",
-      "answer": "T3 – PharmaQo 25mcg is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £40.00 per unit. Its profile lists listed at 12.5-25 mcg per day. Automatic bulk tiers reduce pricing to £34.00 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "T3 – PharmaQo 25mcg is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $50.80 per unit. Its profile lists listed at 12.5-25 mcg per day. Automatic bulk tiers reduce pricing to $43.18 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 52,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/bulking-tablets-stack-oral-only-pharmaqo-labs": {
       "url": "/product/bulking-tablets-stack-oral-only-pharmaqo-labs",
@@ -951,15 +951,15 @@
       "exclusionReason": null,
       "id": "qa-prod-bulking-tablets-stack-oral-only-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Bulking Tablets Stack (Oral only)?",
-      "answer": "Bulking Tablets Stack (Oral only) by Pharmaqo Labs retails at £112.88 in the Bundle Deals range, scaling to £107.24 at 10 units and £95.95 at 100 units. Stocked in the Bundle Deals range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Bulking Tablets Stack (Oral only) by Pharmaqo Labs retails at $143.36 in the Bundle Deals range, scaling to $136.19 at 10 units and $121.86 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 57,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/ment-50-pharmaqo-labs": {
       "url": "/product/ment-50-pharmaqo-labs",
@@ -967,16 +967,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-ment-50-pharmaqo-labs",
-      "question": "How is Ment 50 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Ment 50 in the Injectable Steroids category at £75.89 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Ment 50 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Ment 50 in the Injectable Steroids category at $96.38 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/androbolan-400-pharmaqo-labs": {
       "url": "/product/androbolan-400-pharmaqo-labs",
@@ -984,16 +984,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-androbolan-400-pharmaqo-labs",
-      "question": "What is Androbolan 400 and how do I order it in the UK?",
-      "answer": "Androbolan 400 is a Pharmaqo Labs injectable steroids product priced at £75.90 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £72.11 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Androbolan 400 and how do I order it in the USA?",
+      "answer": "Androbolan 400 is a Pharmaqo Labs injectable steroids product priced at $96.39 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $91.57 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 54,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/mgf-pharmaqo-labs": {
       "url": "/product/mgf-pharmaqo-labs",
@@ -1002,15 +1002,15 @@
       "exclusionReason": null,
       "id": "qa-prod-mgf-pharmaqo-labs",
       "question": "Where can I buy MGF by Pharmaqo Labs online?",
-      "answer": "MGF is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £39.00 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £33.15 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "MGF is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $49.53 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $42.10 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 50,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/lgd-403-12mg-pharmaqo-labs": {
       "url": "/product/lgd-403-12mg-pharmaqo-labs",
@@ -1019,15 +1019,15 @@
       "exclusionReason": null,
       "id": "qa-prod-lgd-403-12mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for LGD 4033?",
-      "answer": "LGD 4033 by Pharmaqo Labs retails at £54.42 in the Oral Steroids range, scaling to £51.70 at 10 units and £46.26 at 100 units. Its profile lists supplied as oral capsules. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "LGD 4033 by Pharmaqo Labs retails at $69.11 in the Oral Steroids range, scaling to $65.65 at 10 units and $58.74 at 100 units. Its profile lists supplied as oral capsules. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 50,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenbolone-hex-100mg-pharmaqo-labs-amps": {
       "url": "/product/trenbolone-hex-100mg-pharmaqo-labs-amps",
@@ -1035,16 +1035,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-hex-100mg-pharmaqo-labs-amps",
-      "question": "How is Trenbolone Hex 100mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Trenbolone Hex 100mg – PharmaQo Labs [Amps] in the Injectable Steroids category at £68.91 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Trenbolone Hex 100mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Trenbolone Hex 100mg – PharmaQo Labs [Amps] in the Injectable Steroids category at $87.52 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 59,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/fermaprovi-5mg-100-tabs-pharmaqo-labs": {
       "url": "/product/fermaprovi-5mg-100-tabs-pharmaqo-labs",
@@ -1052,16 +1052,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-fermaprovi-5mg-100-tabs-pharmaqo-labs",
-      "question": "What is FermaProvi 5mg 100 tabs and how do I order it in the UK?",
-      "answer": "FermaProvi 5mg 100 tabs is a Pharmaqo Labs oral steroids product priced at £38.90 per unit on pharmaqo.co.uk. Stocked in the Oral Steroids range for UK and EU dispatch. Orders of 10+ units drop to £36.96 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is FermaProvi 5mg 100 tabs and how do I order it in the USA?",
+      "answer": "FermaProvi 5mg 100 tabs is a Pharmaqo Labs oral steroids product priced at $49.40 per unit on pharmaqolabss.com. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $46.93 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 56,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/fermawin-2-5mg-100-tabs-pharmaqo-labs": {
       "url": "/product/fermawin-2-5mg-100-tabs-pharmaqo-labs",
@@ -1070,15 +1070,15 @@
       "exclusionReason": null,
       "id": "qa-prod-fermawin-2-5mg-100-tabs-pharmaqo-labs",
       "question": "Where can I buy FermaWin 2.5mg 100 tabs by Pharmaqo Labs online?",
-      "answer": "FermaWin 2.5mg 100 tabs is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £31.90 per unit. Stocked in the Oral Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £27.12 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "FermaWin 2.5mg 100 tabs is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $40.51 per unit. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $34.43 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 53,
+      "wordCount": 57,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/methyltrienolone-1mg-pharmaqo-labs": {
       "url": "/product/methyltrienolone-1mg-pharmaqo-labs",
@@ -1087,15 +1087,15 @@
       "exclusionReason": null,
       "id": "qa-prod-methyltrienolone-1mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Methyltrienolone 1mg?",
-      "answer": "Methyltrienolone 1mg by Pharmaqo Labs retails at £48.90 in the Injectable Steroids range, scaling to £46.46 at 10 units and £41.57 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Methyltrienolone 1mg by Pharmaqo Labs retails at $62.10 in the Injectable Steroids range, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 54,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/halotestin-pharmaqo-labs-10mg-60tabs": {
       "url": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
@@ -1103,16 +1103,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-halotestin-pharmaqo-labs-10mg-60tabs",
-      "question": "How is Halotestin – Pharmaqo Labs [10mg/60tabs] supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Halotestin – Pharmaqo Labs [10mg/60tabs] in the Oral Steroids category at £59.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Oral Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Halotestin – Pharmaqo Labs [10mg/60tabs] supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Halotestin – Pharmaqo Labs [10mg/60tabs] in the Oral Steroids category at $76.07 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 57,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/masteron-p-pharmaqo-labs": {
       "url": "/product/masteron-p-pharmaqo-labs",
@@ -1120,16 +1120,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-masteron-p-pharmaqo-labs",
-      "question": "What is Drostanolone-P 100 and how do I order it in the UK?",
-      "answer": "Drostanolone-P 100 is a Pharmaqo Labs injectable steroids product priced at £39.90 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £37.91 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Drostanolone-P 100 and how do I order it in the USA?",
+      "answer": "Drostanolone-P 100 is a Pharmaqo Labs injectable steroids product priced at $50.67 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $48.14 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 54,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills": {
       "url": "/product/dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills",
@@ -1138,15 +1138,15 @@
       "exclusionReason": null,
       "id": "qa-prod-dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills",
       "question": "Where can I buy Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills) by Pharmaqo Labs online?",
-      "answer": "Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills) is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £54.90 per unit. Stocked in the Oral Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £46.67 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills) is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $69.72 per unit. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $59.26 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 58,
+      "wordCount": 62,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/cutting-stack-injectable-tablets-pharmaqo-labs": {
       "url": "/product/cutting-stack-injectable-tablets-pharmaqo-labs",
@@ -1155,15 +1155,15 @@
       "exclusionReason": null,
       "id": "qa-prod-cutting-stack-injectable-tablets-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Cutting Stack (Injectable + Tablets)?",
-      "answer": "Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at £235.28 in the Bundle Deals range, scaling to £223.52 at 10 units and £199.99 at 100 units. Stocked in the Bundle Deals range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at $298.81 in the Bundle Deals range, scaling to $283.87 at 10 units and $253.99 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 57,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/beginners-bulking-stack-injectable-tablets-pharmaqo-labs": {
       "url": "/product/beginners-bulking-stack-injectable-tablets-pharmaqo-labs",
@@ -1171,16 +1171,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-beginners-bulking-stack-injectable-tablets-pharmaqo-labs",
-      "question": "How is Beginners Bulking Stack (Injectable + Tablets) supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Beginners Bulking Stack (Injectable + Tablets) in the Bundle Deals category at £220.68 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Bundle Deals range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Beginners Bulking Stack (Injectable + Tablets) supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Beginners Bulking Stack (Injectable + Tablets) in the Bundle Deals category at $280.26 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 58,
+      "wordCount": 62,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/weight-loss-tablets-stack-pharmaqo-labs": {
       "url": "/product/weight-loss-tablets-stack-pharmaqo-labs",
@@ -1188,16 +1188,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-weight-loss-tablets-stack-pharmaqo-labs",
-      "question": "What is Weight Loss Tablets Stack and how do I order it in the UK?",
-      "answer": "Weight Loss Tablets Stack is a Pharmaqo Labs bundle deals product priced at £151.29 per unit on pharmaqo.co.uk. Stocked in the Bundle Deals range for UK and EU dispatch. Orders of 10+ units drop to £143.73 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Weight Loss Tablets Stack and how do I order it in the USA?",
+      "answer": "Weight Loss Tablets Stack is a Pharmaqo Labs bundle deals product priced at $192.14 per unit on pharmaqolabss.com. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $182.53 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 56,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/bulking-stack-injectable-tablets-pharmaqo-labs": {
       "url": "/product/bulking-stack-injectable-tablets-pharmaqo-labs",
@@ -1206,15 +1206,15 @@
       "exclusionReason": null,
       "id": "qa-prod-bulking-stack-injectable-tablets-pharmaqo-labs",
       "question": "Where can I buy Bulking Stack Injectable & Tablets by Pharmaqo Labs online?",
-      "answer": "Bulking Stack Injectable & Tablets is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £248.67 per unit. Stocked in the Bundle Deals range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £211.37 at 100 units, with 5% off via Cryptocurrency. Compare options in the Bundle Deals catalog below.",
+      "answer": "Bulking Stack Injectable & Tablets is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $315.81 per unit. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $268.44 at 100 units, with 5% off via Cryptocurrency. Compare options in the Bundle Deals catalog below.",
       "link": {
         "href": "/category/bundle-deals",
         "anchor": "Bundle Deals catalog"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/cutting-tablets-stack-oral-only-pharmaqo-labs": {
       "url": "/product/cutting-tablets-stack-oral-only-pharmaqo-labs",
@@ -1223,15 +1223,15 @@
       "exclusionReason": null,
       "id": "qa-prod-cutting-tablets-stack-oral-only-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Cutting Tablets Stack (Oral only)?",
-      "answer": "Cutting Tablets Stack (Oral only) by Pharmaqo Labs retails at £186.47 in the Bundle Deals range, scaling to £177.15 at 10 units and £158.50 at 100 units. Stocked in the Bundle Deals range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Cutting Tablets Stack (Oral only) by Pharmaqo Labs retails at $236.82 in the Bundle Deals range, scaling to $224.98 at 10 units and $201.30 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 57,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/yk11-5mg-pharmaqo-labs": {
       "url": "/product/yk11-5mg-pharmaqo-labs",
@@ -1239,16 +1239,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-yk11-5mg-pharmaqo-labs",
-      "question": "How is YK11 5MG supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies YK11 5MG in the Sarms category at £38.90 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists supplied as oral solutions. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is YK11 5MG supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies YK11 5MG in the Sarms category at $49.40 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists supplied as oral solutions. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 49,
+      "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/sr-9009-pharmaqo-labs": {
       "url": "/product/sr-9009-pharmaqo-labs",
@@ -1256,16 +1256,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-sr-9009-pharmaqo-labs",
-      "question": "What is SR-9009 and how do I order it in the UK?",
-      "answer": "SR-9009 is a Pharmaqo Labs sarms product priced at £77.00 per unit on pharmaqo.co.uk. Its profile lists supplied as oral solutions. Orders of 10+ units drop to £73.15 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is SR-9009 and how do I order it in the USA?",
+      "answer": "SR-9009 is a Pharmaqo Labs sarms product priced at $97.79 per unit on pharmaqolabss.com. Its profile lists supplied as oral solutions. Orders of 10+ units drop to $92.90 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 48,
+      "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/npp-pharmaqo-labs": {
       "url": "/product/npp-pharmaqo-labs",
@@ -1274,15 +1274,15 @@
       "exclusionReason": null,
       "id": "qa-prod-npp-pharmaqo-labs",
       "question": "Where can I buy NPP by Pharmaqo Labs online?",
-      "answer": "NPP is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £38.90 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £33.07 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "NPP is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $49.40 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $41.99 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 50,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/beginners-cutting-stack-injectable-tablets-pharmaqo-labs": {
       "url": "/product/beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
@@ -1291,15 +1291,15 @@
       "exclusionReason": null,
       "id": "qa-prod-beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Beginners Cutting Stack (Injectable + Tablets)?",
-      "answer": "Beginners Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at £192.27 in the Bundle Deals range, scaling to £182.66 at 10 units and £163.43 at 100 units. Stocked in the Bundle Deals range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Beginners Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at $244.18 in the Bundle Deals range, scaling to $231.97 at 10 units and $207.55 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 58,
+      "wordCount": 65,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testosterone-aq-50-pharmaqo-labs": {
       "url": "/product/testosterone-aq-50-pharmaqo-labs",
@@ -1307,16 +1307,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-testosterone-aq-50-pharmaqo-labs",
-      "question": "How is Testosterone-AQ 50 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Testosterone-AQ 50 in the Injectable Steroids category at £40.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Testosterone-AQ 50 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Testosterone-AQ 50 in the Injectable Steroids category at $51.94 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/caber-cabergoline-pharmaqo-labs-10tab1mg": {
       "url": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
@@ -1324,16 +1324,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-caber-cabergoline-pharmaqo-labs-10tab1mg",
-      "question": "What is Caber Cabergoline – Pharmaqo Labs [10tab/1mg] and how do I order it in the UK?",
-      "answer": "Caber Cabergoline – Pharmaqo Labs [10tab/1mg] is a Pharmaqo Labs oral steroids product priced at £79.90 per unit on pharmaqo.co.uk. Stocked in the Oral Steroids range for UK and EU dispatch. Orders of 10+ units drop to £75.91 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Caber Cabergoline – Pharmaqo Labs [10tab/1mg] and how do I order it in the USA?",
+      "answer": "Caber Cabergoline – Pharmaqo Labs [10tab/1mg] is a Pharmaqo Labs oral steroids product priced at $101.47 per unit on pharmaqolabss.com. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $96.40 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 58,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/pharmaqo-labs-ultimate-precontest-stack": {
       "url": "/product/pharmaqo-labs-ultimate-precontest-stack",
@@ -1342,15 +1342,15 @@
       "exclusionReason": null,
       "id": "qa-prod-pharmaqo-labs-ultimate-precontest-stack",
       "question": "Where can I buy PharmaQo Labs Ultimate Pre-contest Hardness Stack by Pharmaqo Labs online?",
-      "answer": "PharmaQo Labs Ultimate Pre-contest Hardness Stack is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £250.00 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £212.50 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "PharmaQo Labs Ultimate Pre-contest Hardness Stack is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $317.50 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $269.88 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 55,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/sarms-advanced-hardness-stack": {
       "url": "/product/sarms-advanced-hardness-stack",
@@ -1359,15 +1359,15 @@
       "exclusionReason": null,
       "id": "qa-prod-sarms-advanced-hardness-stack",
       "question": "What are the key details and bulk pricing for Sarms Advanced Hardness Stack?",
-      "answer": "Sarms Advanced Hardness Stack by Pharmaqo Labs retails at £130.00 in the Fat Burner range, scaling to £123.50 at 10 units and £110.50 at 100 units. Stocked in the Fat Burner range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Sarms Advanced Hardness Stack by Pharmaqo Labs retails at $165.10 in the Fat Burner range, scaling to $156.85 at 10 units and $140.34 at 100 units. Stocked in the Fat Burner range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 56,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/primobolan-depot-pharmaqo-labs": {
       "url": "/product/primobolan-depot-pharmaqo-labs",
@@ -1375,16 +1375,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-primobolan-depot-pharmaqo-labs",
-      "question": "How is Primobolan Depot 100 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Primobolan Depot 100 in the Injectable Steroids category at £55.00 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists supplied as injectable solution. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Primobolan Depot 100 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Primobolan Depot 100 in the Injectable Steroids category at $69.85 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists supplied as injectable solution. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 51,
+      "wordCount": 52,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/fastrip150-pharmaqo-labs": {
       "url": "/product/fastrip150-pharmaqo-labs",
@@ -1392,16 +1392,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-fastrip150-pharmaqo-labs",
-      "question": "What is Fastrip150 and how do I order it in the UK?",
-      "answer": "Fastrip150 is a Pharmaqo Labs injectable steroids product priced at £48.90 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £46.46 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Fastrip150 and how do I order it in the USA?",
+      "answer": "Fastrip150 is a Pharmaqo Labs injectable steroids product priced at $62.10 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $59.00 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 53,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/clomid-50mg-pharmaqo-labs": {
       "url": "/product/clomid-50mg-pharmaqo-labs",
@@ -1410,15 +1410,15 @@
       "exclusionReason": null,
       "id": "qa-prod-clomid-50mg-pharmaqo-labs",
       "question": "Where can I buy Clomid 50mg by Pharmaqo Labs online?",
-      "answer": "Clomid 50mg is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £40.90 per unit. Its profile lists active compound Clomifene Citrate or Clomiphene Citrate. Automatic bulk tiers reduce pricing to £34.77 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "Clomid 50mg is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $51.94 per unit. Its profile lists active compound Clomifene Citrate or Clomiphene Citrate. Automatic bulk tiers reduce pricing to $44.15 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 50,
+      "wordCount": 51,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trt-formula-pharmaqo-labs-200-5mg": {
       "url": "/product/trt-formula-pharmaqo-labs-200-5mg",
@@ -1427,15 +1427,15 @@
       "exclusionReason": null,
       "id": "qa-prod-trt-formula-pharmaqo-labs-200-5mg",
       "question": "What are the key details and bulk pricing for TRT Formula – PharmaQo Labs [200.5mg]?",
-      "answer": "TRT Formula – PharmaQo Labs [200.5mg] by Pharmaqo Labs retails at £38.90 in the Injectable Steroids range, scaling to £36.96 at 10 units and £33.07 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "TRT Formula – PharmaQo Labs [200.5mg] by Pharmaqo Labs retails at $49.40 in the Injectable Steroids range, scaling to $46.93 at 10 units and $41.99 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 58,
+      "wordCount": 65,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenbolone-aq-50-pharmaqo-labs": {
       "url": "/product/trenbolone-aq-50-pharmaqo-labs",
@@ -1443,16 +1443,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-aq-50-pharmaqo-labs",
-      "question": "How is TRENBOLONE-AQ 50 PharmaQo Labs supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies TRENBOLONE-AQ 50 PharmaQo Labs in the Injectable Steroids category at £48.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is TRENBOLONE-AQ 50 PharmaQo Labs supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies TRENBOLONE-AQ 50 PharmaQo Labs in the Injectable Steroids category at $62.10 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 56,
+      "wordCount": 60,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs": {
       "url": "/product/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
@@ -1460,16 +1460,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
-      "question": "What is DHB 1-Testosterone Cypionate (Test Cyp – DHB) and how do I order it in the UK?",
-      "answer": "DHB 1-Testosterone Cypionate (Test Cyp – DHB) is a Pharmaqo Labs injectable steroids product priced at £49.00 per unit on pharmaqo.co.uk. Its profile lists supplied as available in glass bottles. Orders of 10+ units drop to £46.55 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is DHB 1-Testosterone Cypionate (Test Cyp – DHB) and how do I order it in the USA?",
+      "answer": "DHB 1-Testosterone Cypionate (Test Cyp – DHB) is a Pharmaqo Labs injectable steroids product priced at $62.23 per unit on pharmaqolabss.com. Its profile lists supplied as available in glass bottles. Orders of 10+ units drop to $59.12 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 57,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/superdrol-10mg-100-tabs-pharmaqo-labs": {
       "url": "/product/superdrol-10mg-100-tabs-pharmaqo-labs",
@@ -1478,15 +1478,15 @@
       "exclusionReason": null,
       "id": "qa-prod-superdrol-10mg-100-tabs-pharmaqo-labs",
       "question": "Where can I buy Superdrol 10mg / 100 tabs by Pharmaqo Labs online?",
-      "answer": "Superdrol 10mg / 100 tabs is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £53.90 per unit. Stocked in the Oral Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £45.82 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "Superdrol 10mg / 100 tabs is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $68.45 per unit. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $58.18 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/primobol-5mg-pharmaqo-labs": {
       "url": "/product/primobol-5mg-pharmaqo-labs",
@@ -1495,15 +1495,15 @@
       "exclusionReason": null,
       "id": "qa-prod-primobol-5mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Primobol 5mg?",
-      "answer": "Primobol 5mg by Pharmaqo Labs retails at £42.90 in the Oral Steroids range, scaling to £40.76 at 10 units and £36.47 at 100 units. Its profile lists supplied as oral tablets (5 mg per tablet). Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Primobol 5mg by Pharmaqo Labs retails at $54.48 in the Oral Steroids range, scaling to $51.76 at 10 units and $46.31 at 100 units. Its profile lists supplied as oral tablets (5 mg per tablet). Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps": {
       "url": "/product/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
@@ -1511,16 +1511,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
-      "question": "How is Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] in the Injectable Steroids category at £50.00 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists supplied as sterile, oil-based injectable. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] in the Injectable Steroids category at $63.50 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists supplied as sterile, oil-based injectable. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 58,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/mt-2-melanotan-10mg-pharmaqo-labs": {
       "url": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
@@ -1528,16 +1528,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-mt-2-melanotan-10mg-pharmaqo-labs",
-      "question": "What is MT-2 MELANOTAN 10mg and how do I order it in the UK?",
-      "answer": "MT-2 MELANOTAN 10mg is a Pharmaqo Labs injectable steroids product priced at £35.90 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £34.11 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is MT-2 MELANOTAN 10mg and how do I order it in the USA?",
+      "answer": "MT-2 MELANOTAN 10mg is a Pharmaqo Labs injectable steroids product priced at $45.59 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $43.31 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 55,
+      "wordCount": 60,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/drostanolone-e-200mg-pharmaqo-labs-amps": {
       "url": "/product/drostanolone-e-200mg-pharmaqo-labs-amps",
@@ -1546,15 +1546,15 @@
       "exclusionReason": null,
       "id": "qa-prod-drostanolone-e-200mg-pharmaqo-labs-amps",
       "question": "Where can I buy Drostanolone E 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs online?",
-      "answer": "Drostanolone E 200mg – PharmaQo Labs [Amps] is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £41.90 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £35.62 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Drostanolone E 200mg – PharmaQo Labs [Amps] is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $53.21 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $45.23 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 56,
+      "wordCount": 60,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testoprop-100-pharmaqo-labs": {
       "url": "/product/testoprop-100-pharmaqo-labs",
@@ -1563,15 +1563,15 @@
       "exclusionReason": null,
       "id": "qa-prod-testoprop-100-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for TestoProp 100?",
-      "answer": "TestoProp 100 by Pharmaqo Labs retails at £32.90 in the Injectable Steroids range, scaling to £31.26 at 10 units and £27.97 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "TestoProp 100 by Pharmaqo Labs retails at $41.78 in the Injectable Steroids range, scaling to $39.69 at 10 units and $35.51 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 54,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/eq-tren-400mg-pharmaqo-labs": {
       "url": "/product/eq-tren-400mg-pharmaqo-labs",
@@ -1579,16 +1579,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-eq-tren-400mg-pharmaqo-labs",
-      "question": "How is EQ-TREN 400mg PharmaQo Labs supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies EQ-TREN 400mg PharmaQo Labs in the Injectable Steroids category at £60.00 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists active compound 200mg Boldenone Undecylenate + 200mg Trenbolone Enanthate. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is EQ-TREN 400mg PharmaQo Labs supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies EQ-TREN 400mg PharmaQo Labs in the Injectable Steroids category at $76.20 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists active compound 200mg Boldenone Undecylenate + 200mg Trenbolone Enanthate. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 57,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/mk677-25mg-pharmaqo-labs": {
       "url": "/product/mk677-25mg-pharmaqo-labs",
@@ -1596,16 +1596,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-mk677-25mg-pharmaqo-labs",
-      "question": "What is MK677 25MG and how do I order it in the UK?",
-      "answer": "MK677 25MG is a Pharmaqo Labs oral steroids product priced at £75.90 per unit on pharmaqo.co.uk. Its profile lists supplied as oral capsules. Orders of 10+ units drop to £72.11 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is MK677 25MG and how do I order it in the USA?",
+      "answer": "MK677 25MG is a Pharmaqo Labs oral steroids product priced at $96.39 per unit on pharmaqolabss.com. Its profile lists supplied as oral capsules. Orders of 10+ units drop to $91.57 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 50,
+      "wordCount": 52,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/xxx-tabs-pharmaqo-labs": {
       "url": "/product/xxx-tabs-pharmaqo-labs",
@@ -1614,15 +1614,15 @@
       "exclusionReason": null,
       "id": "qa-prod-xxx-tabs-pharmaqo-labs",
       "question": "Where can I buy XXX Tabs by Pharmaqo Labs online?",
-      "answer": "XXX Tabs is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £54.00 per unit. Stocked in the Oral Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £45.90 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "XXX Tabs is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $68.58 per unit. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $58.29 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/bpc-157-pharmaqo-labs-5mg": {
       "url": "/product/bpc-157-pharmaqo-labs-5mg",
@@ -1631,15 +1631,15 @@
       "exclusionReason": null,
       "id": "qa-prod-bpc-157-pharmaqo-labs-5mg",
       "question": "What are the key details and bulk pricing for BPC-157 – PharmaQo Labs [5mg]?",
-      "answer": "BPC-157 – PharmaQo Labs [5mg] by Pharmaqo Labs retails at £48.90 in the Injectable Steroids range, scaling to £46.46 at 10 units and £41.57 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "BPC-157 – PharmaQo Labs [5mg] by Pharmaqo Labs retails at $62.10 in the Injectable Steroids range, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 57,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/drostanolone-e-100mg-pharmaqo": {
       "url": "/product/drostanolone-e-100mg-pharmaqo",
@@ -1647,16 +1647,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-drostanolone-e-100mg-pharmaqo",
-      "question": "How is Drostanolone P 100mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Drostanolone P 100mg – PharmaQo Labs [Amps] in the Injectable Steroids category at £50.00 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Drostanolone P 100mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Drostanolone P 100mg – PharmaQo Labs [Amps] in the Injectable Steroids category at $63.50 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 59,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/super-lean-tab-pharmaqo-labs-60tabs-100mg": {
       "url": "/product/super-lean-tab-pharmaqo-labs-60tabs-100mg",
@@ -1664,16 +1664,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-super-lean-tab-pharmaqo-labs-60tabs-100mg",
-      "question": "What is Super Lean Tab – Pharmaqo Labs [60tabs/100mg] and how do I order it in the UK?",
-      "answer": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg] is a Pharmaqo Labs oral steroids product priced at £79.91 per unit on pharmaqo.co.uk. Stocked in the Oral Steroids range for UK and EU dispatch. Orders of 10+ units drop to £75.91 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Super Lean Tab – Pharmaqo Labs [60tabs/100mg] and how do I order it in the USA?",
+      "answer": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg] is a Pharmaqo Labs oral steroids product priced at $101.49 per unit on pharmaqolabss.com. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $96.42 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 59,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/masteron-p-100-pharmaqo-labs": {
       "url": "/product/masteron-p-100-pharmaqo-labs",
@@ -1682,15 +1682,15 @@
       "exclusionReason": null,
       "id": "qa-prod-masteron-p-100-pharmaqo-labs",
       "question": "Where can I buy Masteron-P 100 by Pharmaqo Labs online?",
-      "answer": "Masteron-P 100 is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £39.90 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £33.92 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Masteron-P 100 is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $50.67 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $43.07 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenbolone-e-200mg-pharmaqo-labs-amps": {
       "url": "/product/trenbolone-e-200mg-pharmaqo-labs-amps",
@@ -1699,15 +1699,15 @@
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-e-200mg-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Trenbolone E 200mg – PharmaQo Labs [Amps]?",
-      "answer": "Trenbolone E 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at £65.91 in the Injectable Steroids range, scaling to £62.61 at 10 units and £56.02 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Trenbolone E 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $83.71 in the Injectable Steroids range, scaling to $79.52 at 10 units and $71.15 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 59,
+      "wordCount": 66,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/nandrolone-d-300mg-pharmaqo-labs-amps": {
       "url": "/product/nandrolone-d-300mg-pharmaqo-labs-amps",
@@ -1715,16 +1715,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-nandrolone-d-300mg-pharmaqo-labs-amps",
-      "question": "How is Nandrolone D 300mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Nandrolone D 300mg – PharmaQo Labs [Amps] in the Injectable Steroids category at £48.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Nandrolone D 300mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Nandrolone D 300mg – PharmaQo Labs [Amps] in the Injectable Steroids category at $62.10 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 59,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/ostarine-mk2866-pharmaqo-labs": {
       "url": "/product/ostarine-mk2866-pharmaqo-labs",
@@ -1732,16 +1732,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-ostarine-mk2866-pharmaqo-labs",
-      "question": "What is OSTARINE MK2866 and how do I order it in the UK?",
-      "answer": "OSTARINE MK2866 is a Pharmaqo Labs sarms product priced at £48.90 per unit on pharmaqo.co.uk. Its profile lists supplied as tablets. Orders of 10+ units drop to £46.46 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is OSTARINE MK2866 and how do I order it in the USA?",
+      "answer": "OSTARINE MK2866 is a Pharmaqo Labs sarms product priced at $62.10 per unit on pharmaqolabss.com. Its profile lists supplied as tablets. Orders of 10+ units drop to $59.00 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 48,
+      "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/winstrol-100-inject-pharmaqo-labs": {
       "url": "/product/winstrol-100-inject-pharmaqo-labs",
@@ -1750,15 +1750,15 @@
       "exclusionReason": null,
       "id": "qa-prod-winstrol-100-inject-pharmaqo-labs",
       "question": "Where can I buy Winstrol 100 (Inject.) by Pharmaqo Labs online?",
-      "answer": "Winstrol 100 (Inject.) is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £42.90 per unit. Stocked in the Injectable Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £36.47 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Winstrol 100 (Inject.) is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $54.48 per unit. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $46.31 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 52,
+      "wordCount": 56,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testosterone-c-200mg-pharmaqo-labs-amps": {
       "url": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
@@ -1767,15 +1767,15 @@
       "exclusionReason": null,
       "id": "qa-prod-testosterone-c-200mg-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Testosterone C 200mg – PharmaQo Labs [Amps]?",
-      "answer": "Testosterone C 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at £48.90 in the Testosterone range, scaling to £46.46 at 10 units and £41.57 at 100 units. Stocked in the Testosterone range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Testosterone C 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $62.10 in the Testosterone range, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Testosterone range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 57,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/eq-test-500mg-pharmaqo-labs": {
       "url": "/product/eq-test-500mg-pharmaqo-labs",
@@ -1783,16 +1783,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-eq-test-500mg-pharmaqo-labs",
-      "question": "How is EQ-Test 500mg supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies EQ-Test 500mg in the Injectable Steroids category at £76.00 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists active compound Boldenone Undecylenate (200mg) + Testosterone Enanthate (300mg). Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is EQ-Test 500mg supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies EQ-Test 500mg in the Injectable Steroids category at $96.52 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists active compound Boldenone Undecylenate (200mg) + Testosterone Enanthate (300mg). Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 55,
+      "wordCount": 56,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testosterone-p-100mg-pharmaqo-labs-amps": {
       "url": "/product/testosterone-p-100mg-pharmaqo-labs-amps",
@@ -1800,16 +1800,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-testosterone-p-100mg-pharmaqo-labs-amps",
-      "question": "What is Testosterone P 100mg – PharmaQo Labs [Amps] and how do I order it in the UK?",
-      "answer": "Testosterone P 100mg – PharmaQo Labs [Amps] is a Pharmaqo Labs injectable steroids product priced at £32.90 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £31.26 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Testosterone P 100mg – PharmaQo Labs [Amps] and how do I order it in the USA?",
+      "answer": "Testosterone P 100mg – PharmaQo Labs [Amps] is a Pharmaqo Labs injectable steroids product priced at $41.78 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $39.69 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 59,
+      "wordCount": 64,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/tadalafil-pharmaqo-labs-50tab20mg": {
       "url": "/product/tadalafil-pharmaqo-labs-50tab20mg",
@@ -1818,15 +1818,15 @@
       "exclusionReason": null,
       "id": "qa-prod-tadalafil-pharmaqo-labs-50tab20mg",
       "question": "Where can I buy Tadalafil – Pharmaqo Labs [50tab/20mg] by Pharmaqo Labs online?",
-      "answer": "Tadalafil – Pharmaqo Labs [50tab/20mg] is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £49.90 per unit. Stocked in the Oral Steroids range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £42.42 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
+      "answer": "Tadalafil – Pharmaqo Labs [50tab/20mg] is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $63.37 per unit. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $53.86 at 100 units, with 5% off via Cryptocurrency. Compare options in the Oral Steroids catalog below.",
       "link": {
         "href": "/category/oral-steroids",
         "anchor": "Oral Steroids catalog"
       },
-      "wordCount": 54,
+      "wordCount": 58,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/dianabolan-50-pharmaqo-labs": {
       "url": "/product/dianabolan-50-pharmaqo-labs",
@@ -1835,15 +1835,15 @@
       "exclusionReason": null,
       "id": "qa-prod-dianabolan-50-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Dianabolan 50?",
-      "answer": "Dianabolan 50 by Pharmaqo Labs retails at £41.90 in the Injectable Steroids range, scaling to £39.81 at 10 units and £35.62 at 100 units. Its profile lists active compound Metandienone, also known as methandienone or methandrostenolone. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Dianabolan 50 by Pharmaqo Labs retails at $53.21 in the Injectable Steroids range, scaling to $50.55 at 10 units and $45.23 at 100 units. Its profile lists active compound Metandienone, also known as methandienone or methandrostenolone. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 55,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/ett-500-pharmaqo-labs": {
       "url": "/product/ett-500-pharmaqo-labs",
@@ -1851,16 +1851,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-ett-500-pharmaqo-labs",
-      "question": "How is ETT-500 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies ETT-500 in the Injectable Steroids category at £58.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is ETT-500 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies ETT-500 in the Injectable Steroids category at $74.80 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 53,
+      "wordCount": 57,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/gw-501516-cardarine-20mg-pharmaqo-labs": {
       "url": "/product/gw-501516-cardarine-20mg-pharmaqo-labs",
@@ -1868,16 +1868,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-gw-501516-cardarine-20mg-pharmaqo-labs",
-      "question": "What is GW 501516 Cardarine 20mg and how do I order it in the UK?",
-      "answer": "GW 501516 Cardarine 20mg is a Pharmaqo Labs fat burner product priced at £61.90 per unit on pharmaqo.co.uk. Stocked in the Fat Burner range for UK and EU dispatch. Orders of 10+ units drop to £58.81 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is GW 501516 Cardarine 20mg and how do I order it in the USA?",
+      "answer": "GW 501516 Cardarine 20mg is a Pharmaqo Labs fat burner product priced at $78.61 per unit on pharmaqolabss.com. Stocked in the Fat Burner range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $74.68 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 56,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/trenbolone-acetate-100mg-pharmaqo-labs-amps": {
       "url": "/product/trenbolone-acetate-100mg-pharmaqo-labs-amps",
@@ -1886,15 +1886,15 @@
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-acetate-100mg-pharmaqo-labs-amps",
       "question": "Where can I buy Trenbolone Acetate 100mg – PharmaQo Labs [Amps] by Pharmaqo Labs online?",
-      "answer": "Trenbolone Acetate 100mg – PharmaQo Labs [Amps] is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £47.90 per unit. Its profile lists supplied as ampoules. Automatic bulk tiers reduce pricing to £40.72 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
+      "answer": "Trenbolone Acetate 100mg – PharmaQo Labs [Amps] is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $60.83 per unit. Its profile lists supplied as ampoules. Automatic bulk tiers reduce pricing to $51.71 at 100 units, with 5% off via Cryptocurrency. Compare options in the Injectable Steroids catalog below.",
       "link": {
         "href": "/category/injectable-steroids",
         "anchor": "Injectable Steroids catalog"
       },
-      "wordCount": 51,
+      "wordCount": 52,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/primobolan-methenolone-e-100mg-pharmaqo-labs-amps": {
       "url": "/product/primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
@@ -1903,15 +1903,15 @@
       "exclusionReason": null,
       "id": "qa-prod-primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS]?",
-      "answer": "Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] by Pharmaqo Labs retails at £69.91 in the Injectable Steroids range, scaling to £66.41 at 10 units and £59.42 at 100 units. Stocked in the Injectable Steroids range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] by Pharmaqo Labs retails at $88.79 in the Injectable Steroids range, scaling to $84.35 at 10 units and $75.47 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 59,
+      "wordCount": 66,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/testosterone-e-300mg-pharmaqo-labs-amps": {
       "url": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
@@ -1919,16 +1919,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-testosterone-e-300mg-pharmaqo-labs-amps",
-      "question": "How is Testosterone E 300mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Testosterone E 300mg – PharmaQo Labs [Amps] in the Injectable Steroids category at £59.00 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Testosterone E 300mg – PharmaQo Labs [Amps] supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Testosterone E 300mg – PharmaQo Labs [Amps] in the Injectable Steroids category at $74.93 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 59,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/qomatropin-12mg-36iu-cartridge-pharmaqo-labs": {
       "url": "/product/qomatropin-12mg-36iu-cartridge-pharmaqo-labs",
@@ -1936,16 +1936,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-qomatropin-12mg-36iu-cartridge-pharmaqo-labs",
-      "question": "What is Qomatropin 12mg 36iu Cartridge and how do I order it in the UK?",
-      "answer": "Qomatropin 12mg 36iu Cartridge is a Pharmaqo Labs injectable steroids product priced at £99.01 per unit on pharmaqo.co.uk. Stocked in the Injectable Steroids range for UK and EU dispatch. Orders of 10+ units drop to £94.06 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Qomatropin 12mg 36iu Cartridge and how do I order it in the USA?",
+      "answer": "Qomatropin 12mg 36iu Cartridge is a Pharmaqo Labs injectable steroids product priced at $125.74 per unit on pharmaqolabss.com. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Orders of 10+ units drop to $119.45 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 56,
+      "wordCount": 61,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/tb-500-pharmaqo-labs-10mg": {
       "url": "/product/tb-500-pharmaqo-labs-10mg",
@@ -1954,15 +1954,15 @@
       "exclusionReason": null,
       "id": "qa-prod-tb-500-pharmaqo-labs-10mg",
       "question": "Where can I buy TB-500 – PharmaQo Labs [10mg] by Pharmaqo Labs online?",
-      "answer": "TB-500 – PharmaQo Labs [10mg] is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £48.90 per unit. Stocked in the Needles and Syringes range for UK and EU dispatch. Automatic bulk tiers reduce pricing to £41.57 at 100 units, with 5% off via Cryptocurrency. Compare options in the Needles and Syringes catalog below.",
+      "answer": "TB-500 – PharmaQo Labs [10mg] is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $62.10 per unit. Stocked in the Needles and Syringes range for USA domestic, UK, European, and worldwide dispatch. Automatic bulk tiers reduce pricing to $52.79 at 100 units, with 5% off via Cryptocurrency. Compare options in the Needles and Syringes catalog below.",
       "link": {
         "href": "/category/needles-and-syringes",
         "anchor": "Needles and Syringes catalog"
       },
-      "wordCount": 56,
+      "wordCount": 60,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/sustanon-250-pharmaqo-labs-amps": {
       "url": "/product/sustanon-250-pharmaqo-labs-amps",
@@ -1971,15 +1971,15 @@
       "exclusionReason": null,
       "id": "qa-prod-sustanon-250-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Sustanon 250 – PharmaQo Labs [Amps]?",
-      "answer": "Sustanon 250 – PharmaQo Labs [Amps] by Pharmaqo Labs retails at £44.90 in the Sustanon range, scaling to £42.66 at 10 units and £38.17 at 100 units. Stocked in the Sustanon range for UK and EU dispatch. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Sustanon 250 – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $57.02 in the Sustanon range, scaling to $54.17 at 10 units and $48.47 at 100 units. Stocked in the Sustanon range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 56,
+      "wordCount": 63,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/primobolan175-pharmaqo-labs": {
       "url": "/product/primobolan175-pharmaqo-labs",
@@ -1987,16 +1987,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-primobolan175-pharmaqo-labs",
-      "question": "How is Primobolan Depot 175 supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Primobolan Depot 175 in the Injectable Steroids category at £87.90 per unit, dispatched same working day for UK orders before 2 pm. Stocked in the Injectable Steroids range for UK and EU dispatch. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Primobolan Depot 175 supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Primobolan Depot 175 in the Injectable Steroids category at $111.63 per unit, dispatched same business day for USA orders before 2 pm EST. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 55,
+      "wordCount": 59,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/old-scool-cut-cycle": {
       "url": "/product/old-scool-cut-cycle",
@@ -2004,16 +2004,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-old-scool-cut-cycle",
-      "question": "What is Old School Cut Cycle and how do I order it in the UK?",
-      "answer": "Old School Cut Cycle is a Pharmaqo Labs pharmagrade product priced at £618.00 per unit on pharmaqo.co.uk. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Orders of 10+ units drop to £587.10 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Old School Cut Cycle and how do I order it in the USA?",
+      "answer": "Old School Cut Cycle is a Pharmaqo Labs pharmagrade product priced at $784.86 per unit on pharmaqolabss.com. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Orders of 10+ units drop to $745.62 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 53,
+      "wordCount": 55,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/beginner-cut-cycle-pharmaqo-labs-transform-your-physique": {
       "url": "/product/beginner-cut-cycle-pharmaqo-labs-transform-your-physique",
@@ -2022,15 +2022,15 @@
       "exclusionReason": null,
       "id": "qa-prod-beginner-cut-cycle-pharmaqo-labs-transform-your-physique",
       "question": "Where can I buy Beginner Cut Cycle by Pharmaqo Labs online?",
-      "answer": "Beginner Cut Cycle is stocked on pharmaqo.co.uk for UK, European, and worldwide tracked delivery at £261.00 per unit. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Automatic bulk tiers reduce pricing to £221.85 at 100 units, with 5% off via Cryptocurrency. Compare options in the PHARMAGRADE catalog below.",
+      "answer": "Beginner Cut Cycle is stocked on pharmaqolabss.com for USA, UK, European, and worldwide tracked delivery at $331.47 per unit. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Automatic bulk tiers reduce pricing to $281.75 at 100 units, with 5% off via Cryptocurrency. Compare options in the PHARMAGRADE catalog below.",
       "link": {
         "href": "/category/pharmagrade",
         "anchor": "PHARMAGRADE catalog"
       },
-      "wordCount": 49,
+      "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/beginner-bulk-cycle": {
       "url": "/product/beginner-bulk-cycle",
@@ -2039,15 +2039,15 @@
       "exclusionReason": null,
       "id": "qa-prod-beginner-bulk-cycle",
       "question": "What are the key details and bulk pricing for Beginner Bulk Cycle?",
-      "answer": "Beginner Bulk Cycle by Pharmaqo Labs retails at £182.00 in the PHARMAGRADE range, scaling to £172.90 at 10 units and £154.70 at 100 units. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Pay via Bank Transfer or Cryptocurrency (5% off). Explore wholesale bulk tier pricing or review full product specs below.",
+      "answer": "Beginner Bulk Cycle by Pharmaqo Labs retails at $231.14 in the PHARMAGRADE range, scaling to $219.58 at 10 units and $196.47 at 100 units. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore wholesale bulk tier pricing or review product specs below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
       },
-      "wordCount": 52,
+      "wordCount": 56,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/advanced-cut-cycle": {
       "url": "/product/advanced-cut-cycle",
@@ -2055,16 +2055,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-advanced-cut-cycle",
-      "question": "How is Advanced Cut Cycle supplied and shipped from pharmaqo.co.uk?",
-      "answer": "pharmaqo.co.uk supplies Advanced Cut Cycle in the PHARMAGRADE category at £602.00 per unit, dispatched same working day for UK orders before 2 pm. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Independent third-party testing covers purity and potency. Review UK and EU shipping rates and 30-day unopened return terms before checkout.",
+      "question": "How is Advanced Cut Cycle supplied and shipped from pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com supplies Advanced Cut Cycle in the PHARMAGRADE category at $764.54 per unit, dispatched same business day for USA orders before 2 pm EST. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Independent third-party testing covers purity and potency. Review USA and worldwide shipping rates and 30-day unopened return terms before checkout.",
       "link": {
         "href": "/shipping",
-        "anchor": "UK and EU shipping rates"
+        "anchor": "USA and worldwide shipping rates"
       },
-      "wordCount": 52,
+      "wordCount": 53,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/product/advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast": {
       "url": "/product/advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast",
@@ -2072,16 +2072,16 @@
       "status": "done",
       "exclusionReason": null,
       "id": "qa-prod-advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast",
-      "question": "What is Advanced Bulk Cycle and how do I order it in the UK?",
-      "answer": "Advanced Bulk Cycle is a Pharmaqo Labs pharmagrade product priced at £352.00 per unit on pharmaqo.co.uk. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Orders of 10+ units drop to £334.40 each with tracked UK Royal Mail and DPD delivery. Review specifications below or check Pharmaqo lab test results before ordering.",
+      "question": "What is Advanced Bulk Cycle and how do I order it in the USA?",
+      "answer": "Advanced Bulk Cycle is a Pharmaqo Labs pharmagrade product priced at $447.04 per unit on pharmaqolabss.com. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Orders of 10+ units drop to $424.69 each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check Pharmaqo lab test results before ordering.",
       "link": {
         "href": "/lab-test",
         "anchor": "Pharmaqo lab test results"
       },
-      "wordCount": 52,
+      "wordCount": 54,
       "source": "catalog.product + seo/facts.json",
       "schemaOk": true,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/privacy": {
       "url": "/privacy",
@@ -2095,7 +2095,7 @@
       "wordCount": 0,
       "source": "excluded",
       "schemaOk": false,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/terms": {
       "url": "/terms",
@@ -2109,7 +2109,7 @@
       "wordCount": 0,
       "source": "excluded",
       "schemaOk": false,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/cart": {
       "url": "/cart",
@@ -2123,7 +2123,7 @@
       "wordCount": 0,
       "source": "excluded",
       "schemaOk": false,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/checkout": {
       "url": "/checkout",
@@ -2137,7 +2137,7 @@
       "wordCount": 0,
       "source": "excluded",
       "schemaOk": false,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/admin": {
       "url": "/admin",
@@ -2151,7 +2151,7 @@
       "wordCount": 0,
       "source": "excluded",
       "schemaOk": false,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     },
     "/styleguide": {
       "url": "/styleguide",
@@ -2165,7 +2165,7 @@
       "wordCount": 0,
       "source": "excluded",
       "schemaOk": false,
-      "lastGenerated": "2026-12-10"
+      "lastGenerated": "2026-12-14"
     }
   }
 }

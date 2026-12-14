@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:32:00Z",
+  "updatedAt": "2026-12-14T00:00:00Z",
   "policy": "Every indexable content page receives 2 to 3 contextual outbound links to vetted, authoritative, non-competitor HTTPS sources using descriptive non-keyword anchor text.",
   "sources": [
     {
@@ -12,7 +12,7 @@
         "PubChem molecular and safety profiles"
       ],
       "topics": ["product", "category", "lab", "science", "home"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
@@ -25,128 +25,116 @@
         "published clinical research on PubMed"
       ],
       "topics": ["product", "category", "lab", "science", "about", "calculators"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "gov-uk-food-supplements",
-      "domain": "www.gov.uk",
-      "url": "https://www.gov.uk/government/publications/food-supplements-guidance-for-businesses",
+      "id": "fda-dietary-supplements",
+      "domain": "www.fda.gov",
+      "url": "https://www.fda.gov/food/dietary-supplements",
       "anchors": [
-        "UK Government food supplements compliance guidance",
-        "Department of Health & Social Care supplement standards",
-        "official UK food supplement labelling guidance"
+        "US FDA dietary supplement regulatory overview",
+        "FDA dietary supplement labeling & compliance resources",
+        "official US FDA supplement guidance"
       ],
       "topics": ["home", "about", "lab", "terms", "faq", "category", "product"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "uk-legislation-2003",
-      "domain": "www.legislation.gov.uk",
-      "url": "https://www.legislation.gov.uk/uksi/2003/1387/contents/made",
+      "id": "ods-nih",
+      "domain": "ods.od.nih.gov",
+      "url": "https://ods.od.nih.gov/",
       "anchors": [
-        "Food Supplements (England) Regulations 2003",
-        "UK statutory supplement legislation (SI 2003/1387)"
+        "NIH Office of Dietary Supplements (ODS) fact sheets",
+        "National Institutes of Health ODS research reference"
       ],
-      "topics": ["terms", "about", "lab", "faq"],
-      "lastVerified": "2026-12-10",
+      "topics": ["terms", "about", "lab", "faq", "calculators"],
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "efsa-caffeine",
-      "domain": "www.efsa.europa.eu",
-      "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+      "id": "fda-caffeine",
+      "domain": "www.fda.gov",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
       "anchors": [
-        "European Food Safety Authority (EFSA) caffeine guidance",
-        "EFSA scientific opinion on stimulant safety"
+        "US FDA guidance on caffeine and stimulant intake",
+        "FDA consumer reference on stimulant safety"
       ],
       "topics": ["faq", "terms", "calculators", "fat-burner"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "nhs-eat-well",
-      "domain": "www.nhs.uk",
-      "url": "https://www.nhs.uk/live-well/eat-well/",
+      "id": "usda-nutrition",
+      "domain": "www.nutrition.gov",
+      "url": "https://www.nutrition.gov/",
       "anchors": [
-        "NHS Eat Well balanced nutrition guidelines",
-        "official NHS dietary and nutrition advice"
+        "USDA Nutrition.gov balanced dietary guidelines",
+        "official US dietary and nutrition portal"
       ],
       "topics": ["calculators", "home", "about", "terms"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "mhra-uk",
-      "domain": "www.gov.uk",
-      "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
+      "id": "usps-priority",
+      "domain": "www.usps.com",
+      "url": "https://www.usps.com/ship/priority-mail.htm",
       "anchors": [
-        "UK Medicines and Healthcare products Regulatory Agency (MHRA)",
-        "MHRA UK regulatory framework overview"
-      ],
-      "topics": ["lab", "about", "product", "category"],
-      "lastVerified": "2026-12-10",
-      "status": 200
-    },
-    {
-      "id": "royal-mail-tracked-48",
-      "domain": "www.royalmail.com",
-      "url": "https://www.royalmail.com/sending/uk/tracked-48",
-      "anchors": [
-        "Royal Mail Tracked 48 UK parcel service specification",
-        "official Royal Mail Tracked 48 delivery details"
+        "USPS Priority Mail tracked domestic service specification",
+        "official USPS Priority Mail delivery details"
       ],
       "topics": ["shipping", "wholesale", "faq", "contact", "home"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "dhl-uk",
+      "id": "dhl-express-us",
       "domain": "www.dhl.com",
-      "url": "https://www.dhl.com/gb-en/home.html",
+      "url": "https://www.dhl.com/us-en/home.html",
       "anchors": [
-        "DHL Express UK international courier network",
-        "official DHL Express worldwide shipping portal"
+        "DHL Express USA & worldwide international courier network",
+        "official DHL Express international shipping portal"
       ],
       "topics": ["shipping", "wholesale", "contact"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "gov-uk-customs",
-      "domain": "www.gov.uk",
-      "url": "https://www.gov.uk/government/collections/import-export-and-customs-for-businesses-detailed-information",
+      "id": "cbp-import-export",
+      "domain": "www.cbp.gov",
+      "url": "https://www.cbp.gov/trade/basic-import-export",
       "anchors": [
-        "UK Government cross-border customs & trade guidance",
-        "HMRC international dispatch and customs reference"
+        "US Customs and Border Protection (CBP) international trade guidance",
+        "US CBP cross-border customs & shipping reference"
       ],
       "topics": ["shipping", "wholesale"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "gov-uk-data-protection",
-      "domain": "www.gov.uk",
-      "url": "https://www.gov.uk/data-protection",
+      "id": "ftc-privacy",
+      "domain": "www.ftc.gov",
+      "url": "https://www.ftc.gov/business-guidance/privacy-security",
       "anchors": [
-        "UK Government Data Protection Act & UK GDPR overview",
-        "official UK GDPR rights and compliance guide"
+        "US FTC consumer privacy & data security guidance",
+        "official US FTC privacy compliance reference"
       ],
       "topics": ["privacy", "contact", "terms"],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-14",
       "status": 200
     },
     {
-      "id": "gov-uk-vat-rates",
-      "domain": "www.gov.uk",
-      "url": "https://www.gov.uk/vat-rates",
+      "id": "iso-17025",
+      "domain": "www.iso.org",
+      "url": "https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html",
       "anchors": [
-        "HMRC official UK VAT rates reference",
-        "UK standard VAT rate guidance on GOV.UK"
+        "ISO/IEC 17025 testing & calibration laboratory standard",
+        "official ISO/IEC 17025 analytical accreditation overview"
       ],
-      "topics": ["wholesale", "terms", "privacy", "shipping"],
-      "lastVerified": "2026-12-10",
+      "topics": ["lab", "about", "product", "category"],
+      "lastVerified": "2026-12-14",
       "status": 200
     }
   ]

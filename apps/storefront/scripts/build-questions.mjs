@@ -41,8 +41,8 @@ function hashInt(str) {
   return Number.parseInt(hex, 16)
 }
 
-function formatGbp(pence) {
-  return `£${(Number(pence || 0) / 100).toFixed(2)}`
+function formatUsd(cents) {
+  return `$${(Number(cents || 0) / 100).toFixed(2)}`
 }
 
 function discountedUnitPence(pricePence, discountPercent) {
@@ -72,11 +72,11 @@ function pickSpec(specMap, keys) {
 function buildProductFaqEntry(qDef, product, facts, variantIndex) {
   const name = product.name
   const category = product.categoryName
-  const price = formatGbp(product.pricePence)
-  const bulk10 = formatGbp(discountedUnitPence(product.pricePence, 5))
-  const bulk50 = formatGbp(discountedUnitPence(product.pricePence, 10))
-  const bulk100 = formatGbp(discountedUnitPence(product.pricePence, 15))
-  const cryptoPrice = formatGbp(discountedUnitPence(product.pricePence, 5))
+  const price = formatUsd(product.pricePence)
+  const bulk10 = formatUsd(discountedUnitPence(product.pricePence, 5))
+  const bulk50 = formatUsd(discountedUnitPence(product.pricePence, 10))
+  const bulk100 = formatUsd(discountedUnitPence(product.pricePence, 15))
+  const cryptoPrice = formatUsd(discountedUnitPence(product.pricePence, 5))
   const specs = product.specMap
 
   const activeIngredient = pickSpec(specs, [
@@ -109,8 +109,8 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
   switch (qDef.id) {
     case 'q-0001': {
       const openings = [
-        `You can order ${name} directly online from ${facts.brand.domain} at ${price} per unit with tracked UK and European delivery.`,
-        `Ordering ${name} in the UK takes under two minutes on ${facts.brand.domain} (retail price ${price} per unit).`,
+        `You can order ${name} directly online from ${facts.brand.domain} at ${price} per unit with tracked USA domestic, UK, European, and worldwide delivery.`,
+        `Ordering ${name} in the USA takes under two minutes on ${facts.brand.domain} (retail price ${price} per unit).`,
         `${name} is available to order online directly through ${facts.brand.domain} for ${price} per unit with no trade account required.`,
       ]
       const opening = openings[variantIndex % openings.length]
@@ -118,7 +118,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${opening} Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to ${cryptoPrice}) or Bank Transfer via WhatsApp.`,
+        answer: `${opening} Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to ${cryptoPrice}; required for orders under $100.00), or Cash App, Zelle, Chime, or Bank Transfer on orders of $100.00 or more.`,
         answerSource: qDef.answerSource,
         links: [
           { label: 'Shipping & Delivery Rates', href: '/shipping' },
@@ -129,24 +129,24 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
 
     case 'q-0002': {
       const openings = [
-        `${name} is stocked directly at ${facts.brand.domain} (${facts.brand.legalName}, London) for dispatch across the UK, Europe, and worldwide.`,
-        `Buy ${name} (${category}) online at ${facts.brand.domain}, with UK same-working-day dispatch on in-stock orders placed before 2 pm.`,
-        `UK and EU buyers can order ${name} directly from ${facts.brand.domain} at ${price} per unit with tracked courier delivery.`,
+        `${name} is stocked directly at ${facts.brand.domain} (${facts.brand.legalName}, USA) for dispatch across the United States, UK, Europe, and worldwide.`,
+        `Buy ${name} (${category}) online at ${facts.brand.domain}, with USA same-business-day dispatch on in-stock orders placed before 2 pm EST.`,
+        `USA and international buyers can order ${name} directly from ${facts.brand.domain} at ${price} per unit with tracked courier delivery.`,
       ]
       return {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${openings[variantIndex % openings.length]} UK parcels ship via Royal Mail Tracked 48 (£15.00, 2–3 business days) or DPD Next Day Priority (£30.00), while European orders travel via DPD Europe (£25.00 road / £45.00 air).`,
+        answer: `${openings[variantIndex % openings.length]} USA parcels ship via USPS Priority Mail Tracked ($15.00, 2–4 business days) or UPS / FedEx Express Priority ($35.00, 1–2 business days), with tracked international delivery available to the UK, Europe, Canada, and worldwide.`,
         answerSource: qDef.answerSource,
-        links: [{ label: 'Full UK & EU Shipping Table', href: '/shipping' }],
+        links: [{ label: 'Full USA & Worldwide Shipping Table', href: '/shipping' }],
       }
     }
 
     case 'q-0003': {
       const openings = [
         `${name} is priced at ${price} for single retail units (1–9 units), with automatic wholesale tier discounts starting at 10 units.`,
-        `A single unit of ${name} costs ${price} (incl. VAT), and bulk savings apply automatically in your basket from 10+ units.`,
+        `A single unit of ${name} costs ${price} in USD, and bulk savings apply automatically in your basket from 10+ units.`,
         `Retail pricing for ${name} is ${price} per unit, dropping to ${bulk10} at 10+ units, ${bulk50} at 50+ units, and ${bulk100} at 100+ units.`,
       ]
       const tail =
@@ -165,7 +165,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
 
     case 'q-0004': {
       const openings = [
-        `Every ${name} batch carries a 6-character batch code printed beside the expiry date so you can verify its third-party UKAS ISO 17025 Certificate of Analysis.`,
+        `Every ${name} batch carries a 6-character batch code printed beside the expiry date so you can verify its third-party ISO/IEC 17025 Certificate of Analysis.`,
         `You can verify independent third-party lab testing for ${name} using the 6-character batch code printed on the packaging.`,
       ]
       return {
@@ -229,7 +229,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `In-stock UK orders for ${name} placed before 2 pm are dispatched the same working day via Royal Mail Tracked 48 (2–3 business days, £15.00) or DPD Next Day Priority (next working day, £30.00). EU delivery takes 2–6 business days via DPD Europe.`,
+        answer: `In-stock USA orders for ${name} placed before 2 pm EST are dispatched the same business day via USPS Priority Mail Tracked (2–4 business days, $15.00) or UPS / FedEx Express Priority (1–2 business days, $35.00). UK, European, and worldwide tracked delivery takes 3–12 business days.`,
         answerSource: qDef.answerSource,
         links: [{ label: 'Shipping & Returns Policy', href: '/shipping' }],
       }
@@ -266,7 +266,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `Published third-party UKAS ISO 17025 lab reports for ${facts.brand.brandLine} ${category} are available on our Lab Test Results page, and individual batch certificates can be checked anytime on the Batch Results page using the 6-character code on your ${name} pack.`,
+        answer: `Published third-party ISO/IEC 17025 lab reports for ${facts.brand.brandLine} ${category} are available on our Lab Test Results page, and individual batch certificates can be checked anytime on the Batch Results page using the 6-character code on your ${name} pack.`,
         answerSource: qDef.answerSource,
         links: [
           { label: 'Batch Results Lookup', href: '/batch-results' },
@@ -280,7 +280,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `Yes. Unopened ${name} items in their original sealed packaging with the safety induction seal intact can be returned within 30 days of receipt for a full refund. Email ${facts.brand.contact.email} with your order reference for return authorisation.`,
+        answer: `Yes. Unopened ${name} items in their original sealed packaging with the safety induction seal intact can be returned within 30 days of receipt for a full refund. Email ${facts.brand.contact.email} with your order reference for return authorization.`,
         answerSource: qDef.answerSource,
         links: [{ label: '30-Day Return Policy', href: '/shipping' }],
       }
@@ -305,7 +305,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `Yes. Beyond the UK, ${facts.brand.name} ships ${name} across Europe via DPD Europe Tracked Road (£25.00, 4–6 business days) and DPD Europe Air Express (£45.00, 2–3 business days), plus worldwide via International Tracked Courier (£35.00) or DHL Express (£60.00).`,
+        answer: `Yes. Beyond the United States, ${facts.brand.name} ships ${name} to Canada via USPS / UPS Tracked ($25.00) or DHL / FedEx Express ($45.00), and to the UK, Europe, and worldwide via International Tracked Courier ($35.00, 7–12 business days) or DHL Express Worldwide Priority ($65.00, 3–5 business days).`,
         answerSource: qDef.answerSource,
         links: [{ label: 'International Shipping Rates', href: '/shipping' }],
       }
@@ -316,7 +316,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${name} orders can be paid via Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount) or Bank Transfer (place your order and message our support team on WhatsApp for bank transfer details).`,
+        answer: `${name} orders of $100.00 or more can be paid via Cash App, Zelle, Chime, Bank Transfer, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`,
         answerSource: qDef.answerSource,
         links: [{ label: 'Contact Support', href: '/contact' }],
       }
@@ -329,8 +329,8 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
 
 function buildCategoryFaqEntries(category, catProducts, readyQuestions, facts) {
   const prices = catProducts.map((p) => p.pricePence).filter((n) => n > 0)
-  const minPrice = prices.length ? formatGbp(Math.min(...prices)) : '£0.00'
-  const maxPrice = prices.length ? formatGbp(Math.max(...prices)) : '£0.00'
+  const minPrice = prices.length ? formatUsd(Math.min(...prices)) : '$0.00'
+  const maxPrice = prices.length ? formatUsd(Math.max(...prices)) : '$0.00'
   const sampleNames = catProducts
     .slice(0, 4)
     .map((p) => p.name)
@@ -350,11 +350,11 @@ function buildCategoryFaqEntries(category, catProducts, readyQuestions, facts) {
 
     switch (qDef.id) {
       case 'q-0016':
-        answer = `Compare the ${catProducts.length} UK-stocked ${category.name} formulations in this collection by reviewing each product's listed active ingredients, pack specifications, and independent batch certificates. Always consult a qualified healthcare professional before selecting any compound.`
+        answer = `Compare the ${catProducts.length} US-stocked ${category.name} formulations in this collection by reviewing each product's listed active ingredients, pack specifications, and independent batch certificates. Always consult a qualified healthcare professional before selecting any compound.`
         links = [{ label: 'Lab Test Certificates', href: '/lab-test' }]
         break
       case 'q-0017':
-        answer = `Authentic ${facts.brand.brandLine} ${category.name} are available directly from ${facts.brand.domain} (${facts.brand.legalName}, London). Every batch is backed by independent UKAS ISO 17025 lab testing and ships tracked across the UK, EU, and worldwide.`
+        answer = `Authentic ${facts.brand.brandLine} ${category.name} are available directly from ${facts.brand.domain} (${facts.brand.legalName}, USA). Every batch is backed by independent ISO/IEC 17025 lab testing and ships tracked across the USA, UK, Europe, and worldwide.`
         links = [{ label: 'Batch Results Lookup', href: '/batch-results' }]
         break
       case 'q-0018':
@@ -365,15 +365,15 @@ function buildCategoryFaqEntries(category, catProducts, readyQuestions, facts) {
         answer = `This ${category.name} category currently stocks ${catProducts.length} ${catProducts.length === 1 ? 'formulation' : 'formulations'}${sampleNames ? `, including ${sampleNames}${catProducts.length > 4 ? ', and more' : ''}` : ''}. Use the sort and search controls above to filter by price, name, or wholesale eligibility.`
         break
       case 'q-0020':
-        answer = `${facts.brand.brandLine} ${category.name} undergo independent third-party UKAS ISO 17025 laboratory screening covering chemical purity, active potency against label claim, shelf-life stability, and microbiological safety.`
+        answer = `${facts.brand.brandLine} ${category.name} undergo independent third-party ISO/IEC 17025 laboratory screening covering chemical purity, active potency against label claim, shelf-life stability, and microbiological safety.`
         links = [{ label: 'Inspect Lab Reports', href: '/lab-test' }]
         break
       case 'q-0021':
-        answer = `UK ${category.name} orders placed before 2 pm dispatch the same working day via Royal Mail Tracked 48 (£15.00, 2–3 business days) or DPD Next Day Priority (£30.00). EU orders ship via DPD Europe (£25.00 road / £45.00 air), and worldwide orders via Tracked Courier (£35.00) or DHL Express (£60.00).`
+        answer = `USA ${category.name} orders placed before 2 pm EST dispatch the same business day via USPS Priority Mail Tracked ($15.00, 2–4 business days) or UPS / FedEx Express Priority ($35.00, 1–2 business days). Canada ships from $25.00, and UK, Europe, and worldwide orders ship from $35.00 via International Tracked or DHL Express ($65.00).`
         links = [{ label: 'Full Shipping & Returns Policy', href: '/shipping' }]
         break
       case 'q-0022':
-        answer = `You can pay for ${category.name} orders using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount) or Bank Transfer (contact our support team on WhatsApp after placing your order for bank details).`
+        answer = `For ${category.name} orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`
         break
       case 'q-0023':
         answer = `Yes. Public bulk pricing on ${facts.brand.domain} requires no trade account or approval—increase any ${category.name} product quantity to 10+, 50+, or 100+ units for instant 5%–15% discounts, or request a 500+ unit quote via our wholesale page.`
@@ -416,7 +416,7 @@ function buildStaticPageFaqs(pageType, readyQuestions, facts) {
         links = [{ label: 'Open Bulk Order Builder', href: '/wholesale' }]
         break
       case 'q-0025':
-        answer = `${facts.brand.legalName} operates from London (${facts.brand.location}) and delivers across the United Kingdom, European Union, and worldwide. UK orders ship via Royal Mail Tracked 48 (£15.00) or DPD Next Day (£30.00), EU via DPD Europe (£25.00/£45.00), and worldwide via Tracked Courier (£35.00) or DHL Express (£60.00).`
+        answer = `${facts.brand.legalName} is based in the USA (${facts.brand.location}) and delivers nationwide plus to Canada, the UK, Europe, and worldwide. USA orders ship via USPS Priority Mail Tracked ($15.00) or UPS / FedEx Express ($35.00), Canada from $25.00, and UK, Europe & worldwide via International Tracked ($35.00) or DHL Express ($65.00).`
         links = [{ label: 'Shipping & Returns', href: '/shipping' }]
         break
       case 'q-0026':
@@ -424,21 +424,21 @@ function buildStaticPageFaqs(pageType, readyQuestions, facts) {
         links = [{ label: 'Wholesale Pricing', href: '/wholesale' }]
         break
       case 'q-0027':
-        answer = `We accept Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout—and Bank Transfer (contact our team via WhatsApp after placing your order for payment details).`
+        answer = `For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Orders under $100.00 are payable by Cryptocurrency only.`
         break
       case 'q-0028':
-        answer = `Every production batch is independently screened under UKAS ISO 17025 standards for purity, potency, stability, and microbial safety. Review certificates on our Lab Test Results page or enter your 6-character batch code on the Batch Results lookup page.`
+        answer = `Every production batch is independently screened under ISO/IEC 17025 standards for purity, potency, stability, and microbial safety. Review certificates on our Lab Test Results page or enter your 6-character batch code on the Batch Results lookup page.`
         links = [
           { label: 'Lab Test Results', href: '/lab-test' },
           { label: 'Batch Results Lookup', href: '/batch-results' },
         ]
         break
       case 'q-0029':
-        answer = `Unopened items in their original sealed packaging with the safety induction seal intact can be returned within 30 days of receipt for a full refund. Email ${facts.brand.contact.email} with your order reference to request return authorisation.`
+        answer = `Unopened items in their original sealed packaging with the safety induction seal intact can be returned within 30 days of receipt for a full refund. Email ${facts.brand.contact.email} with your order reference to request return authorization.`
         links = [{ label: 'Full Return Policy', href: '/shipping' }]
         break
       case 'q-0030':
-        answer = `${facts.brand.name} combines UK-stocked ${facts.brand.brandLine} formulations across ${facts.catalog.totalCategories} categories with public UKAS ISO 17025 third-party lab certificates, transparent retail and automatic bulk pricing up to 15% off, and tracked UK, EU, and worldwide couriers.`
+        answer = `${facts.brand.name} combines US-stocked ${facts.brand.brandLine} formulations across ${facts.catalog.totalCategories} categories with public ISO/IEC 17025 third-party lab certificates, transparent retail and automatic bulk pricing up to 15% off in USD, and tracked USA, UK, EU, and worldwide couriers.`
         links = [{ label: 'Explore the Shop', href: '/shop' }]
         break
       case 'q-0031':
@@ -446,40 +446,40 @@ function buildStaticPageFaqs(pageType, readyQuestions, facts) {
         links = [{ label: 'Contact Support', href: '/contact' }]
         break
       case 'q-0032':
-        answer = `Every batch is tested by independent UKAS ISO 17025 laboratories across four protocols: chemical purity, active potency against label claim, stability over shelf life, and microbiological safety. Reports are published on /lab-test and searchable by batch code on /batch-results.`
+        answer = `Every batch is tested by independent ISO/IEC 17025 laboratories across four protocols: chemical purity, active potency against label claim, stability over shelf life, and microbiological safety. Reports are published on /lab-test and searchable by batch code on /batch-results.`
         links = [{ label: 'View Lab Test Results', href: '/lab-test' }]
         break
       case 'q-0033':
-        answer = `Contact ${facts.brand.name} support via our online contact form, by email at ${facts.brand.contact.email}, or via our on-site WhatsApp chat link. Our UK support team responds within 24 business hours.`
+        answer = `Contact ${facts.brand.name} support via our online contact form, by email at ${facts.brand.contact.email}, or via our on-site WhatsApp chat link. Our USA support team responds within 24 business hours.`
         links = [{ label: 'Contact Page', href: '/contact' }]
         break
       case 'q-0034':
-        answer = `UK shipping is £15.00 via Royal Mail Tracked 48 (2–3 business days) or £30.00 via DPD Next Day Priority. European delivery is £25.00 via DPD Europe Road (4–6 business days) or £45.00 via DPD Air Express (2–3 business days). Worldwide delivery is £35.00 (International Tracked) or £60.00 (DHL Express).`
+        answer = `USA domestic shipping is $15.00 via USPS Priority Mail Tracked (2–4 business days) or $35.00 via UPS / FedEx Express Priority (1–2 business days). Canada delivery is $25.00 (USPS/UPS) or $45.00 (DHL/FedEx Express). UK, Europe, and worldwide delivery is $35.00 (International Tracked) or $65.00 (DHL Express).`
         break
       case 'q-0035':
-        answer = `In-stock UK orders placed before 2:00 pm UK time are dispatched the same working day for Royal Mail Tracked 48 and DPD Next Day Priority delivery.`
+        answer = `In-stock USA orders placed before 2:00 pm EST are dispatched the same business day for USPS Priority Mail Tracked and UPS / FedEx Express Priority delivery.`
         break
       case 'q-0036':
-        answer = `Outside the UK, ${facts.brand.name} delivers across the European Union and Europe (DPD Europe Road & Air with customs clearance documentation included) and worldwide (International Tracked Courier and DHL Express Worldwide Priority; local import duties or taxes may apply).`
+        answer = `Outside the United States, ${facts.brand.name} delivers to Canada (USPS / UPS Tracked and DHL / FedEx Express) as well as the UK, Europe, and worldwide (International Tracked Courier and DHL Express Worldwide Priority; local import duties or taxes may apply).`
         break
       case 'q-0037':
-        answer = `To return an unopened item with its safety induction seal intact within 30 days of receipt, email ${facts.brand.contact.email} with your order reference to receive return authorisation and a prepaid return label for a full refund.`
+        answer = `To return an unopened item with its safety induction seal intact within 30 days of receipt, email ${facts.brand.contact.email} with your order reference to receive return authorization and a prepaid return label for a full refund.`
         break
       case 'q-0038':
-        answer = `UK parcels ship with Royal Mail Tracked 48 and DPD Next Day Priority. European orders ship via DPD Europe Tracked Road and DPD Europe Air Express, while worldwide orders use International Tracked Courier and DHL Express.`
+        answer = `USA parcels ship with USPS Priority Mail Tracked and UPS / FedEx Express Priority. Canada orders ship via USPS / UPS Tracked and DHL / FedEx Express, while UK, European, and worldwide orders use International Tracked Courier and DHL Express.`
         break
       case 'q-0039':
-        answer = `Our UK support team responds to email (${facts.brand.contact.email}) and contact form submissions within 24 business hours, and you can also message us directly via our WhatsApp chat button for fast order or bank transfer assistance.`
+        answer = `Our USA support team responds to email (${facts.brand.contact.email}) and contact form submissions within 24 business hours, and you can also message us directly via our WhatsApp chat button for fast order or payment assistance.`
         break
       case 'q-0040':
-        answer = `Yes. After placing your order on ${facts.brand.domain}, message our support team via our WhatsApp chat button with your order reference to receive Bank Transfer payment details, or ask product questions directly from any product page.`
+        answer = `Yes. After placing your order on ${facts.brand.domain}, message our support team via our WhatsApp chat button with your order reference to receive Cash App, Zelle, Chime, Bank Transfer, or Crypto payment details, or ask product questions directly from any product page.`
         break
       case 'q-0041':
         answer = `For bulk orders of 500+ units or pallet loads, visit our Wholesale page and submit the wholesale inquiry form with your target SKUs and quantities, or message our team via WhatsApp for bespoke dispatch scheduling.`
         links = [{ label: 'Wholesale Inquiry Form', href: '/wholesale#wholesale-inquiry' }]
         break
       case 'q-0042':
-        answer = `Yes. ${facts.brand.name} publishes independent UKAS ISO 17025 lab test certificates for its batches. Locate the 6-character batch code printed beside the expiry date (for example PQ-2401) and enter it on our Batch Results page to inspect the Certificate of Analysis.`
+        answer = `Yes. ${facts.brand.name} publishes independent ISO/IEC 17025 lab test certificates for its batches. Locate the 6-character batch code printed beside the expiry date (for example PQ-2401) and enter it on our Batch Results page to inspect the Certificate of Analysis.`
         links = [{ label: 'Check Batch Results', href: '/batch-results' }]
         break
       default:
@@ -605,7 +605,7 @@ function main() {
       slug: p.slug,
       path: `/product/${p.slug}`,
       name: cleanTitle(p.title),
-      pricePence: Number(p.price_gbp || 0),
+      pricePence: Number(p.price_usd || p.price_gbp || 0),
       categoryName,
       categorySlug: slugify(categoryName),
       specMap: normalizeSpecs(p.specs),
@@ -625,8 +625,8 @@ function main() {
 
   // 1. Static pages (excluding /wholesale and /lab-test which already have dedicated hand-written FAQs + FAQPage schema)
   const staticTargets = [
-    { path: '/', type: 'home', heading: 'Frequently Asked Questions About Pharmaqo UK' },
-    { path: '/shop', type: 'shop', heading: 'How to Shop, Save & Order on Pharmaqo UK' },
+    { path: '/', type: 'home', heading: 'Frequently Asked Questions About Pharmaqo USA' },
+    { path: '/shop', type: 'shop', heading: 'How to Shop, Save & Order on Pharmaqo USA' },
     { path: '/shipping', type: 'shipping', heading: 'Shipping, Delivery & Return Questions' },
     { path: '/about', type: 'about', heading: 'Questions About Pharmaqo Standards & Testing' },
     { path: '/contact', type: 'contact', heading: 'Support, Orders & WhatsApp Questions' },

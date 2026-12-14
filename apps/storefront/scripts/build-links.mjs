@@ -87,8 +87,8 @@ function main() {
   }
 
   const staticPages = [
-    { path: '/', type: 'home', topic: 'home', label: 'Pharmaqo Labs UK' },
-    { path: '/shop', type: 'shop', topic: 'category', label: 'Pharmaqo UK Shop' },
+    { path: '/', type: 'home', topic: 'home', label: 'Pharmaqo Labs USA' },
+    { path: '/shop', type: 'shop', topic: 'category', label: 'Pharmaqo USA Shop' },
     { path: '/wholesale', type: 'wholesale', topic: 'wholesale', label: 'Wholesale & Bulk Orders' },
     { path: '/lab-test', type: 'lab', topic: 'lab', label: 'Lab Test Results' },
     { path: '/batch-results', type: 'lab', topic: 'lab', label: 'Batch Results Lookup' },
