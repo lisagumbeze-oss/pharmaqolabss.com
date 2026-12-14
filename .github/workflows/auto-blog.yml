@@ -2,8 +2,8 @@ name: Auto Blog Engine (3x Weekly)
 
 on:
   schedule:
-    # Monday, Wednesday, Friday at 09:00 UTC
-    - cron: '0 9 * * 1,3,5'
+    # Monday, Wednesday, Friday at 09:00 EST (14:00 UTC)
+    - cron: '0 14 * * 1,3,5'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -74,7 +74,7 @@ jobs:
         if: github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "Pharmaqo Auto Blog Bot"
-          git config user.email "info@pharmaqo.co.uk"
+          git config user.email "info@pharmaqolabss.com"
           git add apps/storefront/content/ apps/storefront/public/images/blog/ apps/storefront/seo/ CONTENT_CALENDAR.md
           if ! git diff --cached --quiet; then
             git commit -m "chore(blog): publish scheduled SEO/GEO article and update content calendar"
