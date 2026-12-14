@@ -41,6 +41,7 @@ export default function FaqSection({
     <section
       aria-label={sectionHeading}
       data-qa-auto="1"
+      data-animate="fade-up"
       className="w-full border-t border-[#E3E1DA] bg-[#F6F5F1]"
     >
       {faqSchema && <JsonLd data={faqSchema} />}

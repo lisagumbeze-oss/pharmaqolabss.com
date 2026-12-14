@@ -41,14 +41,14 @@ export default function CartDrawerShell() {
     <div className="fixed inset-0 z-50 flex justify-end">
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-ink/40 backdrop-blur-sm transition-opacity"
+        className="fixed inset-0 bg-ink/40 backdrop-blur-sm animate-fade-in"
         onClick={closeCart}
         aria-hidden="true"
       />
 
       {/* Drawer */}
       <aside
-        className="relative z-10 flex h-full w-full max-w-md flex-col border-l border-border bg-surface shadow-2xl transition-transform"
+        className="relative z-10 flex h-full w-full max-w-md flex-col border-l border-border bg-surface shadow-2xl animate-slide-in-right"
         role="dialog"
         aria-label="Your basket"
         aria-modal="true"
@@ -96,8 +96,8 @@ export default function CartDrawerShell() {
                 </p>
                 <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-border">
                   <div
-                    className="h-full bg-accent transition-all duration-300 ease-out"
-                    style={{ width: `${progressPercent}%` }}
+                    className="h-full w-full origin-left bg-accent transition-transform duration-300 ease-out"
+                    style={{ transform: `scaleX(${progressPercent / 100})` }}
                   />
                 </div>
               </>

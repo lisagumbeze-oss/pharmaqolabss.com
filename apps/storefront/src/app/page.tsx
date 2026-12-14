@@ -117,7 +117,7 @@ export default function HomePage() {
       <QuickAnswer path="/" includeSchema={false} />
 
       {/* ── 2. Trust Bar ──────────────────────────────── */}
-      <section className="bg-white border-b border-[#E3E1DA]">
+      <section data-animate="fade-up" className="bg-white border-b border-[#E3E1DA]">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-8 py-6 sm:py-7 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
           <div className="flex items-center gap-3 rounded-xl border border-[#E3E1DA] bg-[#F9F8F5] p-3 sm:p-3.5">
             <span className="w-10 h-10 rounded-full bg-[#F5EAF8] text-[#5D0261] flex items-center justify-center shrink-0">
@@ -221,7 +221,10 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5">
+        <div
+          data-stagger
+          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5"
+        >
           {categories.map((c) => {
             const repImg = getProductsByCategory(c.slug).find((p) => Boolean(p.image))?.image
             const isPharmagrade = c.slug === 'pharmagrade'
@@ -309,7 +312,7 @@ export default function HomePage() {
               Explore PHARMAGRADE →
             </Link>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <div data-stagger className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
             {pharmagradeProducts.map((p) => (
               <ProductCard key={p.id} product={p} />
             ))}
@@ -373,7 +376,7 @@ export default function HomePage() {
       </section>
 
       {/* ── 5. Interactive Calculator Teaser ──────────── */}
-      <section className="bg-[#0E1116] text-[#F6F5F1]">
+      <section data-animate="fade-up" className="bg-[#0E1116] text-[#F6F5F1]">
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-20 lg:py-24 flex flex-wrap gap-12 lg:gap-16 items-center">
           <div className="flex-1 min-w-[320px] flex flex-col gap-5">
             <span className="text-xs sm:text-sm font-semibold tracking-[0.14em] uppercase text-accent-on-dark">
@@ -477,7 +480,7 @@ export default function HomePage() {
       </section>
 
       {/* ── 5b. Athletes & Coaching Community ────────── */}
-      <section className="bg-white border-b border-[#E3E1DA]">
+      <section data-animate="fade-up" className="bg-white border-b border-[#E3E1DA]">
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-16 sm:py-20 grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div className="flex items-center justify-center">
             <Image

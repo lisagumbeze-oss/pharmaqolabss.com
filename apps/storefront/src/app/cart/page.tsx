@@ -94,9 +94,9 @@ export default function CartPage() {
                   </p>
                   <div className="mt-2 h-2 w-full rounded-full bg-[#E3E1DA] overflow-hidden">
                     <div
-                      className="h-full bg-accent transition-all duration-300"
+                      className="h-full w-full origin-left bg-accent transition-transform duration-300"
                       style={{
-                        width: `${Math.min(100, (subtotal / freeDeliveryThreshold) * 100)}%`,
+                        transform: `scaleX(${Math.min(1, subtotal / freeDeliveryThreshold)})`,
                       }}
                     />
                   </div>

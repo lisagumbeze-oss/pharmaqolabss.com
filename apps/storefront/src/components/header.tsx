@@ -40,7 +40,7 @@ export default function Header() {
   const activePromo = getActiveSeasonalPromo()
 
   const navLinkClass = (active: boolean) =>
-    `transition-colors ${active ? 'text-[#5D0261] font-semibold' : 'text-[#0E1116] hover:text-accent'}`
+    `nav-link-motion transition-colors duration-150 ${active ? 'text-[#5D0261] font-semibold' : 'text-[#0E1116] hover:text-accent'}`
 
   return (
     <div className="sticky top-0 z-40 w-full flex flex-col">
@@ -275,7 +275,7 @@ export default function Header() {
         {mobileOpen && (
           <nav
             aria-label="Mobile menu"
-            className="md:hidden border-t border-[#E3E1DA] bg-white px-6 py-4 flex flex-col gap-2.5 font-display uppercase tracking-wider font-semibold text-sm"
+            className="md:hidden border-t border-[#E3E1DA] bg-white px-6 py-4 flex flex-col gap-2.5 font-display uppercase tracking-wider font-semibold text-sm animate-fade-in-up"
           >
             {wholesaleConfig.enabled && (
               <Link

@@ -64,7 +64,7 @@ export default function ProductCard({ product, showFromTierPrice = false }: Prod
   }
 
   return (
-    <article className="bg-white border border-[#E3E1DA] rounded-xl p-3.5 sm:p-4 flex flex-col gap-2.5 sm:gap-3 shadow-sm hover:border-accent transition-all duration-200">
+    <article className="bg-white border border-[#E3E1DA] rounded-xl p-3.5 sm:p-4 flex flex-col gap-2.5 sm:gap-3 shadow-sm hover:border-accent transition-[transform,border-color] duration-200 hover:-translate-y-0.5">
       <Link
         href={`/product/${product.handle || product.id}`}
         className="relative bg-[#ECEAE4] rounded-lg h-44 sm:h-60 flex items-center justify-center overflow-hidden group p-2.5 sm:p-3"

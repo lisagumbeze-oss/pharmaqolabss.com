@@ -9,6 +9,7 @@ import Footer from '@/components/footer'
 import MobileBottomNav from '@/components/mobile-bottom-nav'
 import BackToTop from '@/components/back-to-top'
 import ScrollToTopOnLoad from '@/components/scroll-to-top'
+import MotionProvider from '@/components/motion-provider'
 import { CartProvider } from '@/context/cart-context'
 import CartDrawerShell from '@/components/cart-drawer-shell'
 import JsonLd from '@/components/json-ld'
@@ -84,6 +85,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-US" className={`${inter.variable} ${barlowCondensed.variable}`}>
       <body className="flex min-h-screen flex-col bg-paper text-ink selection:bg-accent selection:text-white">
+        <Script id="js-progressive-motion" strategy="beforeInteractive">
+          {`document.documentElement.classList.add('js');`}
+        </Script>
+        <MotionProvider />
         <JsonLd data={siteGraph} />
         <CartProvider>
           <ScrollToTopOnLoad />
