@@ -280,9 +280,9 @@ export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
       'Order Pharmaqo Labs Testosterone E 300mg/ml ampoules in the USA. Batch tested for purity and potency with tracked US & worldwide courier dispatch and bulk pricing.',
   },
   'testosterone-c-200mg-pharmaqo-labs-amps': {
-    title: 'Testosterone C 200mg/ml Amps USA — Lab Tested',
+    title: 'Pharmaqo Test C 200mg/ml Amps USA — Lab Tested',
     description:
-      'Shop Pharmaqo Labs Testosterone C 200mg/ml ampoules online in the USA. Independent lab verification, tracked US & worldwide delivery, and up to 15% wholesale savings.',
+      'Shop Pharmaqo Labs Testosterone C 200mg/ml ampoules (Pharmaqo Test C) online in the USA. Independent lab verification, tracked US & worldwide delivery, and up to 15% wholesale savings.',
   },
   'yk11-5mg-pharmaqo-labs': {
     title: 'YK-11 (5mg) SARMs USA — Pharmaqo Labs',

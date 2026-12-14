@@ -1,7 +1,7 @@
 {
   "mode": "provided",
-  "updatedAt": "2026-12-13T16:25:00Z",
-  "notes": "Single source of truth for internal anchor linking on pharmaqolabss.com. Populated from provided UK/IE/PK SEMrush organic position exports and US broad-match keyword export plus storefront category and core hub targets. Edit this file and run `pnpm --filter storefront links:build` to regenerate seo/link-plan.json.",
+  "updatedAt": "2026-12-14T12:00:00Z",
+  "notes": "Single source of truth for internal anchor linking and blog planning on pharmaqolabss.com. Updated 2026-12-14 with US competitor SEMrush organic positions export (pharmaqolabs.com, 2026-12-13) — USA keywords are prioritized as Priority 1 ahead of legacy UK/IE exports. Edit this file and run `pnpm --filter storefront links:build` and `pnpm --filter storefront blog:plan` to regenerate derived SEO files.",
   "excludedUnrelatedTerms": [
     {
       "keyword": "pharmaq",
@@ -10,6 +10,18 @@
     {
       "keyword": "zoetis pharmaq",
       "reason": "Separate company (Zoetis PHARMAQ); excluded."
+    },
+    {
+      "keyword": "pharmaqo.to",
+      "reason": "Competitor domain; excluded from anchor targets and blog topics."
+    },
+    {
+      "keyword": "pharmacore labs",
+      "reason": "Separate unrelated brand; excluded to avoid brand confusion."
+    },
+    {
+      "keyword": "pharmacos",
+      "reason": "Unrelated brand/term (KD 49); excluded."
     }
   ],
   "offsiteCommunitySignals": [
@@ -50,150 +62,54 @@
       "target": "/",
       "pages": [],
       "source": "provided",
-      "notes": "US 2,900/mo KD 24 + 'pharmaqo labs' 1,300/mo KD 15 (AI Overview), UK 720/mo KD 7, PK 140/mo — primary brand terms mapped exclusively to homepage."
+      "notes": "US competitor export #1: US 2,900/mo KD 21 (competitor pos #1, 100% traffic) + 'pharmaqo labs' 1,300/mo KD 15 (AI Overview) — primary US brand hub."
     },
     {
-      "keyword": "Proviron",
-      "variants": ["Proviron 25mg", "Pharmaqo Proviron 25mg", "Mesterolone 25mg tablets"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/proviron-pharmaqo-labs-50tab-25mg",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 4,400/mo KD 41, current pos #29."
-    },
-    {
-      "keyword": "order HCG",
-      "variants": ["HCG 5000iu USA", "Pharmaqo HCG 5000iu", "lab-tested HCG 5000iu"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/hcg-5000iu-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 320/mo KD 3, current pos #11 (top page-1 opportunity)."
-    },
-    {
-      "keyword": "Clenbolic",
+      "keyword": "Pharmaqo Labs review",
       "variants": [
-        "Clenbuterol 40mcg tablets USA",
-        "buy Clenbuterol USA",
-        "Clen pills USA",
-        "Pharmaqo Clenbuterol"
+        "Pharmaqo reviews",
+        "Pharmaqo labs reviews",
+        "Pharmaqo lab test results",
+        "independent lab test reports",
+        "third-party lab certificates"
       ],
       "priority": 1,
-      "intent": "transactional",
-      "target": "/product/clenbuterol-pharmaqo-labs",
+      "intent": "informational",
+      "target": "/lab-test",
       "pages": [],
       "source": "provided",
-      "notes": "UK 1,600/mo 'clen pills' pos #11, 140/mo 'clenbolic' pos #9, 291 GSC impressions (Dec 2026)."
+      "notes": "US competitor export: 'pharmaqo labs review' (US 320/mo KD 10, comp pos #50) + 'pharmaqo reviews' (US 210/mo KD 13, comp pos #54) + 'pharmaqo labs reviews' (US 170/mo) — high-opportunity US commercial/trust target via factual third-party lab certificates."
     },
     {
-      "keyword": "MT2",
-      "variants": ["MT-2 Melanotan 2", "Melanotan 2 10mg USA", "Pharmaqo MT-2 10mg"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "IE 480/mo KD 18, current pos #37."
-    },
-    {
-      "keyword": "Test 400 USA",
-      "variants": ["Test 400 steroid", "Tri-Ester Test 400", "Pharmaqo Test 400mg/ml"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/tri-ester-test-400-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 110 + 140/mo KD 16, current pos #43/#71."
-    },
-    {
-      "keyword": "Anavar in USA",
-      "variants": ["10 mg Anavar", "Anavar 10mg USA", "Pharmaqo Anavar 10mg"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/anavar-10mg-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 210/mo KD 3 + 170/mo."
-    },
-    {
-      "keyword": "50 mg Anavar",
-      "variants": ["Anavar 50mg USA", "Pharmaqo Anavar 50mg", "Oxandrolone 50mg tablets"],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/anavar-50mg-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 140/mo KD 20."
-    },
-    {
-      "keyword": "buy Cabergoline",
-      "variants": ["Cabergoline 1mg USA", "Pharmaqo Caber 1mg", "Cabergoline 10 tablets"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 140/mo KD 6."
-    },
-    {
-      "keyword": "Primobolan",
-      "variants": ["Primobolan Depot USA", "Pharmaqo Primobolan", "Primobolan 100mg/ml"],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/primobolan-depot-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 1,900/mo KD 53."
-    },
-    {
-      "keyword": "Testosterone E 300",
+      "keyword": "is Pharmaqo Labs legit",
       "variants": [
-        "Testosterone E 300mg amps",
-        "Pharmaqo Test E 300",
-        "Testosterone Enanthate 300mg"
+        "is Pharmaqo legit",
+        "batch results lookup",
+        "tub batch code verification",
+        "Certificate of Analysis lookup",
+        "verify Pharmaqo batch"
       ],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+      "priority": 1,
+      "intent": "informational",
+      "target": "/batch-results",
       "pages": [],
       "source": "provided",
-      "notes": "UK 260/mo KD 47."
+      "notes": "US competitor export: 'is pharmaqo labs legit' (US 70/mo KD 3, comp pos #25) + 'is pharmaqo legit' (US 90/mo KD 13, comp pos #35) — lowest-KD US trust/verification keywords mapped to batch verification hub."
     },
     {
-      "keyword": "Test 200",
+      "keyword": "Pharmaqo Test C",
       "variants": [
+        "Test 200",
         "Testosterone C 200mg amps",
         "Pharmaqo Test C 200",
         "Testosterone Cypionate 200mg"
       ],
-      "priority": 2,
+      "priority": 1,
       "intent": "transactional",
       "target": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
       "pages": [],
       "source": "provided",
-      "notes": "UK 110/mo KD 25."
-    },
-    {
-      "keyword": "YK 11",
-      "variants": ["YK-11 5mg USA", "Pharmaqo YK-11", "YK-11 SARM 5mg"],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/yk11-5mg-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 210/mo KD 34."
-    },
-    {
-      "keyword": "PCT supplement",
-      "variants": ["PCT support USA", "post cycle therapy catalog", "Pharmaqo PCT range"],
-      "priority": 1,
-      "intent": "commercial",
-      "target": "/category/pct",
-      "pages": [],
-      "source": "provided",
-      "notes": "UK 110/mo KD 9."
+      "notes": "US competitor export: 'pharmaqo test c' (US 40/mo KD 8, comp pos #42) — promoted to Priority 1 US product target ahead of UK-only product terms."
     },
     {
       "keyword": "Pharmaqo USA shop",
@@ -203,7 +119,7 @@
       "target": "/shop",
       "pages": [],
       "source": "provided",
-      "notes": "Core storefront catalog hub."
+      "notes": "Core US storefront catalog hub."
     },
     {
       "keyword": "Pharmaqo wholesale bulk",
@@ -217,50 +133,260 @@
       "target": "/wholesale",
       "pages": [],
       "source": "provided",
-      "notes": "Core wholesale hub (5-15% tier discounts)."
+      "notes": "Core US wholesale hub (5–15% tier discounts)."
     },
     {
-      "keyword": "Pharmaqo lab test results",
+      "keyword": "PHARMAGRADE",
       "variants": [
-        "Pharmaqo Labs review",
-        "is Pharmaqo legit",
-        "independent lab test reports",
-        "third-party lab certificates"
+        "Pharmaqo PHARMAGRADE USA",
+        "PHARMAGRADE cycle stacks USA",
+        "Pharmaqo Pharmagrade bundles USD"
       ],
       "priority": 1,
-      "intent": "informational",
-      "target": "/lab-test",
+      "intent": "commercial",
+      "target": "/category/pharmagrade",
       "pages": [],
       "source": "provided",
-      "notes": "Targets US 'pharmaqo labs review' (320/mo KD 4), 'pharmaqo reviews' (210/mo KD 5), 'pharmaqo labs reviews' (170/mo KD 4), and 'is pharmaqo legit' (90/mo KD 4) via factual third-party lab verification."
+      "notes": "Featured US PHARMAGRADE category hub (5 cycle stacks priced in USD)."
     },
     {
-      "keyword": "batch results lookup",
+      "keyword": "testosterone range USA",
       "variants": [
-        "tub batch code verification",
-        "Certificate of Analysis lookup",
-        "verify Pharmaqo batch"
+        "Pharmaqo testosterone",
+        "Pharmaqo testosterone catalog",
+        "testosterone esters USA"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/category/testosterone",
+      "pages": [],
+      "source": "provided",
+      "notes": "US category hub; 18 GSC impressions, 6 clicks (33.3% CTR, pos 6.33) in Dec 2026."
+    },
+    {
+      "keyword": "Pharmaqo SARMs USA",
+      "variants": ["buy SARMs capsules USA", "lab-tested SARMs range", "SARMs catalog USA"],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/category/sarms",
+      "pages": [],
+      "source": "provided",
+      "notes": "US category hub (5 SKUs); 35 GSC impressions for 'buy sarms capsules' (Dec 2026)."
+    },
+    {
+      "keyword": "Sustanon catalog USA",
+      "variants": ["buy Sustanon USA", "Sustanon 250 USA", "Pharmaqo Sustanon range"],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/category/sustanon",
+      "pages": [],
+      "source": "provided",
+      "notes": "US category hub; 117 GSC impressions for 'buy sustanon' (Dec 2026)."
+    },
+    {
+      "keyword": "Proviron",
+      "variants": ["Proviron 25mg", "Pharmaqo Proviron 25mg", "Mesterolone 25mg tablets"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/proviron-pharmaqo-labs-50tab-25mg",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 4,400/mo KD 41, current pos #29."
+    },
+    {
+      "keyword": "order HCG",
+      "variants": ["HCG 5000iu USA", "Pharmaqo HCG 5000iu", "lab-tested HCG 5000iu"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/hcg-5000iu-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 320/mo KD 3, current pos #11."
+    },
+    {
+      "keyword": "Clenbolic",
+      "variants": [
+        "Clenbuterol 40mcg tablets USA",
+        "buy Clenbuterol USA",
+        "Clen pills USA",
+        "Pharmaqo Clenbuterol"
       ],
       "priority": 2,
-      "intent": "informational",
-      "target": "/batch-results",
+      "intent": "transactional",
+      "target": "/product/clenbuterol-pharmaqo-labs",
       "pages": [],
       "source": "provided",
-      "notes": "Core batch verification page."
+      "notes": "Legacy UK export + 291 GSC impressions (Dec 2026)."
     },
     {
-      "keyword": "macro and serving calculators",
-      "variants": [
-        "nutrition and serving calculator",
-        "daily protein calculator",
-        "serving duration estimator"
-      ],
-      "priority": 3,
-      "intent": "informational",
-      "target": "/calculators",
+      "keyword": "MT2",
+      "variants": ["MT-2 Melanotan 2", "Melanotan 2 10mg USA", "Pharmaqo MT-2 10mg"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
       "pages": [],
       "source": "provided",
-      "notes": "Interactive calculator utility."
+      "notes": "Legacy IE export: IE 480/mo KD 18, current pos #37."
+    },
+    {
+      "keyword": "Test 400 USA",
+      "variants": ["Test 400 steroid", "Tri-Ester Test 400", "Pharmaqo Test 400mg/ml"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/tri-ester-test-400-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export adapted for USA."
+    },
+    {
+      "keyword": "Anavar in USA",
+      "variants": ["10 mg Anavar", "Anavar 10mg USA", "Pharmaqo Anavar 10mg"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/anavar-10mg-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export adapted for USA."
+    },
+    {
+      "keyword": "50 mg Anavar",
+      "variants": ["Anavar 50mg USA", "Pharmaqo Anavar 50mg", "Oxandrolone 50mg tablets"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/anavar-50mg-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 140/mo KD 20."
+    },
+    {
+      "keyword": "buy Cabergoline",
+      "variants": ["Cabergoline 1mg USA", "Pharmaqo Caber 1mg", "Cabergoline 10 tablets"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 140/mo KD 6."
+    },
+    {
+      "keyword": "Primobolan",
+      "variants": ["Primobolan Depot USA", "Pharmaqo Primobolan", "Primobolan 100mg/ml"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/primobolan-depot-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 1,900/mo KD 53."
+    },
+    {
+      "keyword": "Testosterone E 300",
+      "variants": [
+        "Testosterone E 300mg amps",
+        "Pharmaqo Test E 300",
+        "Testosterone Enanthate 300mg"
+      ],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 260/mo KD 47."
+    },
+    {
+      "keyword": "YK 11",
+      "variants": ["YK-11 5mg USA", "Pharmaqo YK-11", "YK-11 SARM 5mg"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/yk11-5mg-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 210/mo KD 34."
+    },
+    {
+      "keyword": "PCT supplement",
+      "variants": ["PCT support USA", "post cycle therapy catalog", "Pharmaqo PCT range"],
+      "priority": 2,
+      "intent": "commercial",
+      "target": "/category/pct",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export: UK 110/mo KD 9."
+    },
+    {
+      "keyword": "buy Clomid online USA",
+      "variants": ["Clomid 50mg USA", "Pharmaqo Clomid 50mg", "Clomiphene 50mg tablets"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/clomid-50mg-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "Legacy UK export + 27 GSC impressions (pos 11.7)."
+    },
+    {
+      "keyword": "buy Nolvadex 20mg USA",
+      "variants": ["Tamoxifen 20mg USA", "Pharmaqo Nolvadex 20mg", "Tamoxifen Nolvadex tablets"],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "49 GSC impressions (pos 26.7) in Dec 2026."
+    },
+    {
+      "keyword": "buy Halotestin USA",
+      "variants": [
+        "Halotestin 10mg tablets price",
+        "Halotestin 60 tabs USA",
+        "Pharmaqo Halotestin"
+      ],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
+      "pages": [],
+      "source": "provided",
+      "notes": "53 GSC impressions ('halotestin tablets price', 'buy halotestin uk') in Dec 2026."
+    },
+    {
+      "keyword": "Winstrol 100 injection USA",
+      "variants": [
+        "Winstrol injection price USA",
+        "Pharmaqo Winstrol 100",
+        "Stanozolol 100mg injectable"
+      ],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/winstrol-100-inject-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "31 GSC impressions ('winstrol injection price', pos 23.5) in Dec 2026."
+    },
+    {
+      "keyword": "DHB 1-Testosterone Cypionate",
+      "variants": [
+        "DHB 1-Testosterone Cypionate USA",
+        "Pharmaqo DHB Test Cyp",
+        "1-Testosterone Cypionate"
+      ],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
+      "pages": [],
+      "source": "provided",
+      "notes": "27 GSC impressions ('dhb 1-testosterone cypionate', pos 34.2) in Dec 2026."
+    },
+    {
+      "keyword": "buy Masteron USA",
+      "variants": [
+        "Masteron Propionate 100mg amps",
+        "Drostanolone Propionate USA",
+        "Pharmaqo Masteron"
+      ],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
+      "pages": [],
+      "source": "provided",
+      "notes": "33 GSC impressions + US SEMrush pos #67 for 'masteron uk' in Dec 2026."
     },
     {
       "keyword": "about Pharmaqo USA",
@@ -315,26 +441,6 @@
       "notes": "Direct support contact page."
     },
     {
-      "keyword": "privacy and cookie policy",
-      "variants": ["US privacy policy", "data protection policy"],
-      "priority": 4,
-      "intent": "informational",
-      "target": "/privacy",
-      "pages": [],
-      "source": "provided",
-      "notes": "Compliance and trust page."
-    },
-    {
-      "keyword": "terms of service",
-      "variants": ["US terms of sale", "storefront terms and conditions"],
-      "priority": 4,
-      "intent": "informational",
-      "target": "/terms",
-      "pages": [],
-      "source": "provided",
-      "notes": "Compliance and trust page."
-    },
-    {
       "keyword": "injectable steroids USA",
       "variants": ["Pharmaqo injectables range", "injectable formulations catalog"],
       "priority": 2,
@@ -365,16 +471,6 @@
       "notes": "Category hub (7 SKUs)."
     },
     {
-      "keyword": "Pharmaqo SARMs USA",
-      "variants": ["buy SARMs capsules USA", "lab-tested SARMs range", "SARMs catalog USA"],
-      "priority": 1,
-      "intent": "commercial",
-      "target": "/category/sarms",
-      "pages": [],
-      "source": "provided",
-      "notes": "Category hub (5 SKUs); 35 GSC impressions for 'buy sarms capsules' (Dec 2026)."
-    },
-    {
       "keyword": "growth hormone range",
       "variants": ["Pharmaqo HGH & peptides", "growth hormone catalog"],
       "priority": 2,
@@ -395,18 +491,18 @@
       "notes": "Category hub."
     },
     {
-      "keyword": "testosterone range USA",
+      "keyword": "macro and serving calculators",
       "variants": [
-        "Pharmaqo testosterone",
-        "Pharmaqo testosterone catalog",
-        "testosterone esters USA"
+        "nutrition and serving calculator",
+        "daily protein calculator",
+        "serving duration estimator"
       ],
-      "priority": 1,
-      "intent": "commercial",
-      "target": "/category/testosterone",
+      "priority": 3,
+      "intent": "informational",
+      "target": "/calculators",
       "pages": [],
       "source": "provided",
-      "notes": "Category hub; 18 GSC impressions, 6 clicks (33.3% CTR, pos 6.33) in Dec 2026."
+      "notes": "Interactive calculator utility."
     },
     {
       "keyword": "needles and syringes USA",
@@ -419,104 +515,24 @@
       "notes": "Category hub."
     },
     {
-      "keyword": "Sustanon catalog USA",
-      "variants": ["buy Sustanon USA", "Sustanon 250 USA", "Pharmaqo Sustanon range"],
-      "priority": 1,
-      "intent": "commercial",
-      "target": "/category/sustanon",
+      "keyword": "privacy and cookie policy",
+      "variants": ["US privacy policy", "data protection policy"],
+      "priority": 4,
+      "intent": "informational",
+      "target": "/privacy",
       "pages": [],
       "source": "provided",
-      "notes": "Category hub; 117 GSC impressions for 'buy sustanon' / 'sustanon uk' (Dec 2026)."
+      "notes": "Compliance and trust page."
     },
     {
-      "keyword": "buy Clomid online USA",
-      "variants": ["Clomid 50mg USA", "Pharmaqo Clomid 50mg", "Clomiphene 50mg tablets"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/clomid-50mg-pharmaqo-labs",
+      "keyword": "terms of service",
+      "variants": ["US terms of sale", "storefront terms and conditions"],
+      "priority": 4,
+      "intent": "informational",
+      "target": "/terms",
       "pages": [],
       "source": "provided",
-      "notes": "UK SEMrush pos #5 for 'clomid buy online' (110/mo, KD 0) + 27 GSC impressions (pos 11.7)."
-    },
-    {
-      "keyword": "buy Nolvadex 20mg USA",
-      "variants": ["Tamoxifen 20mg USA", "Pharmaqo Nolvadex 20mg", "Tamoxifen Nolvadex tablets"],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "49 GSC impressions (pos 26.7) in Dec 2026."
-    },
-    {
-      "keyword": "buy Halotestin USA",
-      "variants": [
-        "Halotestin 10mg tablets price",
-        "Halotestin 60 tabs USA",
-        "Pharmaqo Halotestin"
-      ],
-      "priority": 1,
-      "intent": "transactional",
-      "target": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-      "pages": [],
-      "source": "provided",
-      "notes": "53 GSC impressions ('halotestin tablets price', 'buy halotestin uk') in Dec 2026."
-    },
-    {
-      "keyword": "Winstrol 100 injection USA",
-      "variants": [
-        "Winstrol injection price USA",
-        "Pharmaqo Winstrol 100",
-        "Stanozolol 100mg injectable"
-      ],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/winstrol-100-inject-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "31 GSC impressions ('winstrol injection price', pos 23.5) in Dec 2026."
-    },
-    {
-      "keyword": "DHB 1-Testosterone Cypionate",
-      "variants": [
-        "DHB 1-Testosterone Cypionate USA",
-        "Pharmaqo DHB Test Cyp",
-        "1-Testosterone Cypionate"
-      ],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
-      "pages": [],
-      "source": "provided",
-      "notes": "27 GSC impressions ('dhb 1-testosterone cypionate', pos 34.2) in Dec 2026."
-    },
-    {
-      "keyword": "buy Masteron USA",
-      "variants": [
-        "Masteron Propionate 100mg amps",
-        "Drostanolone Propionate USA",
-        "Pharmaqo Masteron"
-      ],
-      "priority": 2,
-      "intent": "transactional",
-      "target": "/product/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
-      "pages": [],
-      "source": "provided",
-      "notes": "33 GSC impressions ('buy masteron uk') + US SEMrush pos #67 for 'masteron uk' in Dec 2026."
-    },
-    {
-      "keyword": "PHARMAGRADE",
-      "variants": [
-        "Pharmaqo PHARMAGRADE USA",
-        "PHARMAGRADE cycle stacks USA",
-        "Pharmaqo Pharmagrade bundles USD"
-      ],
-      "priority": 1,
-      "intent": "commercial",
-      "target": "/category/pharmagrade",
-      "pages": [],
-      "source": "provided",
-      "notes": "Featured PHARMAGRADE category hub (5 cycle stacks priced in USD)."
+      "notes": "Compliance and trust page."
     }
   ]
 }

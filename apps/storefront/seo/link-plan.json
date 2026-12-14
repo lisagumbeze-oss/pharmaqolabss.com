@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "provided",
-  "inputHash": "620934b8b8e5aeef",
+  "inputHash": "9e6851900472afac",
   "generatedFrom": {
     "keywordsFile": "seo/keywords.json",
     "outboundFile": "seo/outbound-sources.json",
@@ -28,15 +28,21 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/pct",
           "anchor": "PCT support USA",
           "anchorType": "variant",
           "keyword": "PCT supplement"
+        },
+        {
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Test 200",
+          "anchorType": "variant",
+          "keyword": "Pharmaqo Test C"
         },
         {
           "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
@@ -55,12 +61,6 @@
           "anchor": "Clenbuterol 40mcg tablets USA",
           "anchorType": "variant",
           "keyword": "Clenbolic"
-        },
-        {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT-2 Melanotan 2",
-          "anchorType": "variant",
-          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -133,9 +133,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/injectable-steroids",
@@ -170,6 +170,12 @@
       ],
       "relatedLinks": [
         {
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Pharmaqo Test C",
+          "anchorType": "primary",
+          "keyword": "Pharmaqo Test C"
+        },
+        {
           "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
           "anchor": "Proviron",
           "anchorType": "primary",
@@ -189,15 +195,9 @@
         },
         {
           "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT2",
-          "anchorType": "primary",
-          "keyword": "MT2"
-        },
-        {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 steroid",
+          "anchor": "MT-2 Melanotan 2",
           "anchorType": "variant",
-          "keyword": "Test 400 USA"
+          "keyword": "MT2"
         }
       ],
       "outboundLinks": [
@@ -232,9 +232,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/oral-steroids",
@@ -243,10 +243,10 @@
           "keyword": "oral steroids USA"
         },
         {
-          "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "buy Clenbuterol USA",
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "Pharmaqo HCG 5000iu",
           "anchorType": "variant",
-          "keyword": "Clenbolic"
+          "keyword": "order HCG"
         }
       ],
       "relatedLinks": [
@@ -330,10 +330,10 @@
           "keyword": "Pharmaqo bundle deals"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "Melanotan 2 10mg USA",
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "buy Clenbuterol USA",
           "anchorType": "variant",
-          "keyword": "MT2"
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -412,9 +412,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/sarms",
@@ -423,10 +423,10 @@
           "keyword": "Pharmaqo SARMs USA"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 USA",
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "MT2",
           "anchorType": "primary",
-          "keyword": "Test 400 USA"
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -505,9 +505,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/growth-hormone",
@@ -516,10 +516,10 @@
           "keyword": "growth hormone range"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "10 mg Anavar",
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Test 400 steroid",
           "anchorType": "variant",
-          "keyword": "Anavar in USA"
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
@@ -598,9 +598,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/fat-burner",
@@ -609,10 +609,10 @@
           "keyword": "fat burner catalog"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "Cabergoline 1mg USA",
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "10 mg Anavar",
           "anchorType": "variant",
-          "keyword": "buy Cabergoline"
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
@@ -641,10 +641,10 @@
           "keyword": "Sustanon catalog USA"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Halotestin 10mg tablets price",
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan Depot USA",
           "anchorType": "variant",
-          "keyword": "buy Halotestin USA"
+          "keyword": "Primobolan"
         }
       ],
       "outboundLinks": [
@@ -691,9 +691,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/pct",
@@ -702,10 +702,10 @@
           "keyword": "PCT supplement"
         },
         {
-          "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "Clomid 50mg USA",
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "Anavar 50mg USA",
           "anchorType": "variant",
-          "keyword": "buy Clomid online USA"
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -734,10 +734,10 @@
           "keyword": "PHARMAGRADE"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Anavar 50mg USA",
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone E 300mg amps",
           "anchorType": "variant",
-          "keyword": "50 mg Anavar"
+          "keyword": "Testosterone E 300"
         }
       ],
       "outboundLinks": [
@@ -778,9 +778,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/testosterone",
@@ -789,10 +789,10 @@
           "keyword": "testosterone range USA"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "Tamoxifen 20mg USA",
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "Cabergoline 1mg USA",
           "anchorType": "variant",
-          "keyword": "buy Nolvadex 20mg USA"
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
@@ -821,10 +821,10 @@
           "keyword": "injectable steroids USA"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan Depot USA",
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "YK-11 5mg USA",
           "anchorType": "variant",
-          "keyword": "Primobolan"
+          "keyword": "YK 11"
         }
       ],
       "outboundLinks": [
@@ -871,9 +871,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/needles-and-syringes",
@@ -882,10 +882,10 @@
           "keyword": "needles and syringes USA"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "buy Halotestin USA",
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan",
           "anchorType": "primary",
-          "keyword": "buy Halotestin USA"
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -914,10 +914,10 @@
           "keyword": "oral steroids USA"
         },
         {
-          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone E 300mg amps",
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "Clomid 50mg USA",
           "anchorType": "variant",
-          "keyword": "Testosterone E 300"
+          "keyword": "buy Clomid online USA"
         }
       ],
       "outboundLinks": [
@@ -958,9 +958,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/sustanon",
@@ -969,10 +969,10 @@
           "keyword": "Sustanon catalog USA"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "50 mg Anavar",
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone E 300",
           "anchorType": "primary",
-          "keyword": "50 mg Anavar"
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -1045,9 +1045,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/category/pharmagrade",
@@ -1056,10 +1056,10 @@
           "keyword": "PHARMAGRADE"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan",
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "YK 11",
           "anchorType": "primary",
-          "keyword": "Primobolan"
+          "keyword": "YK 11"
         }
       ],
       "relatedLinks": [
@@ -1132,9 +1132,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1225,9 +1225,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1237,14 +1237,14 @@
         },
         {
           "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Tri-Ester Test 400",
-          "anchorType": "variant",
+          "anchor": "Test 400 USA",
+          "anchorType": "primary",
           "keyword": "Test 400 USA"
         },
         {
           "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "Pharmaqo HCG 5000iu",
-          "anchorType": "variant",
+          "anchor": "order HCG",
+          "anchorType": "primary",
           "keyword": "order HCG"
         }
       ],
@@ -1318,9 +1318,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1336,8 +1336,8 @@
         },
         {
           "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Anavar 50mg",
-          "anchorType": "variant",
+          "anchor": "50 mg Anavar",
+          "anchorType": "primary",
           "keyword": "50 mg Anavar"
         }
       ],
@@ -1350,8 +1350,8 @@
         },
         {
           "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "buy Nolvadex 20mg USA",
-          "anchorType": "primary",
+          "anchor": "Tamoxifen 20mg USA",
+          "anchorType": "variant",
           "keyword": "buy Nolvadex 20mg USA"
         },
         {
@@ -1411,9 +1411,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1504,9 +1504,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1516,7 +1516,7 @@
         },
         {
           "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK-11 5mg USA",
+          "anchor": "Pharmaqo YK-11",
           "anchorType": "variant",
           "keyword": "YK 11"
         },
@@ -1597,9 +1597,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1678,9 +1678,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1759,9 +1759,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1834,9 +1834,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1848,7 +1848,7 @@
           "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
           "anchor": "Testosterone C 200mg amps",
           "anchorType": "variant",
-          "keyword": "Test 200"
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
@@ -1909,9 +1909,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -1984,9 +1984,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shipping",
@@ -2059,9 +2059,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2070,17 +2070,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
-          "anchor": "Pharmaqo Proviron 25mg",
-          "anchorType": "variant",
-          "keyword": "Proviron"
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Pharmaqo Test C",
+          "anchorType": "primary",
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 USA",
-          "anchorType": "primary",
+          "anchor": "Tri-Ester Test 400",
+          "anchorType": "variant",
           "keyword": "Test 400 USA"
         },
         {
@@ -2146,9 +2146,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2157,17 +2157,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "order HCG",
-          "anchorType": "primary",
-          "keyword": "order HCG"
+          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
+          "anchor": "Pharmaqo Proviron 25mg",
+          "anchorType": "variant",
+          "keyword": "Proviron"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "50 mg Anavar",
-          "anchorType": "primary",
+          "anchor": "Pharmaqo Anavar 50mg",
+          "anchorType": "variant",
           "keyword": "50 mg Anavar"
         },
         {
@@ -2184,9 +2184,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "tub batch code verification",
+          "anchor": "is Pharmaqo legit",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -2233,9 +2233,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2244,13 +2244,19 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "lab-tested HCG 5000iu",
+          "anchorType": "variant",
+          "keyword": "order HCG"
+        }
+      ],
+      "relatedLinks": [
+        {
           "href": "/product/clenbuterol-pharmaqo-labs",
           "anchor": "Pharmaqo Clenbuterol",
           "anchorType": "variant",
           "keyword": "Clenbolic"
-        }
-      ],
-      "relatedLinks": [
+        },
         {
           "href": "/product/dianabol-10mg-pharmaqo-labs",
           "anchor": "Dianabol 10mg",
@@ -2259,8 +2265,8 @@
         },
         {
           "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Nolvadex 20mg",
-          "anchorType": "variant",
+          "anchor": "buy Nolvadex 20mg USA",
+          "anchorType": "primary",
           "keyword": "buy Nolvadex 20mg USA"
         },
         {
@@ -2314,9 +2320,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2325,10 +2331,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT2",
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "Clenbolic",
           "anchorType": "primary",
-          "keyword": "MT2"
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -2401,9 +2407,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2412,10 +2418,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Pharmaqo Test 400mg/ml",
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "Melanotan 2 10mg USA",
           "anchorType": "variant",
-          "keyword": "Test 400 USA"
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -2439,9 +2445,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -2488,9 +2494,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2499,10 +2505,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "Anavar 10mg USA",
-          "anchorType": "variant",
-          "keyword": "Anavar in USA"
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Test 400 USA",
+          "anchorType": "primary",
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
@@ -2575,9 +2581,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2586,10 +2592,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "buy Cabergoline",
-          "anchorType": "primary",
-          "keyword": "buy Cabergoline"
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "Anavar 10mg USA",
+          "anchorType": "variant",
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
@@ -2601,8 +2607,8 @@
         },
         {
           "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "buy Nolvadex 20mg USA",
-          "anchorType": "primary",
+          "anchor": "Pharmaqo Nolvadex 20mg",
+          "anchorType": "variant",
           "keyword": "buy Nolvadex 20mg USA"
         },
         {
@@ -2662,9 +2668,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2673,10 +2679,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "buy Clomid online USA",
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "50 mg Anavar",
           "anchorType": "primary",
-          "keyword": "buy Clomid online USA"
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -2700,9 +2706,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "Certificate of Analysis lookup",
+          "anchor": "batch results lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -2751,7 +2757,7 @@
           "href": "/lab-test",
           "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2760,13 +2766,19 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "Tamoxifen Nolvadex tablets",
-          "anchorType": "variant",
-          "keyword": "buy Nolvadex 20mg USA"
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "buy Cabergoline",
+          "anchorType": "primary",
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
+        {
+          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+          "anchor": "buy Nolvadex 20mg USA",
+          "anchorType": "primary",
+          "keyword": "buy Nolvadex 20mg USA"
+        },
         {
           "href": "/product/winstrol-50mg-pharmaqo-labs",
           "anchor": "Winstrol 50mg",
@@ -2830,9 +2842,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2841,10 +2853,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Halotestin 60 tabs USA",
-          "anchorType": "variant",
-          "keyword": "buy Halotestin USA"
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan",
+          "anchorType": "primary",
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -2919,7 +2931,7 @@
           "href": "/lab-test",
           "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -2928,10 +2940,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Oxandrolone 50mg tablets",
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Pharmaqo Test E 300",
           "anchorType": "variant",
-          "keyword": "50 mg Anavar"
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -2955,9 +2967,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -3004,9 +3016,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3015,10 +3027,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan",
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "YK 11",
           "anchorType": "primary",
-          "keyword": "Primobolan"
+          "keyword": "YK 11"
         }
       ],
       "relatedLinks": [
@@ -3091,9 +3103,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3102,10 +3114,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone E 300",
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "buy Clomid online USA",
           "anchorType": "primary",
-          "keyword": "Testosterone E 300"
+          "keyword": "buy Clomid online USA"
         }
       ],
       "relatedLinks": [
@@ -3178,9 +3190,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3189,10 +3201,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
-          "anchor": "Test 200",
-          "anchorType": "primary",
-          "keyword": "Test 200"
+          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+          "anchor": "Tamoxifen Nolvadex tablets",
+          "anchorType": "variant",
+          "keyword": "buy Nolvadex 20mg USA"
         }
       ],
       "relatedLinks": [
@@ -3216,9 +3228,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "verify Pharmaqo batch",
+          "anchor": "tub batch code verification",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -3265,9 +3277,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3276,10 +3288,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK 11",
-          "anchorType": "primary",
-          "keyword": "YK 11"
+          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
+          "anchor": "Halotestin 10mg tablets price",
+          "anchorType": "variant",
+          "keyword": "buy Halotestin USA"
         }
       ],
       "relatedLinks": [
@@ -3297,7 +3309,7 @@
         },
         {
           "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "lab-tested HCG 5000iu",
+          "anchor": "HCG 5000iu USA",
           "anchorType": "variant",
           "keyword": "order HCG"
         },
@@ -3352,9 +3364,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3378,8 +3390,8 @@
         },
         {
           "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "HCG 5000iu USA",
-          "anchorType": "variant",
+          "anchor": "order HCG",
+          "anchorType": "primary",
           "keyword": "order HCG"
         },
         {
@@ -3439,9 +3451,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3477,9 +3489,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "tub batch code verification",
+          "anchor": "Certificate of Analysis lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -3526,9 +3538,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3613,9 +3625,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3624,17 +3636,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
-          "anchor": "Proviron",
-          "anchorType": "primary",
-          "keyword": "Proviron"
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Pharmaqo Test C 200",
+          "anchorType": "variant",
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "order HCG",
-          "anchorType": "primary",
+          "anchor": "Pharmaqo HCG 5000iu",
+          "anchorType": "variant",
           "keyword": "order HCG"
         },
         {
@@ -3700,15 +3712,21 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
           "anchor": "Pharmaqo USA shop",
           "anchorType": "primary",
           "keyword": "Pharmaqo USA shop"
+        },
+        {
+          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
+          "anchor": "Proviron",
+          "anchorType": "primary",
+          "keyword": "Proviron"
         }
       ],
       "relatedLinks": [
@@ -3732,9 +3750,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -3781,9 +3799,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3792,10 +3810,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "Clenbolic",
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "order HCG",
           "anchorType": "primary",
-          "keyword": "Clenbolic"
+          "keyword": "order HCG"
         }
       ],
       "relatedLinks": [
@@ -3868,9 +3886,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3879,10 +3897,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "Pharmaqo MT-2 10mg",
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "Clenbuterol 40mcg tablets USA",
           "anchorType": "variant",
-          "keyword": "MT2"
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -3894,7 +3912,7 @@
         },
         {
           "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "Pharmaqo YK-11",
+          "anchor": "YK-11 SARM 5mg",
           "anchorType": "variant",
           "keyword": "YK 11"
         },
@@ -3955,9 +3973,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -3966,10 +3984,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 steroid",
-          "anchorType": "variant",
-          "keyword": "Test 400 USA"
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "MT2",
+          "anchorType": "primary",
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -3993,9 +4011,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "Certificate of Analysis lookup",
+          "anchor": "verify Pharmaqo batch",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -4042,9 +4060,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4053,10 +4071,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "Anavar in USA",
-          "anchorType": "primary",
-          "keyword": "Anavar in USA"
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Pharmaqo Test 400mg/ml",
+          "anchorType": "variant",
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
@@ -4129,9 +4147,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4140,17 +4158,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "Pharmaqo Caber 1mg",
-          "anchorType": "variant",
-          "keyword": "buy Cabergoline"
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "Anavar in USA",
+          "anchorType": "primary",
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK 11",
-          "anchorType": "primary",
+          "anchor": "YK-11 5mg USA",
+          "anchorType": "variant",
           "keyword": "YK 11"
         },
         {
@@ -4216,9 +4234,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4227,10 +4245,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Clomid 50mg",
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "Oxandrolone 50mg tablets",
           "anchorType": "variant",
-          "keyword": "buy Clomid online USA"
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -4254,9 +4272,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -4303,9 +4321,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4314,10 +4332,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "Tamoxifen 20mg USA",
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "Pharmaqo Caber 1mg",
           "anchorType": "variant",
-          "keyword": "buy Nolvadex 20mg USA"
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
@@ -4390,9 +4408,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4401,10 +4419,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "buy Halotestin USA",
-          "anchorType": "primary",
-          "keyword": "buy Halotestin USA"
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan 100mg/ml",
+          "anchorType": "variant",
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -4477,9 +4495,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4488,10 +4506,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Anavar 50mg USA",
-          "anchorType": "variant",
-          "keyword": "50 mg Anavar"
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone E 300",
+          "anchorType": "primary",
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -4515,9 +4533,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "verify Pharmaqo batch",
+          "anchor": "is Pharmaqo legit",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -4564,9 +4582,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4575,10 +4593,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan 100mg/ml",
-          "anchorType": "variant",
-          "keyword": "Primobolan"
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "YK 11",
+          "anchorType": "primary",
+          "keyword": "YK 11"
         }
       ],
       "relatedLinks": [
@@ -4651,9 +4669,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4662,10 +4680,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Pharmaqo Test E 300",
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "Pharmaqo Clomid 50mg",
           "anchorType": "variant",
-          "keyword": "Testosterone E 300"
+          "keyword": "buy Clomid online USA"
         }
       ],
       "relatedLinks": [
@@ -4738,9 +4756,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4749,10 +4767,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
-          "anchor": "Pharmaqo Test C 200",
+          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+          "anchor": "Tamoxifen 20mg USA",
           "anchorType": "variant",
-          "keyword": "Test 200"
+          "keyword": "buy Nolvadex 20mg USA"
         }
       ],
       "relatedLinks": [
@@ -4776,9 +4794,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "tub batch code verification",
+          "anchor": "batch results lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -4825,9 +4843,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4836,10 +4854,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK-11 SARM 5mg",
-          "anchorType": "variant",
-          "keyword": "YK 11"
+          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
+          "anchor": "buy Halotestin USA",
+          "anchorType": "primary",
+          "keyword": "buy Halotestin USA"
         }
       ],
       "relatedLinks": [
@@ -4912,9 +4930,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -4999,9 +5017,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5037,9 +5055,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -5086,9 +5104,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5173,9 +5191,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5184,10 +5202,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
-          "anchor": "Pharmaqo Proviron 25mg",
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone Cypionate 200mg",
           "anchorType": "variant",
-          "keyword": "Proviron"
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
@@ -5260,9 +5278,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5271,10 +5289,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "Pharmaqo HCG 5000iu",
+          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
+          "anchor": "Pharmaqo Proviron 25mg",
           "anchorType": "variant",
-          "keyword": "order HCG"
+          "keyword": "Proviron"
         }
       ],
       "relatedLinks": [
@@ -5298,9 +5316,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "Certificate of Analysis lookup",
+          "anchor": "tub batch code verification",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -5347,9 +5365,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5358,10 +5376,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "Clenbuterol 40mcg tablets USA",
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "lab-tested HCG 5000iu",
           "anchorType": "variant",
-          "keyword": "Clenbolic"
+          "keyword": "order HCG"
         }
       ],
       "relatedLinks": [
@@ -5379,7 +5397,7 @@
         },
         {
           "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Pharmaqo Halotestin",
+          "anchor": "Halotestin 60 tabs USA",
           "anchorType": "variant",
           "keyword": "buy Halotestin USA"
         },
@@ -5434,9 +5452,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5445,10 +5463,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT-2 Melanotan 2",
-          "anchorType": "variant",
-          "keyword": "MT2"
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "Clenbolic",
+          "anchorType": "primary",
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -5521,9 +5539,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5532,10 +5550,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 USA",
-          "anchorType": "primary",
-          "keyword": "Test 400 USA"
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "Pharmaqo MT-2 10mg",
+          "anchorType": "variant",
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -5547,8 +5565,8 @@
         },
         {
           "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Halotestin 10mg tablets price",
-          "anchorType": "variant",
+          "anchor": "buy Halotestin USA",
+          "anchorType": "primary",
           "keyword": "buy Halotestin USA"
         },
         {
@@ -5559,9 +5577,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -5608,9 +5626,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5619,17 +5637,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Anavar 10mg",
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Test 400 steroid",
           "anchorType": "variant",
-          "keyword": "Anavar in USA"
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "buy Halotestin USA",
-          "anchorType": "primary",
+          "anchor": "Pharmaqo Halotestin",
+          "anchorType": "variant",
           "keyword": "buy Halotestin USA"
         },
         {
@@ -5697,7 +5715,7 @@
           "href": "/lab-test",
           "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5706,10 +5724,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "Cabergoline 10 tablets",
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "Pharmaqo Anavar 10mg",
           "anchorType": "variant",
-          "keyword": "buy Cabergoline"
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
@@ -5784,7 +5802,7 @@
           "href": "/lab-test",
           "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5793,10 +5811,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "buy Clomid online USA",
-          "anchorType": "primary",
-          "keyword": "buy Clomid online USA"
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "Anavar 50mg USA",
+          "anchorType": "variant",
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -5808,15 +5826,21 @@
         },
         {
           "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "Cabergoline 1mg USA",
+          "anchor": "Cabergoline 10 tablets",
           "anchorType": "variant",
           "keyword": "buy Cabergoline"
         },
         {
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "buy Clomid online USA",
+          "anchorType": "primary",
+          "keyword": "buy Clomid online USA"
+        },
+        {
           "href": "/batch-results",
-          "anchor": "verify Pharmaqo batch",
+          "anchor": "Certificate of Analysis lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -5863,9 +5887,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5874,10 +5898,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "buy Nolvadex 20mg USA",
-          "anchorType": "primary",
-          "keyword": "buy Nolvadex 20mg USA"
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "Cabergoline 1mg USA",
+          "anchorType": "variant",
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
@@ -5950,9 +5974,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -5961,10 +5985,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Halotestin 60 tabs USA",
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan Depot USA",
           "anchorType": "variant",
-          "keyword": "buy Halotestin USA"
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -6037,9 +6061,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6048,10 +6072,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "50 mg Anavar",
-          "anchorType": "primary",
-          "keyword": "50 mg Anavar"
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone Enanthate 300mg",
+          "anchorType": "variant",
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -6075,9 +6099,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "tub batch code verification",
+          "anchor": "verify Pharmaqo batch",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -6124,9 +6148,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6135,10 +6159,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan Depot USA",
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "Pharmaqo YK-11",
           "anchorType": "variant",
-          "keyword": "Primobolan"
+          "keyword": "YK 11"
         }
       ],
       "relatedLinks": [
@@ -6211,9 +6235,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6222,10 +6246,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone E 300",
-          "anchorType": "primary",
-          "keyword": "Testosterone E 300"
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "Clomid 50mg USA",
+          "anchorType": "variant",
+          "keyword": "buy Clomid online USA"
         }
       ],
       "relatedLinks": [
@@ -6298,9 +6322,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6309,10 +6333,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
-          "anchor": "Test 200",
+          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+          "anchor": "buy Nolvadex 20mg USA",
           "anchorType": "primary",
-          "keyword": "Test 200"
+          "keyword": "buy Nolvadex 20mg USA"
         }
       ],
       "relatedLinks": [
@@ -6336,9 +6360,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -6385,9 +6409,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6396,10 +6420,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK-11 5mg USA",
+          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
+          "anchor": "Halotestin 10mg tablets price",
           "anchorType": "variant",
-          "keyword": "YK 11"
+          "keyword": "buy Halotestin USA"
         }
       ],
       "relatedLinks": [
@@ -6472,9 +6496,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6559,9 +6583,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6597,9 +6621,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "Certificate of Analysis lookup",
+          "anchor": "is Pharmaqo legit",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -6646,9 +6670,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6733,9 +6757,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6744,10 +6768,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
-          "anchor": "Proviron",
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Pharmaqo Test C",
           "anchorType": "primary",
-          "keyword": "Proviron"
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
@@ -6820,9 +6844,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6831,10 +6855,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "order HCG",
+          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
+          "anchor": "Proviron",
           "anchorType": "primary",
-          "keyword": "order HCG"
+          "keyword": "Proviron"
         }
       ],
       "relatedLinks": [
@@ -6858,9 +6882,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -6907,9 +6931,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -6918,17 +6942,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "Clenbolic",
-          "anchorType": "primary",
-          "keyword": "Clenbolic"
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "HCG 5000iu USA",
+          "anchorType": "variant",
+          "keyword": "order HCG"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "Clomid 50mg USA",
-          "anchorType": "variant",
+          "anchor": "buy Clomid online USA",
+          "anchorType": "primary",
           "keyword": "buy Clomid online USA"
         },
         {
@@ -6994,9 +7018,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7005,10 +7029,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT2",
-          "anchorType": "primary",
-          "keyword": "MT2"
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "buy Clenbuterol USA",
+          "anchorType": "variant",
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -7081,9 +7105,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7092,10 +7116,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Tri-Ester Test 400",
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "MT-2 Melanotan 2",
           "anchorType": "variant",
-          "keyword": "Test 400 USA"
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -7119,9 +7143,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "verify Pharmaqo batch",
+          "anchor": "batch results lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -7168,9 +7192,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7179,10 +7203,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "10 mg Anavar",
-          "anchorType": "variant",
-          "keyword": "Anavar in USA"
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Test 400 USA",
+          "anchorType": "primary",
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
@@ -7255,9 +7279,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7266,10 +7290,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "Pharmaqo Caber 1mg",
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "10 mg Anavar",
           "anchorType": "variant",
-          "keyword": "buy Cabergoline"
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
@@ -7342,15 +7366,21 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
           "anchor": "Pharmaqo USA shop",
           "anchorType": "primary",
           "keyword": "Pharmaqo USA shop"
+        },
+        {
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "50 mg Anavar",
+          "anchorType": "primary",
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -7376,7 +7406,7 @@
           "href": "/batch-results",
           "anchor": "tub batch code verification",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -7423,9 +7453,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7434,10 +7464,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Nolvadex 20mg",
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "Pharmaqo Caber 1mg",
           "anchorType": "variant",
-          "keyword": "buy Nolvadex 20mg USA"
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
@@ -7510,9 +7540,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7521,10 +7551,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "buy Halotestin USA",
-          "anchorType": "primary",
-          "keyword": "buy Halotestin USA"
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan Depot USA",
+          "anchorType": "variant",
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -7542,8 +7572,8 @@
         },
         {
           "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "Melanotan 2 10mg USA",
-          "anchorType": "variant",
+          "anchor": "MT2",
+          "anchorType": "primary",
           "keyword": "MT2"
         },
         {
@@ -7597,9 +7627,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7608,10 +7638,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Anavar 50mg",
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone E 300mg amps",
           "anchorType": "variant",
-          "keyword": "50 mg Anavar"
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -7623,8 +7653,8 @@
         },
         {
           "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT2",
-          "anchorType": "primary",
+          "anchor": "Melanotan 2 10mg USA",
+          "anchorType": "variant",
           "keyword": "MT2"
         },
         {
@@ -7635,9 +7665,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -7684,9 +7714,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7695,10 +7725,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan Depot USA",
-          "anchorType": "variant",
-          "keyword": "Primobolan"
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "YK 11",
+          "anchorType": "primary",
+          "keyword": "YK 11"
         }
       ],
       "relatedLinks": [
@@ -7771,9 +7801,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7782,10 +7812,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone Enanthate 300mg",
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "Pharmaqo Clomid 50mg",
           "anchorType": "variant",
-          "keyword": "Testosterone E 300"
+          "keyword": "buy Clomid online USA"
         }
       ],
       "relatedLinks": [
@@ -7858,9 +7888,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7869,17 +7899,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone Cypionate 200mg",
+          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+          "anchor": "Pharmaqo Nolvadex 20mg",
           "anchorType": "variant",
-          "keyword": "Test 200"
+          "keyword": "buy Nolvadex 20mg USA"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "Pharmaqo MT-2 10mg",
-          "anchorType": "variant",
+          "anchor": "MT2",
+          "anchorType": "primary",
           "keyword": "MT2"
         },
         {
@@ -7898,7 +7928,7 @@
           "href": "/batch-results",
           "anchor": "Certificate of Analysis lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -7945,9 +7975,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -7956,10 +7986,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK 11",
+          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
+          "anchor": "buy Halotestin USA",
           "anchorType": "primary",
-          "keyword": "YK 11"
+          "keyword": "buy Halotestin USA"
         }
       ],
       "relatedLinks": [
@@ -8032,9 +8062,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8119,9 +8149,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8157,9 +8187,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -8206,9 +8236,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8293,9 +8323,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8304,10 +8334,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
-          "anchor": "Mesterolone 25mg tablets",
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Test 200",
           "anchorType": "variant",
-          "keyword": "Proviron"
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
@@ -8380,9 +8410,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8391,10 +8421,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "lab-tested HCG 5000iu",
+          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
+          "anchor": "Mesterolone 25mg tablets",
           "anchorType": "variant",
-          "keyword": "order HCG"
+          "keyword": "Proviron"
         }
       ],
       "relatedLinks": [
@@ -8420,7 +8450,7 @@
           "href": "/batch-results",
           "anchor": "verify Pharmaqo batch",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -8467,9 +8497,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8478,10 +8508,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "buy Clenbuterol USA",
-          "anchorType": "variant",
-          "keyword": "Clenbolic"
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "order HCG",
+          "anchorType": "primary",
+          "keyword": "order HCG"
         }
       ],
       "relatedLinks": [
@@ -8556,7 +8586,7 @@
           "href": "/lab-test",
           "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8565,10 +8595,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT-2 Melanotan 2",
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "Clen pills USA",
           "anchorType": "variant",
-          "keyword": "MT2"
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -8641,9 +8671,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8652,10 +8682,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 USA",
-          "anchorType": "primary",
-          "keyword": "Test 400 USA"
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "Pharmaqo MT-2 10mg",
+          "anchorType": "variant",
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -8673,15 +8703,15 @@
         },
         {
           "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "50 mg Anavar",
-          "anchorType": "primary",
+          "anchor": "Pharmaqo Anavar 50mg",
+          "anchorType": "variant",
           "keyword": "50 mg Anavar"
         },
         {
           "href": "/batch-results",
-          "anchor": "tub batch code verification",
+          "anchor": "is Pharmaqo legit",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -8730,7 +8760,7 @@
           "href": "/lab-test",
           "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8739,10 +8769,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "Anavar in USA",
-          "anchorType": "primary",
-          "keyword": "Anavar in USA"
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Tri-Ester Test 400",
+          "anchorType": "variant",
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
@@ -8815,9 +8845,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8826,10 +8856,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "buy Cabergoline",
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "Anavar in USA",
           "anchorType": "primary",
-          "keyword": "buy Cabergoline"
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
@@ -8902,9 +8932,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -8913,10 +8943,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "buy Clomid online USA",
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "50 mg Anavar",
           "anchorType": "primary",
-          "keyword": "buy Clomid online USA"
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -8940,9 +8970,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -8989,9 +9019,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9000,10 +9030,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "buy Nolvadex 20mg USA",
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "buy Cabergoline",
           "anchorType": "primary",
-          "keyword": "buy Nolvadex 20mg USA"
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
@@ -9021,7 +9051,7 @@
         },
         {
           "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "Pharmaqo YK-11",
+          "anchor": "YK-11 SARM 5mg",
           "anchorType": "variant",
           "keyword": "YK 11"
         },
@@ -9076,9 +9106,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9087,10 +9117,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Pharmaqo Halotestin",
-          "anchorType": "variant",
-          "keyword": "buy Halotestin USA"
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Primobolan",
+          "anchorType": "primary",
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -9163,9 +9193,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9174,10 +9204,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Oxandrolone 50mg tablets",
-          "anchorType": "variant",
-          "keyword": "50 mg Anavar"
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone E 300",
+          "anchorType": "primary",
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -9201,9 +9231,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "Certificate of Analysis lookup",
+          "anchor": "batch results lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -9250,9 +9280,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9261,10 +9291,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/primobolan-depot-pharmaqo-labs",
-          "anchor": "Primobolan",
-          "anchorType": "primary",
-          "keyword": "Primobolan"
+          "href": "/product/yk11-5mg-pharmaqo-labs",
+          "anchor": "YK-11 5mg USA",
+          "anchorType": "variant",
+          "keyword": "YK 11"
         }
       ],
       "relatedLinks": [
@@ -9337,9 +9367,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9348,10 +9378,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone E 300mg amps",
-          "anchorType": "variant",
-          "keyword": "Testosterone E 300"
+          "href": "/product/clomid-50mg-pharmaqo-labs",
+          "anchor": "buy Clomid online USA",
+          "anchorType": "primary",
+          "keyword": "buy Clomid online USA"
         }
       ],
       "relatedLinks": [
@@ -9424,9 +9454,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9435,10 +9465,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone C 200mg amps",
-          "anchorType": "variant",
-          "keyword": "Test 200"
+          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
+          "anchor": "buy Nolvadex 20mg USA",
+          "anchorType": "primary",
+          "keyword": "buy Nolvadex 20mg USA"
         }
       ],
       "relatedLinks": [
@@ -9450,21 +9480,21 @@
         },
         {
           "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "Anavar 50mg USA",
+          "anchor": "Oxandrolone 50mg tablets",
           "anchorType": "variant",
           "keyword": "50 mg Anavar"
         },
         {
           "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "Clen pills USA",
-          "anchorType": "variant",
+          "anchor": "Clenbolic",
+          "anchorType": "primary",
           "keyword": "Clenbolic"
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -9511,9 +9541,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9522,10 +9552,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/yk11-5mg-pharmaqo-labs",
-          "anchor": "YK 11",
-          "anchorType": "primary",
-          "keyword": "YK 11"
+          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
+          "anchor": "Halotestin 60 tabs USA",
+          "anchorType": "variant",
+          "keyword": "buy Halotestin USA"
         }
       ],
       "relatedLinks": [
@@ -9598,9 +9628,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9630,8 +9660,8 @@
         },
         {
           "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone E 300",
-          "anchorType": "primary",
+          "anchor": "Pharmaqo Test E 300",
+          "anchorType": "variant",
           "keyword": "Testosterone E 300"
         },
         {
@@ -9685,9 +9715,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9723,9 +9753,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "verify Pharmaqo batch",
+          "anchor": "tub batch code verification",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -9772,9 +9802,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9798,8 +9828,8 @@
         },
         {
           "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Pharmaqo Test E 300",
-          "anchorType": "variant",
+          "anchor": "Testosterone E 300",
+          "anchorType": "primary",
           "keyword": "Testosterone E 300"
         },
         {
@@ -9859,9 +9889,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9870,17 +9900,17 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
-          "anchor": "Proviron 25mg",
-          "anchorType": "variant",
-          "keyword": "Proviron"
+          "href": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
+          "anchor": "Pharmaqo Test C",
+          "anchorType": "primary",
+          "keyword": "Pharmaqo Test C"
         }
       ],
       "relatedLinks": [
         {
           "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
-          "anchor": "Testosterone E 300",
-          "anchorType": "primary",
+          "anchor": "Testosterone Enanthate 300mg",
+          "anchorType": "variant",
           "keyword": "Testosterone E 300"
         },
         {
@@ -9946,9 +9976,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -9957,10 +9987,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/hcg-5000iu-pharmaqo-labs",
-          "anchor": "HCG 5000iu USA",
+          "href": "/product/proviron-pharmaqo-labs-50tab-25mg",
+          "anchor": "Proviron 25mg",
           "anchorType": "variant",
-          "keyword": "order HCG"
+          "keyword": "Proviron"
         }
       ],
       "relatedLinks": [
@@ -9984,9 +10014,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "tub batch code verification",
+          "anchor": "Certificate of Analysis lookup",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -10033,9 +10063,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10044,10 +10074,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clenbuterol-pharmaqo-labs",
-          "anchor": "Clenbolic",
-          "anchorType": "primary",
-          "keyword": "Clenbolic"
+          "href": "/product/hcg-5000iu-pharmaqo-labs",
+          "anchor": "Pharmaqo HCG 5000iu",
+          "anchorType": "variant",
+          "keyword": "order HCG"
         }
       ],
       "relatedLinks": [
@@ -10065,8 +10095,8 @@
         },
         {
           "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Pharmaqo Test 400mg/ml",
-          "anchorType": "variant",
+          "anchor": "Test 400 USA",
+          "anchorType": "primary",
           "keyword": "Test 400 USA"
         },
         {
@@ -10120,9 +10150,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "third-party lab certificates",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10131,10 +10161,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
-          "anchor": "MT2",
-          "anchorType": "primary",
-          "keyword": "MT2"
+          "href": "/product/clenbuterol-pharmaqo-labs",
+          "anchor": "Pharmaqo Clenbuterol",
+          "anchorType": "variant",
+          "keyword": "Clenbolic"
         }
       ],
       "relatedLinks": [
@@ -10207,9 +10237,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10218,10 +10248,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 steroid",
+          "href": "/product/mt-2-melanotan-10mg-pharmaqo-labs",
+          "anchor": "MT-2 Melanotan 2",
           "anchorType": "variant",
-          "keyword": "Test 400 USA"
+          "keyword": "MT2"
         }
       ],
       "relatedLinks": [
@@ -10245,9 +10275,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -10294,9 +10324,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "independent lab test reports",
+          "anchor": "Pharmaqo reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10305,10 +10335,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-10mg-pharmaqo-labs",
-          "anchor": "10 mg Anavar",
+          "href": "/product/tri-ester-test-400-pharmaqo-labs",
+          "anchor": "Pharmaqo Test 400mg/ml",
           "anchorType": "variant",
-          "keyword": "Anavar in USA"
+          "keyword": "Test 400 USA"
         }
       ],
       "relatedLinks": [
@@ -10317,12 +10347,6 @@
           "anchor": "Testosterone-E 300 – Test E",
           "anchorType": "product_name",
           "keyword": "Testosterone-E 300 – Test E"
-        },
-        {
-          "href": "/product/tri-ester-test-400-pharmaqo-labs",
-          "anchor": "Test 400 USA",
-          "anchorType": "primary",
-          "keyword": "Test 400 USA"
         },
         {
           "href": "/product/supersus-400-pharmaqo-labs",
@@ -10381,9 +10405,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10392,10 +10416,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
-          "anchor": "Cabergoline 10 tablets",
+          "href": "/product/anavar-10mg-pharmaqo-labs",
+          "anchor": "10 mg Anavar",
           "anchorType": "variant",
-          "keyword": "buy Cabergoline"
+          "keyword": "Anavar in USA"
         }
       ],
       "relatedLinks": [
@@ -10468,9 +10492,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "third-party lab certificates",
+          "anchor": "Pharmaqo labs reviews",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10479,10 +10503,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/clomid-50mg-pharmaqo-labs",
-          "anchor": "Pharmaqo Clomid 50mg",
+          "href": "/product/anavar-50mg-pharmaqo-labs",
+          "anchor": "Anavar 50mg USA",
           "anchorType": "variant",
-          "keyword": "buy Clomid online USA"
+          "keyword": "50 mg Anavar"
         }
       ],
       "relatedLinks": [
@@ -10506,9 +10530,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "Certificate of Analysis lookup",
+          "anchor": "verify Pharmaqo batch",
           "anchorType": "variant",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",
@@ -10555,9 +10579,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo Labs review",
+          "anchor": "Pharmaqo lab test results",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10566,10 +10590,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
-          "anchor": "Tamoxifen Nolvadex tablets",
+          "href": "/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
+          "anchor": "Cabergoline 10 tablets",
           "anchorType": "variant",
-          "keyword": "buy Nolvadex 20mg USA"
+          "keyword": "buy Cabergoline"
         }
       ],
       "relatedLinks": [
@@ -10642,9 +10666,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "Pharmaqo lab test results",
+          "anchor": "Pharmaqo Labs review",
           "anchorType": "primary",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10653,10 +10677,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/halotestin-pharmaqo-labs-10mg-60tabs",
-          "anchor": "Halotestin 10mg tablets price",
+          "href": "/product/primobolan-depot-pharmaqo-labs",
+          "anchor": "Pharmaqo Primobolan",
           "anchorType": "variant",
-          "keyword": "buy Halotestin USA"
+          "keyword": "Primobolan"
         }
       ],
       "relatedLinks": [
@@ -10729,9 +10753,9 @@
         },
         {
           "href": "/lab-test",
-          "anchor": "is Pharmaqo legit",
+          "anchor": "independent lab test reports",
           "anchorType": "variant",
-          "keyword": "Pharmaqo lab test results"
+          "keyword": "Pharmaqo Labs review"
         },
         {
           "href": "/shop",
@@ -10740,10 +10764,10 @@
           "keyword": "Pharmaqo USA shop"
         },
         {
-          "href": "/product/anavar-50mg-pharmaqo-labs",
-          "anchor": "50 mg Anavar",
-          "anchorType": "primary",
-          "keyword": "50 mg Anavar"
+          "href": "/product/testosterone-e-300mg-pharmaqo-labs-amps",
+          "anchor": "Testosterone E 300mg amps",
+          "anchorType": "variant",
+          "keyword": "Testosterone E 300"
         }
       ],
       "relatedLinks": [
@@ -10767,9 +10791,9 @@
         },
         {
           "href": "/batch-results",
-          "anchor": "batch results lookup",
+          "anchor": "is Pharmaqo Labs legit",
           "anchorType": "primary",
-          "keyword": "batch results lookup"
+          "keyword": "is Pharmaqo Labs legit"
         },
         {
           "href": "/contact",

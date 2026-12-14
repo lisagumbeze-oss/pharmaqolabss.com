@@ -200,6 +200,8 @@ function runPlan() {
     .sort((a, b) => (a.priority || 9) - (b.priority || 9))
 
   const hasUsa = (kw) => /\busa\b/i.test(String(kw || ''))
+  const isQuestionKw = (kw) => /^is\s+/i.test(String(kw || '').trim())
+  const isReviewKw = (kw) => /\breview$/i.test(String(kw || '').trim())
   const formatTitleSubject = (kw) =>
     String(kw || '')
       .replace(/^(buy|order)\s+/i, '')
@@ -209,10 +211,14 @@ function runPlan() {
     {
       slotType: 'commercial',
       contentType: 'buying-guide',
-      makeTitle: (k) =>
-        hasUsa(k.keyword)
+      makeTitle: (k) => {
+        if (isQuestionKw(k.keyword))
+          return `${k.keyword.replace(/^is\s+/i, 'Is ')}? USA Lab Reports & Specs`
+        if (isReviewKw(k.keyword)) return `${k.keyword}: USA Lab Verification & Bulk Specs`
+        return hasUsa(k.keyword)
           ? `${k.keyword}: Catalog Specs, Lab Verification & Bulk Pricing`
-          : `${k.keyword}: USA Catalog Specs, Lab Verification & Bulk Pricing`,
+          : `${k.keyword}: USA Catalog Specs, Lab Verification & Bulk Pricing`
+      },
       makeAngle: (k) =>
         `Verified USA catalog specifications, automatic 5–15% bulk tier discounts, and tracked shipping details for ${k.keyword}.`,
     },
@@ -220,6 +226,10 @@ function runPlan() {
       slotType: 'informational',
       contentType: 'how-to-verify',
       makeTitle: (k) => {
+        if (isQuestionKw(k.keyword)) {
+          return `${k.keyword.replace(/^is\s+/i, 'Is ')}? How to Verify Batch Reports`
+        }
+        if (isReviewKw(k.keyword)) return `${k.keyword}: How to Verify USA Batch Reports`
         const subject = formatTitleSubject(k.keyword)
         return hasUsa(subject)
           ? `How to Verify ${subject} Batch Reports & Authenticity`
@@ -231,10 +241,14 @@ function runPlan() {
     {
       slotType: 'guide',
       contentType: 'comparison-faq',
-      makeTitle: (k) =>
-        hasUsa(k.keyword)
+      makeTitle: (k) => {
+        if (isQuestionKw(k.keyword))
+          return `${k.keyword.replace(/^is\s+/i, 'Is ')}? USA Pricing, Shipping & FAQ`
+        if (isReviewKw(k.keyword)) return `${k.keyword}: USA Retail, Bulk Pricing & FAQ`
+        return hasUsa(k.keyword)
           ? `${k.keyword} Guide: Retail vs Bulk Pricing, Shipping & FAQ`
-          : `${k.keyword} USA Guide: Retail vs Bulk Pricing, Shipping & FAQ`,
+          : `${k.keyword} USA Guide: Retail vs Bulk Pricing, Shipping & FAQ`
+      },
       makeAngle: (k) =>
         `Structured comparison of single-unit vs 10+/50+/100+ bulk tiers, USA & worldwide courier options, and payment methods for ${k.keyword}.`,
     },
