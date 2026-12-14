@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
+import Image from 'next/image'
 import { categories, getProductsByCategory, getCategoryBySlug } from '@/lib/data'
 import {
   CATEGORY_SEO_OVERRIDES,
@@ -93,12 +94,23 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 worldwide dispatch.
               </p>
             </div>
-            <Link
-              href="/wholesale"
-              className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-md bg-accent text-white font-display text-xs font-bold uppercase tracking-wider hover:bg-accent-bright transition-colors shrink-0"
-            >
-              Wholesale Tier Pricing →
-            </Link>
+            <div className="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end gap-4 shrink-0">
+              <div className="hidden sm:block w-56 h-32 rounded-xl overflow-hidden border border-[#2B3440]">
+                <Image
+                  src="/images/brand/athlete-strength-training.jpg"
+                  alt="PHARMAGRADE training showcase"
+                  width={448}
+                  height={256}
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
+              <Link
+                href="/wholesale"
+                className="inline-flex items-center justify-center min-h-[44px] px-5 rounded-md bg-accent text-white font-display text-xs font-bold uppercase tracking-wider hover:bg-accent-bright transition-colors shrink-0"
+              >
+                Wholesale Tier Pricing →
+              </Link>
+            </div>
           </div>
         ) : (
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

@@ -479,13 +479,14 @@ export default function HomePage() {
       {/* ── 5b. Athletes & Coaching Community ────────── */}
       <section className="bg-white border-b border-[#E3E1DA]">
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-16 sm:py-20 grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
-          <div className="overflow-hidden rounded-2xl border border-[#E3E1DA] bg-[#ECEAE4] shadow-sm">
+          <div className="flex items-center justify-center">
             <Image
-              src="/images/brand/gym-coaching.jpg"
-              alt="Coach guiding an athlete during strength training"
-              width={1024}
-              height={682}
-              className="w-full h-auto object-cover"
+              src="/images/brand/pharmaqo-athletes-badge.png"
+              alt="Athletes training with dumbbells — Pharmaqo Labs community"
+              width={640}
+              height={540}
+              loading="lazy"
+              className="w-full max-w-[480px] h-auto object-contain"
             />
           </div>
           <div className="flex flex-col gap-4">

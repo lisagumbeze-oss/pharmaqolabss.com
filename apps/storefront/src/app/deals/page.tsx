@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import { brand } from '@/lib/brand'
 import { products, getProductByHandle } from '@/lib/data'
 import { getActiveSeasonalPromo, getSeasonalPromoRaw } from '@/lib/promo'
@@ -131,23 +132,35 @@ export default function DealsPage() {
               </div>
             </div>
 
-            <div className="bg-[#1A2029] border border-[#2B3440] rounded-xl p-6 max-w-sm w-full flex flex-col gap-3 text-xs">
-              <span className="font-display font-bold uppercase tracking-wider text-sm text-[#D98CE6]">
-                3-Step Automatic Checkout
-              </span>
-              <div className="border-t border-[#2B3440] pt-3 space-y-2.5 text-[#C9CDD2]">
-                <p>
-                  <strong className="text-white">1. Build $150+ Basket:</strong> 10% seasonal
-                  savings apply automatically (or higher 10+/50+/100+ bulk tier).
-                </p>
-                <p>
-                  <strong className="text-white">2. Reach $175+ (USA):</strong> USPS Priority
-                  Tracked ($15.00) drops to $0.00 automatically.
-                </p>
-                <p>
-                  <strong className="text-white">3. Pay via Crypto (+5%):</strong> Optional extra 5%
-                  off subtotal with BTC, USDT, or USDC.
-                </p>
+            <div className="bg-[#1A2029] border border-[#2B3440] rounded-xl overflow-hidden max-w-sm w-full flex flex-col text-xs">
+              <div className="relative h-44 w-full overflow-hidden border-b border-[#2B3440]">
+                <Image
+                  src="/images/brand/athlete-strength-training.jpg"
+                  alt="Strength athlete training — Year-End & New Year Kickoff"
+                  width={760}
+                  height={440}
+                  priority
+                  className="h-full w-full object-cover object-top"
+                />
+              </div>
+              <div className="p-6 flex flex-col gap-3">
+                <span className="font-display font-bold uppercase tracking-wider text-sm text-[#D98CE6]">
+                  3-Step Automatic Checkout
+                </span>
+                <div className="border-t border-[#2B3440] pt-3 space-y-2.5 text-[#C9CDD2]">
+                  <p>
+                    <strong className="text-white">1. Build $150+ Basket:</strong> 10% seasonal
+                    savings apply automatically (or higher 10+/50+/100+ bulk tier).
+                  </p>
+                  <p>
+                    <strong className="text-white">2. Reach $175+ (USA):</strong> USPS Priority
+                    Tracked ($15.00) drops to $0.00 automatically.
+                  </p>
+                  <p>
+                    <strong className="text-white">3. Pay via Crypto (+5%):</strong> Optional extra
+                    5% off subtotal with BTC, USDT, or USDC.
+                  </p>
+                </div>
               </div>
             </div>
           </section>
