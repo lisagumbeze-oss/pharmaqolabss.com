@@ -145,21 +145,6 @@ export default function Header() {
               />
               PHARMAGRADE
             </Link>
-            {activePromo && (
-              <Link
-                href="/deals"
-                onClick={() => {
-                  trackPromoEvent('promo_click', {
-                    campaignId: activePromo.campaignId,
-                    location: 'mobile_menu',
-                  })
-                  setMobileOpen(false)
-                }}
-                className="py-2 text-[#0B6B5B] font-bold"
-              >
-                Deals ({activePromo.occasionName})
-              </Link>
-            )}
             {wholesaleConfig.enabled && (
               <Link
                 href="/wholesale"
@@ -292,21 +277,6 @@ export default function Header() {
             aria-label="Mobile menu"
             className="md:hidden border-t border-[#E3E1DA] bg-white px-6 py-4 flex flex-col gap-2.5 font-display uppercase tracking-wider font-semibold text-sm"
           >
-            {activePromo && (
-              <Link
-                href="/deals"
-                onClick={() => {
-                  trackPromoEvent('promo_click', {
-                    campaignId: activePromo.campaignId,
-                    location: 'mobile_menu',
-                  })
-                  setMobileOpen(false)
-                }}
-                className="py-2 text-[#0B6B5B] font-bold"
-              >
-                Deals ({activePromo.occasionName})
-              </Link>
-            )}
             {wholesaleConfig.enabled && (
               <Link
                 href="/wholesale"
