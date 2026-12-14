@@ -37,8 +37,8 @@
     }
   },
   "quickAnswer": {
-    "question": "What should UK and EU buyers verify about Pharmaqo on pharmaqolabss.com?",
-    "answer": "pharmaqolabss.com (operated by Pharmaqo Labs USA LLC in London) supplies lab-tested Pharmaqo with public third-party ISO 17025 verification, automatic 5% to 15% bulk discounts from 10 units, and tracked UK Royal Mail ($19.05), UPS / FedEx Express ($38.10), and tracked international delivery. Review specifications and lab reports before ordering."
+    "question": "How do USA and worldwide buyers verify Pharmaqo batch codes and lab reports?",
+    "answer": "Every Pharmaqo Labs container from pharmaqolabss.com carries a 6-character batch code beside its expiry date for lookup on our Batch Results portal, paired with public ISO/IEC 17025 lab test certificates. Pharmaqo Labs USA LLC ships tracked via USPS Priority ($15.00), UPS/FedEx Express ($35.00), and worldwide couriers. Check batch records before opening your seal."
   },
   "sections": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "heading": "Step-by-Step: Checking Your Pharmaqo Batch Code",
-      "body": "Every authentic Pharmaqo Labs container dispatched from our UK fulfillment desk carries a printed 6-character alphanumeric batch identifier alongside its expiry date (for example, PQ-2401). Before breaking the induction seal, locate the batch code on the label, navigate to the Batch Results lookup page on pharmaqolabss.com, and enter the code to retrieve the corresponding analytical summary. Always verify that the product name, strength, and expiry date on your physical label match the digital record.",
+      "body": "Every authentic Pharmaqo Labs container dispatched from our USA fulfillment desk carries a printed 6-character alphanumeric batch identifier alongside its expiry date (for example, PQ-2401). Before breaking the induction seal, locate the batch code on the label, navigate to the Batch Results lookup page on pharmaqolabss.com, and enter the code to retrieve the corresponding analytical summary. Always verify that the product name, strength, and expiry date on your physical label match the digital record.",
       "table": {
         "headers": ["Verification Step", "What to Inspect", "Where to Confirm"],
         "rows": [
@@ -91,20 +91,20 @@
     },
     {
       "heading": "Spotting Packaging & Documentation Red Flags",
-      "body": "Counterfeit or grey-market listings frequently exhibit inconsistencies that careful UK buyers can catch in seconds. Watch for broken or missing safety induction seals, smudged or missing batch codes, sellers who refuse to share lab documentation prior to payment, or unexplained price discrepancies far below standard USD retail and automatic bulk tiers. If anything on an incoming parcel looks unusual, do not open the seal and email info@pharmaqolabss.com immediately with photos and your order reference.",
+      "body": "Counterfeit or grey-market listings frequently exhibit inconsistencies that careful USA and international buyers can catch in seconds. Watch for broken or missing safety induction seals, smudged or missing batch codes, sellers who refuse to share lab documentation prior to payment, or unexplained price discrepancies far below standard USD retail and automatic bulk tiers. If anything on an incoming parcel looks unusual, do not open the seal and email info@pharmaqolabss.com immediately with photos and your order reference.",
       "bullets": [
         "Never accept an unsealed container — unopened items with intact seals are protected by our 30-day return window.",
-        "Verify courier tracking matches dispatched UK USPS Priority Mail Tracked, UPS / FedEx Express, or tracked international documentation.",
+        "Verify courier tracking matches dispatched USPS Priority Mail Tracked, UPS / FedEx Express, or tracked international documentation.",
         "Use official support channels (info@pharmaqolabss.com or the on-site WhatsApp chat link) for batch queries."
       ]
     },
     {
       "heading": "Storage, Shelf-Life Checks & Record Keeping",
-      "body": "Once your Pharmaqo delivery arrives and the batch identifier matches the digital Certificate of Analysis, store the container in a cool, dry place away from direct sunlight and excess humidity as indicated on the packaging label. Retain your order confirmation email (which records your unique PQ-ORD reference, unit pricing, 20% UK VAT breakdown, and courier selection) alongside a photo of the batch code until the container is finished. Keeping these two records together makes future reorders, bulk tier planning, or UK support inquiries straightforward if you ever need to reference an earlier production run."
+      "body": "Once your Pharmaqo delivery arrives and the batch identifier matches the digital Certificate of Analysis, store the container in a cool, dry place away from direct sunlight and excess humidity as indicated on the packaging label. Retain your order confirmation email (which records your unique PQ-ORD reference, USD unit pricing, and courier selection) alongside a photo of the batch code until the container is finished. Keeping these two records together makes future reorders, bulk tier planning, or USA support inquiries straightforward if you ever need to reference an earlier production run."
     },
     {
       "heading": "Ordering Verified Pharmaqo Direct from pharmaqolabss.com",
-      "body": "Purchasing directly from pharmaqolabss.com removes intermediary handling and ensures your Pharmaqo order ships straight from UK stock with full documentation. Retail single units start from $44.45+ (excl. VAT; 20% UK VAT added at checkout), while larger trade orders automatically qualify for 5% off (10–49 units), 10% off (50–99 units), and 15% off (100+ units) without needing a manual wholesale application. Always consult a qualified healthcare professional before starting any new regimen and observe applicable age requirements."
+      "body": "Purchasing directly from pharmaqolabss.com removes intermediary handling and ensures your Pharmaqo order ships straight from US stock with full documentation. Retail single units start from $24.00+ in USD, while larger trade orders automatically qualify for 5% off (10–49 units), 10% off (50–99 units), and 15% off (100+ units) without needing a manual wholesale application. Always consult a qualified healthcare professional before starting any new regimen and observe applicable age requirements."
     }
   ],
   "faq": [
@@ -163,9 +163,9 @@
       "domain": "pubmed.ncbi.nlm.nih.gov"
     },
     {
-      "href": "https://www.gov.uk/government/publications/food-supplements-guidance-for-businesses",
-      "anchor": "UK Government food supplements compliance guidance",
-      "domain": "www.gov.uk"
+      "href": "https://www.fda.gov/food/dietary-supplements",
+      "anchor": "FDA dietary supplement regulatory overview",
+      "domain": "www.fda.gov"
     }
   ],
   "reciprocalLinks": [],

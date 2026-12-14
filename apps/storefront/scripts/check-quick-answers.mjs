@@ -9,6 +9,7 @@ const ROOT = path.resolve(__dirname, '..')
 const MANIFEST_PATH = path.join(ROOT, 'seo', 'quick-answer-manifest.json')
 const CSV_PATH = path.join(ROOT, 'seo', 'quick-answer-manifest.csv')
 const CATALOG_PATH = path.join(ROOT, 'src', 'lib', 'pharmaqo_catalog.json')
+const BLOG_MANIFEST_PATH = path.join(ROOT, 'content', 'blog', '_manifest.json')
 
 // Every qualifying page template or segment layout that MUST render <QuickAnswer
 const REQUIRED_TEMPLATES = [
@@ -22,8 +23,13 @@ const REQUIRED_TEMPLATES = [
   'src/app/shipping/page.tsx',
   'src/app/faq/layout.tsx',
   'src/app/contact/layout.tsx',
+  'src/app/blog/page.tsx',
   'src/app/category/[slug]/page.tsx',
   'src/app/product/[handle]/page.tsx',
+]
+
+const REQUIRED_QA_ATTRIBUTES = [
+  { file: 'src/app/blog/[slug]/page.tsx', marker: 'data-qa-auto="1"' },
 ]
 
 const FORBIDDEN_TEMPLATES = [
@@ -44,12 +50,25 @@ function main() {
 
   const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf-8'))
   const catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf-8'))
+  const blogManifest = fs.existsSync(BLOG_MANIFEST_PATH)
+    ? JSON.parse(fs.readFileSync(BLOG_MANIFEST_PATH, 'utf-8'))
+    : []
   const pages = manifest.pages || {}
 
   const errors = []
   const warnings = []
 
-  // 1. Verify 100% inventory coverage (all static + categories + products + excluded)
+  // 1. Verify 100% inventory coverage (all static + categories + products + blog + excluded)
+  const publishedBlogSlugs = (
+    Array.isArray(blogManifest)
+      ? blogManifest
+      : Array.isArray(blogManifest.posts)
+        ? blogManifest.posts
+        : []
+  )
+    .filter((p) => !p.status || p.status === 'published')
+    .map((p) => `/blog/${p.slug}`)
+
   const expectedUrls = new Set([
     '/',
     '/shop',
@@ -61,14 +80,17 @@ function main() {
     '/shipping',
     '/faq',
     '/contact',
+    '/blog',
     '/privacy',
     '/terms',
     '/cart',
     '/checkout',
     '/admin',
+    '/admin/wholesale',
     '/styleguide',
     ...catalog.meta.categories.map((c) => `/category/${c.slug}`),
     ...catalog.products.map((p) => `/product/${p.slug}`),
+    ...publishedBlogSlugs,
   ])
 
   for (const url of expectedUrls) {
@@ -112,7 +134,7 @@ function main() {
     if (a.includes('...') || a.includes('…')) {
       errors.push(`${url}: ellipsis/truncation detected in answer`)
     }
-    if (a.includes('7447')) {
+    if (a.includes('7447') || a.includes('838-9469') || a.includes('9128389469')) {
       errors.push(`${url}: raw WhatsApp phone number leaked into answer text`)
     }
     if (/\b(100% genuine|guaranteed results|best in the world)\b/i.test(a)) {
@@ -130,14 +152,16 @@ function main() {
     seenQuestions.add(normQ)
     seenAnswers.add(normA)
 
-    if (!entry.link || !entry.link.href || !entry.link.anchor) {
-      errors.push(`${url}: missing internal link metadata`)
-    } else {
-      if (entry.link.href === url) {
-        errors.push(`${url}: self-link inside Quick Answer`)
-      }
-      if (!a.includes(entry.link.anchor)) {
-        errors.push(`${url}: link anchor "${entry.link.anchor}" not found inside answer text`)
+    if (entry.templateType !== 'blog-post') {
+      if (!entry.link || !entry.link.href || !entry.link.anchor) {
+        errors.push(`${url}: missing internal link metadata`)
+      } else {
+        if (entry.link.href === url) {
+          errors.push(`${url}: self-link inside Quick Answer`)
+        }
+        if (!a.includes(entry.link.anchor)) {
+          errors.push(`${url}: link anchor "${entry.link.anchor}" not found inside answer text`)
+        }
       }
     }
   }
@@ -152,6 +176,18 @@ function main() {
     const src = fs.readFileSync(full, 'utf-8')
     if (!src.includes('<QuickAnswer')) {
       errors.push(`Build gate failed: ${rel} does not render <QuickAnswer />`)
+    }
+  }
+
+  for (const item of REQUIRED_QA_ATTRIBUTES) {
+    const full = path.join(ROOT, item.file)
+    if (!fs.existsSync(full)) {
+      errors.push(`Required template missing: ${item.file}`)
+      continue
+    }
+    const src = fs.readFileSync(full, 'utf-8')
+    if (!src.includes(item.marker)) {
+      errors.push(`Build gate failed: ${item.file} missing marker ${item.marker}`)
     }
   }
 

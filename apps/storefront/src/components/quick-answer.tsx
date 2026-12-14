@@ -51,14 +51,15 @@ export default function QuickAnswer({
     <section
       aria-labelledby={headingId}
       data-quick-answer="1"
-      className={`rounded-xl border border-[#E3E1DA] border-l-4 border-l-[#5D0261] bg-[#F5EAF8]/45 px-5 py-4 sm:px-6 sm:py-5 ${className}`}
+      data-qa-auto="1"
+      className={`rounded-xl border border-[#E3E1DA] border-l-4 border-l-[#5D0261] bg-[#F5EAF8]/45 px-5 py-4 sm:px-6 sm:py-5 print:bg-white print:border-[#0E1116] ${className}`}
     >
       {faqSchema && <JsonLd data={faqSchema} />}
       <h2
         id={headingId}
         className="font-display text-base sm:text-lg font-bold tracking-[0.01em] normal-case text-[#0E1116]"
       >
-        <span className="uppercase tracking-[0.08em] text-[#5D0261] mr-1.5">Quick answer:</span>
+        <span className="font-bold tracking-[0.01em] text-[#5D0261] mr-1.5">Quick answer:</span>
         {entry.question}
       </h2>
       <p className="mt-2 text-sm sm:text-base leading-relaxed text-[#2B3440]">

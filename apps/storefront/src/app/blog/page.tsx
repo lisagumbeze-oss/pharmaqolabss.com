@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { getAllBlogPosts } from '@/lib/blog'
 import { buildBreadcrumbSchema, buildCollectionSchema, buildPageMetadata } from '@/lib/seo'
 import JsonLd from '@/components/json-ld'
+import QuickAnswer from '@/components/quick-answer'
 
 export const dynamic = 'force-dynamic'
 
@@ -75,6 +76,8 @@ export default async function BlogIndexPage({
             </p>
           </div>
         </div>
+
+        {currentPage === 1 && <QuickAnswer path="/blog" contained={false} includeSchema />}
 
         {visiblePosts.length === 0 ? (
           <div className="rounded-2xl border border-[#E3E1DA] bg-white p-10 text-center flex flex-col items-center gap-4 shadow-sm">

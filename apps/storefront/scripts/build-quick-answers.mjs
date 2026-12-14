@@ -10,6 +10,8 @@ const ROOT = path.resolve(__dirname, '..')
 const FACTS_PATH = path.join(ROOT, 'seo', 'facts.json')
 const KEYWORDS_PATH = path.join(ROOT, 'seo', 'keywords.json')
 const CATALOG_PATH = path.join(ROOT, 'src', 'lib', 'pharmaqo_catalog.json')
+const BLOG_DIR = path.join(ROOT, 'content', 'blog')
+const BLOG_MANIFEST_PATH = path.join(BLOG_DIR, '_manifest.json')
 const OVERRIDES_PATH = path.join(ROOT, 'seo', 'quick-answer-overrides.json')
 const MANIFEST_JSON_PATH = path.join(ROOT, 'seo', 'quick-answer-manifest.json')
 const MANIFEST_CSV_PATH = path.join(ROOT, 'seo', 'quick-answer-manifest.csv')
@@ -115,13 +117,13 @@ function buildProductQuickAnswer(prod, index, facts) {
 
   if (variant === 0) {
     link = { href: '/lab-test', anchor: 'Pharmaqo lab test results' }
-    answer = `${name} is a ${facts.brand.brandLine} ${catName.toLowerCase()} product priced at ${priceStr} per unit on ${facts.brand.domain}. ${specClause} Orders of 10+ units drop to ${bulk10Price} each with tracked USA USPS Priority, UPS/FedEx Express, and worldwide delivery. Review specs below or check ${link.anchor} before ordering.`
+    answer = `${name} is a ${facts.brand.brandLine} ${catName.toLowerCase()} formula priced at ${priceStr} on ${facts.brand.domain}. ${specClause} Orders of 10+ units drop to ${bulk10Price} each with tracked USA USPS, UPS/FedEx, and worldwide shipping. Review specs or check ${link.anchor} below.`
   } else if (variant === 1) {
     link = { href: catPath, anchor: `${catName} catalog` }
     answer = `${name} is stocked on ${facts.brand.domain} for USA, UK, European, and worldwide tracked delivery at ${priceStr} per unit. ${specClause} Automatic bulk tiers reduce pricing to ${bulk100Price} at 100 units, with 5% off via Cryptocurrency. Compare options in the ${link.anchor} below.`
   } else if (variant === 2) {
     link = { href: '/wholesale', anchor: 'wholesale bulk tier pricing' }
-    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in the ${catName} range, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). Explore ${link.anchor} or review product specs below.`
+    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in ${catName}, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See ${link.anchor} below.`
   } else {
     link = { href: '/shipping', anchor: 'USA and worldwide shipping rates' }
     answer = `${facts.brand.domain} supplies ${name} in the ${catName} category at ${priceStr} per unit, dispatched same business day for USA orders before 2 pm EST. ${specClause} Independent third-party testing covers purity and potency. Review ${link.anchor} and 30-day unopened return terms before checkout.`
@@ -140,18 +142,23 @@ function main() {
   const factsRaw = fs.readFileSync(FACTS_PATH, 'utf-8')
   const keywordsRaw = fs.readFileSync(KEYWORDS_PATH, 'utf-8')
   const catalogRaw = fs.readFileSync(CATALOG_PATH, 'utf-8')
+  const blogManifestRaw = fs.existsSync(BLOG_MANIFEST_PATH)
+    ? fs.readFileSync(BLOG_MANIFEST_PATH, 'utf-8')
+    : '[]'
   const overridesRaw = fs.existsSync(OVERRIDES_PATH)
     ? fs.readFileSync(OVERRIDES_PATH, 'utf-8')
     : '{}'
 
   const facts = JSON.parse(factsRaw)
   const catalog = JSON.parse(catalogRaw)
+  const blogManifest = JSON.parse(blogManifestRaw)
   const overrides = JSON.parse(overridesRaw)
 
   const inputHash = stableHash([
     factsRaw,
     keywordsRaw,
     String(catalog.products.length),
+    blogManifestRaw,
     overridesRaw,
   ])
 
@@ -301,6 +308,15 @@ function main() {
     source: 'seo/facts.json',
   })
 
+  addDone('/blog', 'blog-index', {
+    id: 'qa-blog',
+    question: 'What guides and verification resources are published on the Pharmaqo USA blog?',
+    answer:
+      'The Pharmaqo USA journal publishes factual guides covering catalog specifications, independent ISO/IEC 17025 lab test verification, retail versus wholesale bulk pricing tiers in USD, and tracked USA, UK, European, and worldwide shipping. Every article cross-references verified storefront data. Browse recent guides below or inspect Pharmaqo lab test results.',
+    link: { href: '/lab-test', anchor: 'Pharmaqo lab test results' },
+    source: 'seo/facts.json + content/blog/_manifest.json',
+  })
+
   // 2. Category pages (11 pages)
   const productsByCat = new Map()
   const products = catalog.products.map((p) => {
@@ -339,17 +355,45 @@ function main() {
     })
   }
 
-  // 3. Product pages (96 pages)
+  // 3. Product pages (101 pages)
   products.forEach((prod, idx) => {
     addDone(`/product/${prod.slug}`, 'product', buildProductQuickAnswer(prod, idx, facts))
   })
 
-  // 4. Excluded pages (legal + utility/noindex — 6 pages)
+  // 4. Published blog posts
+  const publishedPosts = (
+    Array.isArray(blogManifest)
+      ? blogManifest
+      : Array.isArray(blogManifest.posts)
+        ? blogManifest.posts
+        : []
+  ).filter((p) => !p.status || p.status === 'published')
+  for (const postMeta of publishedPosts) {
+    const postPath = path.join(BLOG_DIR, `${postMeta.slug}.json`)
+    if (!fs.existsSync(postPath)) continue
+    try {
+      const post = JSON.parse(fs.readFileSync(postPath, 'utf-8'))
+      if (post?.quickAnswer?.question && post?.quickAnswer?.answer) {
+        addDone(`/blog/${post.slug}`, 'blog-post', {
+          id: `qa-blog-${post.slug}`,
+          question: post.quickAnswer.question,
+          answer: post.quickAnswer.answer,
+          link: null,
+          source: `content/blog/${post.slug}.json`,
+        })
+      }
+    } catch {
+      // Skip unreadable post JSON
+    }
+  }
+
+  // 5. Excluded pages (legal + utility/noindex — 7 pages)
   addExcluded('/privacy', 'legal', 'legal')
   addExcluded('/terms', 'legal', 'legal')
   addExcluded('/cart', 'utility', 'utility')
   addExcluded('/checkout', 'utility', 'utility')
   addExcluded('/admin', 'utility', 'noindex')
+  addExcluded('/admin/wholesale', 'utility', 'noindex')
   addExcluded('/styleguide', 'utility', 'noindex')
 
   const allEntries = Object.values(entries)
