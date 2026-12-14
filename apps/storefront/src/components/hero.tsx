@@ -75,12 +75,12 @@ export default function Hero() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-on-dark" />
             </span>
             <span className="font-display text-xs font-bold uppercase tracking-[0.16em] text-accent-on-dark">
-              Pharmaqo Labs UK · Direct Storefront
+              Pharmaqo Labs USA · Direct Storefront
             </span>
           </div>
 
           <h1 className="font-display font-bold text-2xl sm:text-3xl lg:text-4xl leading-[0.96] tracking-[0.01em] uppercase text-white">
-            Pharmaqo Labs UK
+            Pharmaqo Labs USA
             <span className="block text-accent-on-dark">Pharmaceutical Precision.</span>
             <span className="block text-[#F6F5F1]">Lab Verified.</span>
           </h1>
@@ -139,7 +139,7 @@ export default function Hero() {
             </div>
             <div>
               <div className="font-display font-bold text-2xl sm:text-3xl text-white">
-                UK &amp; EU
+                USA &amp; Global
               </div>
               <div className="text-xs text-[#9CA3AF]">Tracked Courier</div>
             </div>

@@ -16,7 +16,7 @@ import { getPageQuickAnswer } from '@/lib/quick-answer'
 
 const LAB_TITLE = 'Pharmaqo Labs Test Results — Quality Review & Lab Verification'
 const LAB_DESC =
-  'Verify Pharmaqo Labs authenticity and quality with published third-party lab test results covering purity, potency, stability, and microbial safety across UK-stocked batches.'
+  'Verify Pharmaqo Labs authenticity and quality with published third-party lab test results covering purity, potency, stability, and microbial safety across US-stocked batches.'
 
 export const metadata: Metadata = buildPageMetadata({
   title: LAB_TITLE,
@@ -28,7 +28,7 @@ const labFaqEntries = [
   {
     question: 'Is Pharmaqo Labs legit and independently lab tested?',
     answer:
-      'Yes. Pharmaqo Supplements Ltd (registered in England and Wales, 71-75 Shelton Street, London, WC2H 9JQ) publishes independent third-party laboratory test certificates on this page covering active compound potency, purity, stability, and microbial screening so buyers can verify batch quality before ordering.',
+      'Yes. Pharmaqo Labs USA LLC (1209 Orange Street, Wilmington, DE 19801, USA) publishes independent third-party laboratory test certificates on this page covering active compound potency, purity, stability, and microbial screening so buyers can verify batch quality before ordering.',
   },
   {
     question: 'How can I review Pharmaqo Labs quality before buying?',

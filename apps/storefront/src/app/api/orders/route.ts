@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { getAdminSession } from '@/lib/admin-auth'
+import { normalizePaymentMethod, type PaymentMethod } from '@/lib/payment-methods'
 import {
   createValidatedWholesaleOrderServer,
   deleteOrderServer,
@@ -123,7 +124,7 @@ interface OrderPayload {
   postcode?: string
   country?: string
   deliveryMethod?: 'standard' | 'express'
-  paymentMethod?: 'bank_transfer' | 'crypto'
+  paymentMethod?: PaymentMethod
   items?: { productId: string; variant?: string; quantity: number }[]
 }
 
@@ -157,9 +158,9 @@ export async function POST(req: Request) {
       addressLine1: body.addressLine1,
       city: body.city,
       postcode: body.postcode,
-      country: body.country || 'GB',
+      country: body.country || 'US',
       deliveryMethod: body.deliveryMethod === 'express' ? 'express' : 'standard',
-      paymentMethod: body.paymentMethod === 'crypto' ? 'crypto' : 'bank_transfer',
+      paymentMethod: normalizePaymentMethod(body.paymentMethod, 'bank_transfer'),
       items: Array.isArray(body.items) ? body.items : [],
     })
 

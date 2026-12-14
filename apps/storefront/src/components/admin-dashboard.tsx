@@ -7,6 +7,12 @@ import { useCart } from '@/context/cart-context'
 import type { WholesaleConfig, WholesaleTierRule } from '@pharmaqo/config'
 import { categories, products } from '@/lib/data'
 import { formatWholesalePrice } from '@/lib/wholesale'
+import {
+  getPaymentMethodLabel,
+  normalizePaymentMethod,
+  PAYMENT_METHOD_OPTIONS,
+  type PaymentMethod,
+} from '@/lib/payment-methods'
 import type {
   AdminNotificationRecord,
   ContactMessageRecord,
@@ -56,7 +62,7 @@ export default function AdminDashboard({
   const [adminEmail, setAdminEmail] = useState(initialEmail)
 
   // Login form state
-  const [loginEmail, setLoginEmail] = useState(initialEmail || 'info@pharmaqo.co.uk')
+  const [loginEmail, setLoginEmail] = useState(initialEmail || 'info@pharmaqolabss.com')
   const [loginPassword, setLoginPassword] = useState('')
   const [showPassword, setShowPassword] = useState(false)
   const [loginError, setLoginError] = useState<string | null>(null)
@@ -99,7 +105,7 @@ export default function AdminDashboard({
     postcode: string
     country: string
     deliveryMethod: 'standard' | 'express'
-    paymentMethod: 'bank_transfer' | 'crypto'
+    paymentMethod: PaymentMethod
     items: { productId: string; productName: string; variant: string; quantity: number }[]
   } | null>(null)
   const [addOrderProductId, setAddOrderProductId] = useState(products[0]?.id || '')
@@ -155,7 +161,7 @@ export default function AdminDashboard({
       if (payload.storage) {
         setStorageStatus(payload.storage)
       }
-      setLastSyncedAt(new Date().toLocaleTimeString('en-GB'))
+      setLastSyncedAt(new Date().toLocaleTimeString('en-US'))
     } catch {
       setLoadError('Unable to refresh dashboard data. Check your network or database connection.')
     } finally {
@@ -261,9 +267,9 @@ export default function AdminDashboard({
       addressLine1: ord.addressLine1 || '',
       city: ord.city || '',
       postcode: ord.postcode || '',
-      country: ord.country || 'GB',
+      country: ord.country || 'US',
       deliveryMethod: ord.deliveryMethod === 'express' ? 'express' : 'standard',
-      paymentMethod: ord.paymentMethod === 'crypto' ? 'crypto' : 'bank_transfer',
+      paymentMethod: normalizePaymentMethod(ord.paymentMethod, 'bank_transfer'),
       items: ord.lines.map((l) => ({
         productId: l.productId,
         productName: l.productName,
@@ -749,7 +755,7 @@ export default function AdminDashboard({
                           )}
                           <span className="text-xs font-bold text-[#0E1116]">{n.title}</span>
                           <span className="text-[11px] text-[#5B6470]">
-                            {new Date(n.createdAt).toLocaleString('en-GB')}
+                            {new Date(n.createdAt).toLocaleString('en-US')}
                           </span>
                         </div>
                         <p className="text-xs text-[#5B6470] mt-0.5">{n.summary}</p>
@@ -931,7 +937,7 @@ export default function AdminDashboard({
                             <span className="rounded-full bg-paper border border-[#E3E1DA] px-2.5 py-0.5 text-[11px] font-semibold text-[#0E1116]">
                               {ord.paymentMethod === 'crypto'
                                 ? 'Cryptocurrency (5% off)'
-                                : 'Bank Transfer'}
+                                : getPaymentMethodLabel(ord.paymentMethod)}
                             </span>
                             <span className="rounded-full bg-paper border border-[#E3E1DA] px-2.5 py-0.5 text-[11px] font-semibold text-[#5B6470]">
                               {ord.country} · {ord.deliveryMethod}
@@ -952,7 +958,7 @@ export default function AdminDashboard({
                               {formatWholesalePrice(ord.totalMinor, wholesaleConfig)}
                             </div>
                             <div className="text-[11px] text-[#5B6470]">
-                              {new Date(ord.createdAt).toLocaleString('en-GB')}
+                              {new Date(ord.createdAt).toLocaleString('en-US')}
                             </div>
                           </div>
                           <select
@@ -1145,14 +1151,19 @@ export default function AdminDashboard({
                                 onChange={(e) =>
                                   setOrderDraft({
                                     ...orderDraft,
-                                    paymentMethod:
-                                      e.target.value === 'crypto' ? 'crypto' : 'bank_transfer',
+                                    paymentMethod: normalizePaymentMethod(
+                                      e.target.value,
+                                      'bank_transfer',
+                                    ),
                                   })
                                 }
                                 className="h-9 rounded-md border border-[#CFCDC5] bg-white px-2.5 text-xs"
                               >
-                                <option value="bank_transfer">Bank Transfer</option>
-                                <option value="crypto">Cryptocurrency (5% off)</option>
+                                {PAYMENT_METHOD_OPTIONS.map((opt) => (
+                                  <option key={opt.id} value={opt.id}>
+                                    {opt.id === 'crypto' ? 'Cryptocurrency (5% off)' : opt.label}
+                                  </option>
+                                ))}
                               </select>
                             </label>
                             <label className="flex flex-col gap-1">
@@ -1396,7 +1407,7 @@ export default function AdminDashboard({
                       {inq.message}
                     </p>
                     <span className="text-[11px] text-[#5B6470]">
-                      {new Date(inq.createdAt).toLocaleString('en-GB')}
+                      {new Date(inq.createdAt).toLocaleString('en-US')}
                     </span>
                   </div>
                 ))}
@@ -1466,7 +1477,7 @@ export default function AdminDashboard({
                         {msg.message}
                       </p>
                       <span className="text-[11px] text-[#5B6470]">
-                        {new Date(msg.createdAt).toLocaleString('en-GB')}
+                        {new Date(msg.createdAt).toLocaleString('en-US')}
                       </span>
                     </div>
                   ))}
@@ -1491,7 +1502,7 @@ export default function AdminDashboard({
                     >
                       <span className="font-semibold text-[#0E1116]">{sub.email}</span>
                       <span className="text-[#5B6470]">
-                        {sub.source} · {new Date(sub.createdAt).toLocaleString('en-GB')}
+                        {sub.source} · {new Date(sub.createdAt).toLocaleString('en-US')}
                       </span>
                     </div>
                   ))}
@@ -1606,7 +1617,7 @@ export default function AdminDashboard({
                 <input
                   id="admin-wa"
                   type="text"
-                  placeholder="447447412559"
+                  placeholder="19128389469"
                   value={settings.whatsappNumber}
                   onChange={(e) => setSettings({ ...settings, whatsappNumber: e.target.value })}
                   className="w-full h-11 rounded-md border border-[#CFCDC5] px-3 text-sm"

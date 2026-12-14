@@ -7,7 +7,7 @@ import InternalLinkHub from '@/components/internal-link-hub'
 
 const PRIVACY_TITLE = 'Privacy & Cookies Policy'
 const PRIVACY_DESC =
-  'UK GDPR and Data Protection Act 2018 privacy and cookie policy for Pharmaqo Supplements Ltd (pharmaqo.co.uk).'
+  'US & international data protection, CCPA privacy, and cookie policy for Pharmaqo Labs USA LLC (pharmaqolabss.com).'
 
 export const metadata = buildPageMetadata({
   title: PRIVACY_TITLE,
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
 
         <div>
           <span className="text-xs font-bold uppercase tracking-widest text-accent">
-            UK GDPR Compliance
+            US Privacy &amp; Data Protection
           </span>
           <h1 className="font-display font-bold text-4xl sm:text-5xl uppercase tracking-[0.02em] text-[#0E1116] mt-1">
             Privacy Policy
@@ -51,9 +51,9 @@ export default function PrivacyPage() {
 
         <div className="bg-white border border-[#E3E1DA] rounded-2xl p-8 sm:p-10 flex flex-col gap-5 text-sm text-[#3D4650] leading-relaxed shadow-sm">
           <p>
-            {brand.name} ({brand.legalName}) complies fully with the UK Data Protection Act 2018 and
-            the UK General Data Protection Regulation (UK GDPR). We take your data privacy with the
-            same clinical seriousness as our product formulation.
+            {brand.name} ({brand.legalName}) respects your privacy and complies with applicable US
+            federal and state privacy regulations (including CCPA/CPRA). We take your data privacy
+            with the same clinical seriousness as our product formulation.
           </p>
 
           <h2 className="font-display font-bold text-lg uppercase text-[#0E1116]">
@@ -82,8 +82,7 @@ export default function PrivacyPage() {
           </p>
 
           <p className="text-xs text-[#5B6470] pt-4 border-t border-[#E3E1DA]">
-            For data access requests or deletion under UK GDPR Article 17, email our Data Protection
-            Officer at{' '}
+            For data access or deletion requests, email our Privacy Officer at{' '}
             <a href={`mailto:${brand.support.email}`} className="text-accent underline">
               {brand.support.email}
             </a>

@@ -18,7 +18,7 @@ const ogImageUrl = products.find((p) => Boolean(p.image))?.image
 export const metadata: Metadata = {
   title: 'Wholesale & Bulk Orders — Save Up to 15%',
   description:
-    'Order Pharmaqo Labs wholesale and bulk UK stock directly. Save 5% at 10+, 10% at 50+, and 15% at 100+ units with instant tier pricing and tracked shipping.',
+    'Order Pharmaqo Labs wholesale and bulk USA stock directly. Save 5% at 10+, 10% at 50+, and 15% at 100+ units with instant tier pricing and tracked shipping.',
   alternates: {
     canonical: '/wholesale',
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `Wholesale & Bulk Orders | ${brand.name}`,
-    description: 'Automatic wholesale quantity discounts up to 15% on Pharmaqo Labs stock in GBP.',
+    description: 'Automatic wholesale quantity discounts up to 15% on Pharmaqo Labs stock in USD.',
     images: ogImageUrl ? [ogImageUrl] : undefined,
   },
 }
@@ -58,7 +58,7 @@ export default async function WholesalePage({
     {
       question: 'Do I need a trade account or manual approval to buy in bulk?',
       answer:
-        'No. Bulk quantity pricing on pharmaqo.co.uk is completely public. Simply increase product quantities on any product page, in the shop, or in our Bulk Order Builder and tiers apply automatically.',
+        'No. Bulk quantity pricing on pharmaqolabss.com is completely public. Simply increase product quantities on any product page, in the shop, or in our Bulk Order Builder and tiers apply automatically.',
     },
     {
       question: 'How do quantity tier discounts work with existing sale prices?',
@@ -67,14 +67,14 @@ export default async function WholesalePage({
         : 'To protect margin consistency, bulk discounts do not stack with sale prices by default — our pricing engine automatically gives you whichever price is lower.',
     },
     {
-      question: 'How are large UK and EU bulk orders shipped and what are lead times?',
+      question: 'How are large USA and worldwide bulk orders shipped and what are lead times?',
       answer:
-        'In-stock UK wholesale orders placed before 2 pm ship same working day via Royal Mail Tracked 48 (£15.00) or DPD Next Day Priority (£30.00). Orders above 500 units or pallet loads receive bespoke dispatch schedules upon inquiry.',
+        'In-stock USA wholesale orders placed before 2 pm EST ship same business day via USPS Priority Mail Tracked ($15.00) or UPS / FedEx Express Priority ($35.00). Orders above 500 units or pallet loads receive bespoke dispatch schedules upon inquiry.',
     },
     {
       question: 'Which payment methods are accepted for bulk orders?',
       answer:
-        'Orders are settled via Bank Transfer (contact us via WhatsApp after placing your order for bank transfer details) or Cryptocurrency.',
+        'For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, USDC — 5% off). Orders under $100.00 are payable by Cryptocurrency only.',
     },
     {
       question: 'What is the return policy on bulk and wholesale orders?',
@@ -134,7 +134,7 @@ export default async function WholesalePage({
 
           <div className="max-w-3xl flex flex-col gap-5">
             <span className="inline-flex w-fit items-center px-3 py-1 rounded-full bg-[#690278]/30 border border-accent-on-dark/40 text-accent-on-dark font-display text-xs font-bold uppercase tracking-[0.14em]">
-              Direct UK Fulfillment · No Trade Gate Required
+              Direct USA Fulfillment · No Trade Gate Required
             </span>
             <h1 className="font-display font-bold text-5xl sm:text-7xl leading-[0.94] uppercase text-white">
               Wholesale &amp; Bulk Orders
@@ -261,12 +261,12 @@ export default async function WholesalePage({
               {
                 step: '03',
                 title: 'Place Your Order',
-                desc: 'Add your bulk schedule straight into the basket and pay via Bank Transfer (WhatsApp details) or Cryptocurrency.',
+                desc: 'Add your bulk schedule straight into the basket and pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Cryptocurrency (5% off).',
               },
               {
                 step: '04',
                 title: 'Fast Tracked Delivery',
-                desc: 'Orders over £40 qualify for free Royal Mail Tracked 48 dispatch, with DPD Next Day available.',
+                desc: 'Orders over $50 qualify for free USA USPS Priority dispatch, with UPS/FedEx Express and worldwide shipping available.',
               },
             ].map((item) => (
               <div
@@ -318,7 +318,7 @@ export default async function WholesalePage({
               training clinics, and high-volume buyers seeking authentic{' '}
               <strong>{brand.name} Labs</strong> formulations without waiting weeks for manual
               account approvals or credit applications. Every price tier shown in our catalog is
-              calculated deterministically in GBP ({config.currency}) from a single server-verified
+              calculated deterministically in USD ({config.currency}) from a single server-verified
               pricing engine, ensuring identical pricing across product pages, the basket drawer,
               and final checkout confirmation.
             </p>
@@ -347,22 +347,22 @@ export default async function WholesalePage({
               <li className="flex gap-2">
                 <span className="font-bold text-[#5D0261]">✓</span>
                 <span>
-                  <strong>Secure Payments:</strong> Existing Stripe &amp; Medusa encrypted payment
-                  processing (Visa, Mastercard, Apple Pay, Google Pay, SEPA).
+                  <strong>Flexible Payments:</strong> Orders $100+ support Cash App, Zelle, Chime,
+                  Bank Transfer, and Cryptocurrency (5% off); orders under $100 are Crypto only.
                 </span>
               </li>
               <li className="flex gap-2">
                 <span className="font-bold text-[#5D0261]">✓</span>
                 <span>
-                  <strong>Tracked Delivery:</strong> Free Royal Mail Tracked 48 over £40 and DPD
-                  Next Day Priority across the UK &amp; EU.
+                  <strong>Tracked Delivery:</strong> USPS Priority Mail &amp; UPS/FedEx Express
+                  across the USA, plus tracked worldwide courier delivery.
                 </span>
               </li>
               <li className="flex gap-2">
                 <span className="font-bold text-[#5D0261]">✓</span>
                 <span>
-                  <strong>Returns Policy:</strong> 30-day unopened return window with full VAT
-                  invoicing.{' '}
+                  <strong>Returns Policy:</strong> 30-day unopened return window with itemized
+                  pro-forma invoicing.{' '}
                   <Link href="/shipping" className="underline font-semibold text-[#0E1116]">
                     Read shipping &amp; returns
                   </Link>

@@ -75,7 +75,7 @@ export default function ContactPage() {
 
         <div>
           <span className="text-xs font-bold uppercase tracking-widest text-accent">
-            UK Support
+            USA Support (WhatsApp Only)
           </span>
           <h1 className="font-display font-bold text-4xl sm:text-6xl uppercase tracking-[0.02em] text-[#0E1116] mt-1">
             Contact Support
@@ -221,19 +221,19 @@ export default function ContactPage() {
               </a>
             </div>
             <div>
-              <span className="font-bold text-ink block">WhatsApp</span>
+              <span className="font-bold text-ink block">WhatsApp Only</span>
               <a
                 href={`https://wa.me/${brand.support.whatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent underline"
               >
-                Chat on WhatsApp →
+                {brand.support.phone} →
               </a>
             </div>
             <div>
               <span className="font-bold text-ink block">Registered Office</span>
-              <span>71-75 Shelton Street, Covent Garden, London, WC2H 9JQ</span>
+              <span>1209 Orange Street, Wilmington, DE 19801, USA</span>
             </div>
           </div>
         </div>

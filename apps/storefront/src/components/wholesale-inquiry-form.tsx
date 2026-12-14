@@ -85,7 +85,7 @@ export default function WholesaleInquiryForm({ initialProduct = '' }: { initialP
           </h2>
           <p className="text-sm text-[#5B6470] mt-1 max-w-xl">
             Need custom pallet volumes, standing trade schedules, or bespoke SKU mixes? Send your
-            requirements directly to our UK wholesale desk.
+            requirements directly to our USA wholesale desk.
           </p>
         </div>
 

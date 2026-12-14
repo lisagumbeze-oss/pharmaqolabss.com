@@ -34,7 +34,7 @@ export default function HomePage() {
     code: 'PQ-2401',
     product: 'Whey Isolate 90 · Vanilla',
     testDate: '14 Oct 2026',
-    lab: 'ALS Life Sciences UK (ISO 17025)',
+    lab: 'ALS Life Sciences USA (ISO 17025)',
     status: 'Passed',
     testedFor: 'Heavy metals, microbiological purity, label claim accuracy',
   })
@@ -101,7 +101,7 @@ export default function HomePage() {
       code: batchCodeInput.toUpperCase(),
       product: 'Verified Production Tub',
       testDate: '18 Oct 2026',
-      lab: 'ALS Life Sciences UK (ISO 17025)',
+      lab: 'ALS Life Sciences USA (ISO 17025)',
       status: 'Passed',
       testedFor: 'Heavy metals, microbiological purity, label claim accuracy',
     })
@@ -156,9 +156,11 @@ export default function HomePage() {
             </span>
             <div>
               <div className="font-semibold text-[15px] text-[#0E1116]">
-                Tracked UK &amp; EU delivery
+                Tracked USA &amp; Worldwide delivery
               </div>
-              <div className="text-xs text-[#5B6470]">Royal Mail £15 · DPD Next Day £30</div>
+              <div className="text-xs text-[#5B6470]">
+                USPS Priority $15 · UPS/FedEx Express $35
+              </div>
             </div>
           </div>
 
@@ -181,7 +183,7 @@ export default function HomePage() {
             <div>
               <div className="font-semibold text-[15px] text-[#0E1116]">Flexible payment</div>
               <div className="text-xs text-[#5B6470]">
-                Bank Transfer (WhatsApp) &amp; Cryptocurrency
+                Cash App, Zelle, Chime, Bank Transfer &amp; Crypto
               </div>
             </div>
           </div>
@@ -294,15 +296,15 @@ export default function HomePage() {
             <div className="flex flex-col gap-2 max-w-2xl">
               <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[#19C3A6]">
                 <span className="w-2 h-2 rounded-full bg-[#19C3A6]" aria-hidden="true" />
-                PHARMAGRADE Collection · GBP Direct Pricing
+                PHARMAGRADE Collection · USD Direct Pricing
               </span>
               <h2 className="font-display font-bold text-2xl sm:text-3xl uppercase tracking-[0.02em] text-white">
                 Complete Pharmagrade Cycle Stacks
               </h2>
               <p className="text-xs sm:text-sm text-[#C9CDD2] leading-relaxed">
                 Structured beginner, intermediate, and advanced cutting &amp; bulking cycles —
-                converted to transparent GBP pricing with UK/EU tracked courier delivery and
-                automatic bulk tier savings.
+                converted to transparent USD pricing with USA &amp; worldwide tracked courier
+                delivery and automatic bulk tier savings.
               </p>
             </div>
             <Link
@@ -501,7 +503,7 @@ export default function HomePage() {
             <p className="text-sm sm:text-base leading-relaxed text-[#3D4650]">
               From individual athletes tracking every training block to coaching teams and
               independent gyms stocking up in bulk, every Pharmaqo batch is formulated for
-              consistency and backed by transparent UK lab testing.
+              consistency and backed by transparent USA lab testing.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
@@ -644,7 +646,7 @@ export default function HomePage() {
         </div>
       </section>
       <FaqSection path="/" />
-      <InternalLinkHub path="/" heading="Explore Pharmaqo Labs UK & References" />
+      <InternalLinkHub path="/" heading="Explore Pharmaqo Labs USA & References" />
     </div>
   )
 }

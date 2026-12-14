@@ -28,9 +28,9 @@ const barlowCondensed = Barlow_Condensed({
   variable: '--font-barlow-condensed',
 })
 
-const DEFAULT_TITLE = 'Pharmaqo Labs UK — Official Storefront, Lab Tests & Bulk'
+const DEFAULT_TITLE = 'Pharmaqo Labs USA — Official Storefront, Lab Tests & Bulk'
 const DEFAULT_DESCRIPTION =
-  'Official Pharmaqo Labs UK storefront: browse 96 lab-tested formulations with public batch verification, 5–15% wholesale tier discounts, and tracked UK, Ireland & EU delivery.'
+  'Official Pharmaqo Labs USA storefront: browse 101 lab-tested formulations with public batch verification, 5–15% wholesale tier discounts, and tracked USA & worldwide delivery.'
 
 export const metadata: Metadata = {
   title: {
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: `${brand.name} Labs UK — ${brand.tagline}`,
+        alt: `${brand.name} Labs USA — ${brand.tagline}`,
       },
     ],
   },
@@ -70,7 +70,7 @@ const siteGraph = buildOrganizationAndWebsiteGraph()
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en-GB" className={`${inter.variable} ${barlowCondensed.variable}`}>
+    <html lang="en-US" className={`${inter.variable} ${barlowCondensed.variable}`}>
       <body className="flex min-h-screen flex-col bg-paper text-ink selection:bg-accent selection:text-white">
         <JsonLd data={siteGraph} />
         <CartProvider>

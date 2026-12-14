@@ -12,7 +12,7 @@ export default meta
 export const DefaultInput: StoryObj = {
   render: () => (
     <div className="w-80 space-y-4">
-      <Input label="Email address" placeholder="you@domain.co.uk" />
+      <Input label="Email address" placeholder="you@domain.com" />
       <Input label="Batch code" placeholder="e.g. PQ-2401" />
       <Input label="Age" error="Must be 18 or older to purchase" defaultValue="16" />
     </div>
@@ -55,8 +55,12 @@ export const RadioOptions: StoryObj = {
         label="Purchase option"
         defaultValue="one-time"
         options={[
-          { value: 'one-time', label: 'One-time purchase', description: '£34.99' },
-          { value: 'sub-save', label: 'Subscribe and save 15%', description: '£29.74 · delivered every 30 days, cancel anytime' },
+          { value: 'one-time', label: 'One-time purchase', description: '$44.44' },
+          {
+            value: 'sub-save',
+            label: 'Subscribe and save 15%',
+            description: '$37.77 · delivered every 30 days, cancel anytime',
+          },
         ]}
       />
     </div>

@@ -26,11 +26,17 @@ export const InteractiveModal: StoryObj = {
               Product: <strong className="text-ink">Whey Protein Isolate (Vanilla)</strong>
             </p>
             <p>
-              Testing laboratory: <strong className="text-ink">ALS Life Sciences UK</strong> (ISO 17025 accredited)
+              Testing laboratory: <strong className="text-ink">ALS Life Sciences USA</strong>{' '}
+              (ISO/IEC 17025 accredited)
             </p>
-            <p>Status: <span className="font-semibold text-success">PASSED</span> (Purity: 91.4% dry basis, Heavy metals: &lt;0.05 mg/kg)</p>
+            <p>
+              Status: <span className="font-semibold text-success">PASSED</span> (Purity: 91.4% dry
+              basis, Heavy metals: &lt;0.05 mg/kg)
+            </p>
             <div className="mt-6 flex justify-end gap-3">
-              <Button variant="secondary" onClick={() => setOpen(false)}>Close</Button>
+              <Button variant="secondary" onClick={() => setOpen(false)}>
+                Close
+              </Button>
               <Button onClick={() => setOpen(false)}>Download PDF</Button>
             </div>
           </div>

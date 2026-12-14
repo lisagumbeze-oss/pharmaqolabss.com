@@ -638,25 +638,19 @@ export default function BulkOrderBuilder() {
               <span>−{formatWholesalePrice(summary.savingsMinor, wholesaleConfig)}</span>
             </div>
             <div className="flex justify-between">
-              <span>Order Subtotal (excl. VAT)</span>
+              <span>Order Subtotal</span>
               <span className="font-bold text-[#0E1116]">
                 {formatWholesalePrice(summary.discountedTotalMinor, wholesaleConfig)}
-              </span>
-            </div>
-            <div className="flex justify-between">
-              <span>UK VAT (20%)</span>
-              <span className="font-semibold text-[#0E1116]">
-                {formatWholesalePrice(summary.vatMinor, wholesaleConfig)}
               </span>
             </div>
           </div>
 
           <div className="flex justify-between items-baseline">
             <span className="font-display font-bold text-base uppercase text-[#0E1116]">
-              Est. Total (incl. VAT)
+              Estimated Total
             </span>
             <span className="font-display font-bold text-2xl text-[#0E1116]">
-              {formatWholesalePrice(summary.totalWithVatMinor, wholesaleConfig)}
+              {formatWholesalePrice(summary.discountedTotalMinor, wholesaleConfig)}
             </span>
           </div>
 
@@ -700,8 +694,9 @@ export default function BulkOrderBuilder() {
           )}
 
           <p className="text-[11px] text-[#5B6470] leading-relaxed">
-            Invoices include only your selected products with sizes, specifications, tier savings
-            &amp; 20% UK VAT. Delivery and 5% Crypto discount apply at Checkout.
+            Invoices include only your selected products with sizes, specifications &amp; tier
+            savings. Shipping and payment options (Cash App, Zelle, Chime, Bank Transfer for $100+,
+            or Crypto 5% off) apply at Checkout.
           </p>
         </aside>
       </div>

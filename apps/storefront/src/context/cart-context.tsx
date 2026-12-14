@@ -45,11 +45,11 @@ interface CartContextValue {
   updateQuantity: (id: string, qty: number, variant?: string) => void
   clearCart: () => void
   itemCount: number
-  subtotal: number // post-discount subtotal in pence
-  retailSubtotal: number // pre-discount retail subtotal in pence
-  totalSavings: number // pence saved via bulk pricing
+  subtotal: number // post-discount subtotal in cents
+  retailSubtotal: number // pre-discount retail subtotal in cents
+  totalSavings: number // cents saved via bulk pricing
   hasBulkDiscount: boolean
-  freeDeliveryThreshold: number // pence (£40 = 4000)
+  freeDeliveryThreshold: number // cents ($50 = 5000)
 }
 
 const CartContext = createContext<CartContextValue | null>(null)

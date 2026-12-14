@@ -118,7 +118,7 @@ export default function AdminBlogPanel() {
               Content Calendar &amp; Kill Switch
             </h2>
             <p className="text-xs text-[#5B6470] mt-0.5">
-              Timezone: {data.config.timezone || 'Europe/London'} · Publish slot:{' '}
+              Timezone: {data.config.timezone || 'America/New_York'} · Publish slot:{' '}
               {data.config.publishTime || '09:00'} · Queue size: {data.queueSize} topics
             </p>
           </div>

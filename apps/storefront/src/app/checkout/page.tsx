@@ -7,9 +7,14 @@ import { useCart } from '@/context/cart-context'
 import { TubGraphic } from '@pharmaqo/ui'
 import { formatWholesalePrice } from '@/lib/wholesale'
 import { CHECKOUT_COUNTRIES, getShippingDetails } from '@/lib/countries'
+import {
+  getPaymentMethodInstruction,
+  getPaymentMethodLabel,
+  NON_CRYPTO_MIN_SUBTOTAL_MINOR,
+  PAYMENT_METHOD_OPTIONS,
+  type PaymentMethod,
+} from '@/lib/payment-methods'
 import type { WholesaleOrderRecord } from '@/lib/wholesale-server'
-
-const BANK_TRANSFER_MIN_SUBTOTAL_MINOR = 10000 // £100.00
 
 export default function CheckoutPage() {
   const {
@@ -24,14 +29,14 @@ export default function CheckoutPage() {
   } = useCart()
 
   const [deliveryMethod, setDeliveryMethod] = useState<'standard' | 'express'>('standard')
-  const [paymentMethod, setPaymentMethod] = useState<'bank_transfer' | 'crypto'>('crypto')
+  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('crypto')
   const [customerEmail, setCustomerEmail] = useState('')
   const [fullName, setFullName] = useState('')
   const [customerPhone, setCustomerPhone] = useState('')
   const [addressLine1, setAddressLine1] = useState('')
   const [city, setCity] = useState('')
   const [postcode, setPostcode] = useState('')
-  const [country, setCountry] = useState('GB')
+  const [country, setCountry] = useState('US')
   const [submitting, setSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
   const [confirmedOrder, setConfirmedOrder] = useState<WholesaleOrderRecord | null>(null)
@@ -43,24 +48,21 @@ export default function CheckoutPage() {
     }
   }, [confirmedOrder])
 
-  const isBankTransferEligible = subtotal >= BANK_TRANSFER_MIN_SUBTOTAL_MINOR
-  const effectivePaymentMethod: 'bank_transfer' | 'crypto' = isBankTransferEligible
-    ? paymentMethod
-    : 'crypto'
+  const isNonCryptoEligible = subtotal >= NON_CRYPTO_MIN_SUBTOTAL_MINOR
+  const effectivePaymentMethod: PaymentMethod = isNonCryptoEligible ? paymentMethod : 'crypto'
 
   useEffect(() => {
-    if (!isBankTransferEligible && paymentMethod === 'bank_transfer') {
+    if (!isNonCryptoEligible && paymentMethod !== 'crypto') {
       setPaymentMethod('crypto')
     }
-  }, [isBankTransferEligible, paymentMethod])
+  }, [isNonCryptoEligible, paymentMethod])
 
   const shippingDetails = getShippingDetails(country)
   const selectedDelivery = shippingDetails.methods[deliveryMethod]
-  const cryptoDiscountPence = effectivePaymentMethod === 'crypto' ? Math.round(subtotal * 0.05) : 0
-  const discountedSubtotalPence = subtotal - cryptoDiscountPence
-  const deliveryCostPence = selectedDelivery.priceMinor
-  const vatPence = Math.round(discountedSubtotalPence * 0.2)
-  const totalPence = discountedSubtotalPence + deliveryCostPence + vatPence
+  const cryptoDiscountMinor = effectivePaymentMethod === 'crypto' ? Math.round(subtotal * 0.05) : 0
+  const discountedSubtotalMinor = subtotal - cryptoDiscountMinor
+  const deliveryCostMinor = selectedDelivery.priceMinor
+  const totalMinor = discountedSubtotalMinor + deliveryCostMinor
 
   const handlePlaceOrder = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -182,7 +184,7 @@ export default function CheckoutPage() {
             <div className="flex justify-between">
               <span>Payment Method</span>
               <span className="font-bold text-[#0E1116]">
-                {confirmedOrder.paymentMethod === 'crypto' ? 'Cryptocurrency' : 'Bank Transfer'}
+                {getPaymentMethodLabel(confirmedOrder.paymentMethod)}
               </span>
             </div>
             <div className="flex justify-between">
@@ -198,12 +200,14 @@ export default function CheckoutPage() {
                 {formatWholesalePrice(confirmedOrder.deliveryCostMinor, wholesaleConfig)}
               </span>
             </div>
-            <div className="flex justify-between">
-              <span>VAT (20%)</span>
-              <span className="font-bold text-[#0E1116]">
-                {formatWholesalePrice(confirmedOrder.vatMinor, wholesaleConfig)}
-              </span>
-            </div>
+            {confirmedOrder.vatMinor > 0 && (
+              <div className="flex justify-between">
+                <span>Tax</span>
+                <span className="font-bold text-[#0E1116]">
+                  {formatWholesalePrice(confirmedOrder.vatMinor, wholesaleConfig)}
+                </span>
+              </div>
+            )}
             <div className="flex justify-between text-base font-bold text-[#0E1116] pt-2 border-t border-[#E3E1DA]">
               <span>Order Total</span>
               <span>{formatWholesalePrice(confirmedOrder.totalMinor, wholesaleConfig)}</span>
@@ -212,27 +216,23 @@ export default function CheckoutPage() {
 
           <div className="rounded-xl border border-[#5D0261]/30 bg-[#F5EAF8] p-4 text-xs text-[#0E1116] space-y-2">
             <p className="font-bold uppercase tracking-wide text-[#5D0261]">
-              {confirmedOrder.paymentMethod === 'crypto'
-                ? 'Cryptocurrency Payment Instructions'
-                : 'Bank Transfer Instructions'}
+              {getPaymentMethodLabel(confirmedOrder.paymentMethod)} Payment Instructions
             </p>
             <p className="leading-relaxed">
-              {confirmedOrder.paymentMethod === 'crypto'
-                ? `Kindly contact us via WhatsApp or email with order reference ${confirmedOrder.reference} to receive our cryptocurrency wallet details.`
-                : `KINDLY CONTACT US VIA WHATSAPP FOR BANK TRANSFER DETAILS AFTER PLACING YOUR ORDER. Quote reference ${confirmedOrder.reference}.`}
+              {getPaymentMethodInstruction(confirmedOrder.paymentMethod, confirmedOrder.reference)}
             </p>
             {wholesaleConfig.whatsappNumber && (
               <a
                 href={`https://wa.me/${wholesaleConfig.whatsappNumber}?text=${encodeURIComponent(
-                  `Hello Pharmaqo, I just placed order ${confirmedOrder.reference} via ${
-                    confirmedOrder.paymentMethod === 'crypto' ? 'Cryptocurrency' : 'Bank Transfer'
-                  } (${formatWholesalePrice(confirmedOrder.totalMinor, wholesaleConfig)}). Please share payment details.`,
+                  `Hello Pharmaqo, I just placed order ${confirmedOrder.reference} via ${getPaymentMethodLabel(
+                    confirmedOrder.paymentMethod,
+                  )} (${formatWholesalePrice(confirmedOrder.totalMinor, wholesaleConfig)}). Please share payment details.`,
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-md bg-[#0E1116] text-[#F6F5F1] font-display font-bold text-xs uppercase tracking-wider hover:bg-black transition-colors"
               >
-                Contact on WhatsApp →
+                Contact on WhatsApp (+1 912 838 9469) →
               </a>
             )}
           </div>
@@ -349,7 +349,7 @@ export default function CheckoutPage() {
                       autoComplete="tel"
                       value={customerPhone}
                       onChange={(e) => setCustomerPhone(e.target.value)}
-                      placeholder="+44 7700 900123"
+                      placeholder="+1 (912) 838-9469"
                       className="w-full h-12 border border-[#CFCDC5] rounded-md px-4 text-sm bg-white focus:outline-none focus:border-accent"
                     />
                   </div>
@@ -525,73 +525,58 @@ export default function CheckoutPage() {
                   4. Payment options
                 </h2>
                 <div className="border border-[#E3E1DA] rounded-lg overflow-hidden divide-y divide-[#E3E1DA]">
-                  {/* Bank Transfer (only available for orders >= £100.00) */}
-                  {isBankTransferEligible && (
-                    <label
-                      className={`block p-4 cursor-pointer transition-colors ${
-                        effectivePaymentMethod === 'bank_transfer'
-                          ? 'ring-1 ring-inset ring-[#0E1116] bg-paper/40'
-                          : 'bg-white hover:bg-paper/20'
-                      }`}
-                      onClick={() => setPaymentMethod('bank_transfer')}
-                    >
-                      <div className="flex items-center gap-3">
-                        <input
-                          type="radio"
-                          name="payment-method"
-                          checked={effectivePaymentMethod === 'bank_transfer'}
-                          onChange={() => setPaymentMethod('bank_transfer')}
-                          className="h-4 w-4 accent-[#0E1116]"
-                        />
-                        <span className="text-sm font-semibold uppercase tracking-wide text-[#0E1116]">
-                          BANK TRANSFER
-                        </span>
-                      </div>
-                      {effectivePaymentMethod === 'bank_transfer' && (
-                        <p className="mt-3 pl-7 text-xs sm:text-sm uppercase leading-relaxed text-[#3D4650]">
-                          KINDLY CONTACT US VIA WHATSAPP FOR BANK TRANSFER DETAILS AFTER PLACING
-                          YOUR ORDER.
-                        </p>
-                      )}
-                    </label>
-                  )}
-
-                  {/* Cryptocurrency */}
-                  <label
-                    className={`block p-4 cursor-pointer transition-colors ${
-                      effectivePaymentMethod === 'crypto'
-                        ? 'ring-1 ring-inset ring-[#0E1116] bg-paper/40'
-                        : 'bg-white hover:bg-paper/20'
-                    }`}
-                    onClick={() => setPaymentMethod('crypto')}
-                  >
-                    <div className="flex items-center gap-3">
-                      <input
-                        type="radio"
-                        name="payment-method"
-                        checked={effectivePaymentMethod === 'crypto'}
-                        onChange={() => setPaymentMethod('crypto')}
-                        className="h-4 w-4 accent-[#0E1116]"
-                      />
-                      <span className="text-sm font-semibold text-[#0E1116]">Cryptocurrency</span>
-                      <span className="rounded-full bg-[#F5EAF8] px-2.5 py-0.5 text-[11px] font-bold uppercase text-[#5D0261]">
-                        5% OFF
-                      </span>
-                    </div>
-                    {effectivePaymentMethod === 'crypto' && (
-                      <p className="mt-3 pl-7 text-xs sm:text-sm leading-relaxed text-[#3D4650]">
-                        Save <strong className="text-[#5D0261]">5%</strong> ( −
-                        {formatWholesalePrice(Math.round(subtotal * 0.05), wholesaleConfig)}) when
-                        you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details will be shared
-                        via WhatsApp / email after placing your order.
-                      </p>
-                    )}
-                  </label>
+                  {PAYMENT_METHOD_OPTIONS.filter(
+                    (opt) => opt.id === 'crypto' || isNonCryptoEligible,
+                  ).map((opt) => {
+                    const isSelected = effectivePaymentMethod === opt.id
+                    return (
+                      <label
+                        key={opt.id}
+                        className={`block p-4 cursor-pointer transition-colors ${
+                          isSelected
+                            ? 'ring-1 ring-inset ring-[#0E1116] bg-paper/40'
+                            : 'bg-white hover:bg-paper/20'
+                        }`}
+                        onClick={() => setPaymentMethod(opt.id)}
+                      >
+                        <div className="flex items-center gap-3">
+                          <input
+                            type="radio"
+                            name="payment-method"
+                            checked={isSelected}
+                            onChange={() => setPaymentMethod(opt.id)}
+                            className="h-4 w-4 accent-[#0E1116]"
+                          />
+                          <span className="text-sm font-semibold text-[#0E1116]">{opt.label}</span>
+                          {opt.badge && (
+                            <span className="rounded-full bg-[#F5EAF8] px-2.5 py-0.5 text-[11px] font-bold uppercase text-[#5D0261]">
+                              {opt.badge}
+                            </span>
+                          )}
+                        </div>
+                        {isSelected && (
+                          <p className="mt-3 pl-7 text-xs sm:text-sm leading-relaxed text-[#3D4650]">
+                            {opt.id === 'crypto' ? (
+                              <>
+                                Save <strong className="text-[#5D0261]">5%</strong> ( −
+                                {formatWholesalePrice(Math.round(subtotal * 0.05), wholesaleConfig)}
+                                ) when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details
+                                will be shared via WhatsApp (+1 (912) 838-9469, WhatsApp only) or
+                                email after placing your order.
+                              </>
+                            ) : (
+                              opt.checkoutDescription
+                            )}
+                          </p>
+                        )}
+                      </label>
+                    )
+                  })}
                 </div>
-                {!isBankTransferEligible && (
+                {!isNonCryptoEligible && (
                   <p className="mt-3 text-xs text-[#5B6470]">
-                    Orders under £100.00 are payable by Cryptocurrency only. Bank Transfer becomes
-                    available on orders of £100.00 or more.
+                    Orders under $100.00 are payable by Cryptocurrency only. Cash App, Zelle, Chime,
+                    and Bank Transfer become available on orders of $100.00 or more.
                   </p>
                 )}
               </div>
@@ -612,7 +597,7 @@ export default function CheckoutPage() {
               >
                 {submitting
                   ? 'Validating tiers & placing order...'
-                  : `Place order · ${formatWholesalePrice(totalPence, wholesaleConfig)}`}
+                  : `Place order · ${formatWholesalePrice(totalMinor, wholesaleConfig)}`}
               </button>
             </form>
 
@@ -686,22 +671,16 @@ export default function CheckoutPage() {
                     {formatWholesalePrice(subtotal, wholesaleConfig)}
                   </span>
                 </div>
-                {cryptoDiscountPence > 0 && (
+                {cryptoDiscountMinor > 0 && (
                   <div className="flex justify-between text-[#5D0261] font-bold">
                     <span>Cryptocurrency Discount (5% off)</span>
-                    <span>−{formatWholesalePrice(cryptoDiscountPence, wholesaleConfig)}</span>
+                    <span>−{formatWholesalePrice(cryptoDiscountMinor, wholesaleConfig)}</span>
                   </div>
                 )}
                 <div className="flex justify-between">
                   <span>Delivery ({selectedDelivery.shortName})</span>
                   <span className="font-bold text-ink">
-                    {formatWholesalePrice(deliveryCostPence, wholesaleConfig)}
-                  </span>
-                </div>
-                <div className="flex justify-between">
-                  <span>VAT (20%)</span>
-                  <span className="font-bold text-ink">
-                    {formatWholesalePrice(vatPence, wholesaleConfig)}
+                    {formatWholesalePrice(deliveryCostMinor, wholesaleConfig)}
                   </span>
                 </div>
               </div>
@@ -711,7 +690,7 @@ export default function CheckoutPage() {
                   Total
                 </span>
                 <span className="font-display font-bold text-2xl text-[#0E1116]">
-                  {formatWholesalePrice(totalPence, wholesaleConfig)}
+                  {formatWholesalePrice(totalMinor, wholesaleConfig)}
                 </span>
               </div>
 

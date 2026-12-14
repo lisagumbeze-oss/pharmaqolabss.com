@@ -8,8 +8,8 @@ import FaqSection from '@/components/faq-section'
 import InternalLinkHub from '@/components/internal-link-hub'
 import JsonLd from '@/components/json-ld'
 
-const SHOP_TITLE = `Shop Pharmaqo Labs Online UK — ${products.length} Products`
-const SHOP_DESC = `Browse all ${products.length} authentic Pharmaqo Labs formulations across ${categories.length} categories including PHARMAGRADE cycle stacks, with public lab verification, bulk tier savings up to 15%, and tracked UK & EU shipping.`
+const SHOP_TITLE = `Shop Pharmaqo Labs Online USA — ${products.length} Products`
+const SHOP_DESC = `Browse all ${products.length} authentic Pharmaqo Labs formulations across ${categories.length} categories including PHARMAGRADE cycle stacks, with public lab verification, bulk tier savings up to 15%, and tracked USA & worldwide shipping.`
 
 export const metadata: Metadata = buildPageMetadata({
   title: SHOP_TITLE,
@@ -51,7 +51,7 @@ export default function ShopPage() {
         <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-3xl">
             <h1 className="font-display text-xl sm:text-2xl font-bold tracking-tight normal-case text-ink">
-              Shop Trusted PharmaQo Labs Steroids Online in the UK
+              Shop Trusted PharmaQo Labs Steroids Online in the USA
             </h1>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#3D4650]">
               If you want to boost your{' '}

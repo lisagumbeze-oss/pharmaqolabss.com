@@ -19,14 +19,14 @@ const faqItems = [
   },
   {
     id: 'delivery-times',
-    title: 'What are your UK, EU and worldwide shipping rates and times?',
+    title: 'What are your USA and worldwide shipping rates and times?',
     content: (
       <p className="text-sm text-[#3D4650] leading-relaxed">
-        UK orders placed before 2 pm are dispatched the same working day via Royal Mail Tracked 48
-        (£15.00, 2–3 business days) or DPD Next Day Priority (£30.00). European orders ship via DPD
-        Europe Tracked Road (£25.00, 4–6 business days) or DPD Europe Air Express (£45.00, 2–3
-        business days). Worldwide shipments outside Europe ship via International Tracked Courier
-        (£35.00) or DHL Express Worldwide (£60.00).
+        USA orders placed before 2 pm EST are dispatched the same business day via USPS Priority
+        Mail Tracked ($15.00, 2–4 business days) or UPS / FedEx Express Priority ($35.00, 1–2
+        business days). Canada orders ship via USPS / UPS Tracked ($25.00, 4–7 business days) or DHL
+        / FedEx Express ($45.00, 2–3 business days). Worldwide shipments outside North America ship
+        via International Tracked Courier ($35.00) or DHL Express Worldwide ($65.00).
       </p>
     ),
   },
@@ -35,9 +35,11 @@ const faqItems = [
     title: 'What payment methods and bulk discounts do you offer?',
     content: (
       <p className="text-sm text-[#3D4650] leading-relaxed">
-        We accept Bank Transfer and Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout
-        discount). Orders of 10+ units also qualify automatically for wholesale tier savings: 5% off
-        at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.
+        For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and
+        Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount). Orders under
+        $100.00 are payable by Cryptocurrency only. Orders of 10+ units also qualify automatically
+        for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+
+        units.
       </p>
     ),
   },
@@ -56,9 +58,9 @@ const faqItems = [
     title: 'Why do stimulant pre-workouts require age confirmation?',
     content: (
       <p className="text-sm text-[#3D4650] leading-relaxed">
-        In accordance with UK voluntary standards and European Food Safety Authority (EFSA) guidance
-        regarding high-potency caffeine formulas, we require purchasers to verify they are 21 years
-        of age or older before adding stimulant formulas to their basket.
+        In accordance with US industry safety standards regarding high-potency caffeine formulas, we
+        require purchasers to verify they are 21 years of age or older before adding stimulant
+        formulas to their basket.
       </p>
     ),
   },
@@ -103,7 +105,7 @@ export default function FAQPage() {
           <div>
             <p className="font-bold text-base">Still have questions?</p>
             <p className="text-xs text-[#A0A8B4]">
-              Our UK scientific support team responds within 24 hours.
+              Our USA scientific support team responds within 24 hours.
             </p>
           </div>
           <Link

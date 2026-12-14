@@ -25,9 +25,8 @@ export default function CartPage() {
 
   const differencePence = freeDeliveryThreshold - subtotal
   const isFreeDelivery = differencePence <= 0
-  const deliveryPence = isFreeDelivery ? 0 : 399
-  const vatPence = Math.round(subtotal * 0.2)
-  const totalPence = subtotal + deliveryPence + vatPence
+  const deliveryPence = isFreeDelivery ? 0 : 1500
+  const totalPence = subtotal + deliveryPence
 
   return (
     <div className="w-full bg-[#F6F5F1] py-10 sm:py-14 min-h-screen">
@@ -77,11 +76,11 @@ export default function CartPage() {
               <div className="border border-[#E3E1DA] bg-paper rounded-lg p-4 mb-6">
                 <p className="text-xs font-semibold text-[#0E1116]">
                   {isFreeDelivery ? (
-                    <span className="text-[#5D0261]">✓ You qualify for Free UK Delivery!</span>
+                    <span className="text-[#5D0261]">✓ You qualify for Free USA Delivery!</span>
                   ) : (
                     <>
                       You are {formatWholesalePrice(differencePence, wholesaleConfig)} away from
-                      Free UK Delivery
+                      Free USA Delivery
                     </>
                   )}
                 </p>
@@ -286,17 +285,11 @@ export default function CartPage() {
                   </span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Delivery</span>
+                  <span>Delivery (USA &amp; Worldwide)</span>
                   <span className="font-bold text-ink">
                     {deliveryPence === 0
                       ? 'Free'
                       : formatWholesalePrice(deliveryPence, wholesaleConfig)}
-                  </span>
-                </div>
-                <div className="flex justify-between">
-                  <span>VAT (20%)</span>
-                  <span className="font-bold text-ink">
-                    {formatWholesalePrice(vatPence, wholesaleConfig)}
                   </span>
                 </div>
               </div>

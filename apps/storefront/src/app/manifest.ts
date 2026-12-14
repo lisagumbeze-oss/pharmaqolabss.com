@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${brand.name} — ${brand.tagline}`,
     short_name: brand.name,
     description:
-      'UK-based Pharmaqo Labs storefront delivering lab-tested formulations with public batch verification, retail and wholesale bulk pricing, and tracked UK & EU delivery.',
+      'USA-based Pharmaqo Labs storefront delivering lab-tested formulations with public batch verification, retail and wholesale bulk pricing, and tracked USA & worldwide delivery.',
     start_url: '/',
     display: 'standalone',
     background_color: '#F6F5F1',

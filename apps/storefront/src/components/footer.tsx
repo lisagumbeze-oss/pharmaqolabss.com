@@ -25,8 +25,8 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm leading-relaxed max-w-sm text-[#A0A8B4]">
-              {brand.tagline}. Sports nutrition, made in the UK, shipped across the UK and European
-              Union. Every batch independently tested.
+              {brand.tagline}. Lab-tested performance formulations, fulfilled in the USA and shipped
+              nationwide and worldwide. Every batch independently tested.
             </p>
             <a
               href={`mailto:${brand.support.email}`}
@@ -130,8 +130,8 @@ export default function Footer() {
           </p>
           <div className="flex flex-wrap gap-4 justify-between items-center text-[11px]">
             <span>
-              © {currentYear} {brand.legalName}, registered in England and Wales no. 14892019. VAT
-              GB389201842.
+              © {currentYear} {brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA ·
+              WhatsApp only: {brand.support.phone}.
             </span>
             <div className="flex gap-5">
               <Link href="/terms" className="hover:text-white transition-colors">

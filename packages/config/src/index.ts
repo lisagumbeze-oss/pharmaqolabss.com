@@ -9,10 +9,10 @@ export {
   type WholesaleConfig,
 } from './wholesale.config'
 
-/** Format price in GBP (or the brand currency) */
-export function formatPrice(amountInPence: number, currency = 'GBP', locale = 'en-GB'): string {
+/** Format price in USD (or the brand currency) */
+export function formatPrice(amountInCents: number, currency = 'USD', locale = 'en-US'): string {
   return new Intl.NumberFormat(locale, {
     style: 'currency',
     currency,
-  }).format(amountInPence / 100)
+  }).format(amountInCents / 100)
 }

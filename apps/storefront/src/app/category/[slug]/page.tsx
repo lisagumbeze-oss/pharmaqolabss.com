@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     title: seoOverride?.title || `${category.name} — Retail & Wholesale Bulk`,
     description:
       seoOverride?.description ||
-      `${category.description} Browse ${category.productCount} UK-stocked products and save up to 15% on bulk quantities.`,
+      `${category.description} Browse ${category.productCount} US-stocked products and save up to 15% on bulk quantities.`,
     path: `/category/${category.slug}`,
   })
 }
@@ -89,8 +89,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
               </h1>
               <p className="mt-3 text-sm sm:text-base text-[#C9CDD2] leading-relaxed">
                 {category.description} Save up to 15% automatically on 10+ unit bulk orders plus an
-                extra 5% at checkout with Cryptocurrency, with tracked Royal Mail &amp; DPD UK/EU
-                dispatch.
+                extra 5% at checkout with Cryptocurrency, with tracked USPS / UPS / FedEx USA &amp;
+                worldwide dispatch.
               </p>
             </div>
             <Link

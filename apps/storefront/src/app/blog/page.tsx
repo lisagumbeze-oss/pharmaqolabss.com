@@ -6,9 +6,9 @@ import JsonLd from '@/components/json-ld'
 
 export const dynamic = 'force-dynamic'
 
-const BLOG_TITLE = 'Pharmaqo UK Guides & Lab Verification Journal'
+const BLOG_TITLE = 'Pharmaqo USA Guides & Lab Verification Journal'
 const BLOG_DESC =
-  'Factual UK & EU guides covering Pharmaqo Labs catalog specifications, ISO 17025 lab test verification, wholesale bulk pricing tiers, and tracked courier shipping.'
+  'Factual USA & worldwide guides covering Pharmaqo Labs catalog specifications, ISO 17025 lab test verification, wholesale bulk pricing tiers, and tracked courier shipping.'
 
 export const metadata: Metadata = buildPageMetadata({
   title: BLOG_TITLE,
@@ -64,14 +64,14 @@ export default async function BlogIndexPage({
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.16em] text-accent">
-              UK Quality &amp; Catalog Journal
+              USA Quality &amp; Catalog Journal
             </span>
             <h1 className="font-display font-bold text-4xl sm:text-5xl uppercase tracking-[0.02em] text-[#0E1116] mt-1">
-              Pharmaqo UK Guides &amp; Lab Verification
+              Pharmaqo USA Guides &amp; Lab Verification
             </h1>
             <p className="mt-3 text-sm sm:text-base text-[#3D4650] leading-relaxed">
-              Verified guides on independent UKAS ISO 17025 lab test reports, retail vs wholesale
-              bulk pricing tiers, and tracked UK, Ireland &amp; EU shipping.
+              Verified guides on independent ISO/IEC 17025 lab test reports, retail vs wholesale
+              bulk pricing tiers in USD, and tracked USA &amp; worldwide shipping.
             </p>
           </div>
         </div>
@@ -83,8 +83,8 @@ export default async function BlogIndexPage({
             </h2>
             <p className="text-sm text-[#5B6470] max-w-md">
               Our editorial calendar publishes 3 verified guides per week covering batch lab
-              verification, bulk tier pricing, and UK/EU shipping. Browse our catalog or lab reports
-              below in the meantime.
+              verification, bulk tier pricing, and USA/worldwide shipping. Browse our catalog or lab
+              reports below in the meantime.
             </p>
             <div className="flex flex-wrap justify-center gap-3 pt-2">
               <Link

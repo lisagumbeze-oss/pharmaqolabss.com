@@ -18,7 +18,8 @@ export const InteractiveAccordion: StoryObj = {
             title: 'Description & Label Facts',
             content: (
               <p className="text-sm text-ink-muted">
-                100% pure cross-flow micro-filtered whey protein isolate with 25g protein per serving and zero added sugar.
+                100% pure cross-flow micro-filtered whey protein isolate with 25g protein per
+                serving and zero added sugar.
               </p>
             ),
           },
@@ -27,7 +28,8 @@ export const InteractiveAccordion: StoryObj = {
             title: 'Batch Testing & Purity',
             content: (
               <p className="text-sm text-ink-muted">
-                Every batch is independently tested by an ISO 17025 accredited UK laboratory for heavy metals, microbial limits, and label claim accuracy.
+                Every batch is independently tested by an ISO/IEC 17025 accredited US laboratory for
+                heavy metals, microbial limits, and label claim accuracy.
               </p>
             ),
           },
@@ -36,7 +38,8 @@ export const InteractiveAccordion: StoryObj = {
             title: 'Suggested Use',
             content: (
               <p className="text-sm text-ink-muted">
-                Mix 1 rounded scoop (30 g) with 200–250 ml of cold water or milk. Consume within 30 minutes post-workout or between meals.
+                Mix 1 rounded scoop (30 g) with 200–250 ml of cold water or milk. Consume within 30
+                minutes post-workout or between meals.
               </p>
             ),
           },
@@ -56,7 +59,8 @@ export const KeyboardTabs: StoryObj = {
             label: 'Description',
             content: (
               <p className="py-4 text-sm text-ink-muted">
-                State what is in the product and how it is made. Keep strictly to label facts; all health claims require consultant sign-off.
+                State what is in the product and how it is made. Keep strictly to label facts; all
+                health claims require consultant sign-off.
               </p>
             ),
           },
@@ -66,7 +70,9 @@ export const KeyboardTabs: StoryObj = {
             content: (
               <div className="py-4 text-sm">
                 <p className="font-semibold text-ink">Serving Size: 30g · 30 Servings</p>
-                <p className="text-ink-muted">Energy: 112 kcal | Protein: 25.2g | Carbohydrates: 0.6g | Fat: 0.4g</p>
+                <p className="text-ink-muted">
+                  Energy: 112 kcal | Protein: 25.2g | Carbohydrates: 0.6g | Fat: 0.4g
+                </p>
               </div>
             ),
           },
@@ -75,7 +81,8 @@ export const KeyboardTabs: StoryObj = {
             label: 'How to use',
             content: (
               <p className="py-4 text-sm text-ink-muted">
-                Take 1 serving daily, as stated on the label. Do not exceed the stated serving. Food supplements should not replace a balanced diet.
+                Take 1 serving daily, as stated on the label. Do not exceed the stated serving. Food
+                supplements should not replace a balanced diet.
               </p>
             ),
           },

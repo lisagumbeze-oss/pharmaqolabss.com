@@ -57,7 +57,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     image: buildAbsoluteUrl(post.images.featured.src),
     datePublished: post.datePublished,
     dateModified: post.dateModified,
-    inLanguage: 'en-GB',
+    inLanguage: 'en-US',
     wordCount: post.wordCount,
     author: {
       '@type': 'Organization',
@@ -343,7 +343,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         {relatedPosts.length > 0 && (
           <section className="flex flex-col gap-4">
             <h2 className="font-display font-bold text-2xl uppercase text-[#0E1116]">
-              More UK Guides
+              More USA Guides
             </h2>
             <div className="grid gap-4 sm:grid-cols-3">
               {relatedPosts.map((rel) => (

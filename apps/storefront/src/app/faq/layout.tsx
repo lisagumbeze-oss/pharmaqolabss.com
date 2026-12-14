@@ -13,7 +13,7 @@ import { getPageQuickAnswer } from '@/lib/quick-answer'
 
 const FAQ_TITLE = 'Frequently Asked Questions — Shipping, Lab Reports & Payment'
 const FAQ_DESC =
-  'Answers to common questions about Pharmaqo batch lab verification, UK & EU tracked shipping rates, Bank Transfer & Cryptocurrency (5% off) payments, and 30-day returns.'
+  'Answers to common questions about Pharmaqo batch lab verification, USA & worldwide tracked shipping rates, Cash App, Zelle, Chime, Bank Transfer & Cryptocurrency (5% off) payments, and 30-day returns.'
 
 export const metadata = buildPageMetadata({
   title: FAQ_TITLE,
@@ -28,14 +28,14 @@ const faqSchema = buildFaqSchema([
       'Every tub has a 6-character batch code printed beside the expiry date (e.g. PQ-2401). Enter this code on our Batch Results page or directly on the product page to view the third-party Certificate of Analysis.',
   },
   {
-    question: 'What are your UK, EU and worldwide shipping rates and times?',
+    question: 'What are your USA and worldwide shipping rates and times?',
     answer:
-      'UK orders placed before 2 pm are dispatched the same working day via Royal Mail Tracked 48 (£15.00, 2–3 business days) or DPD Next Day Priority (£30.00). European orders ship via DPD Europe Tracked Road (£25.00, 4–6 business days) or DPD Europe Air Express (£45.00, 2–3 business days). Worldwide shipments outside Europe ship via International Tracked Courier (£35.00) or DHL Express Worldwide (£60.00).',
+      'USA orders placed before 2 pm EST are dispatched the same business day via USPS Priority Mail Tracked ($15.00, 2–4 business days) or UPS / FedEx Express Priority ($35.00, 1–2 business days). Canada orders ship via USPS / UPS Tracked ($25.00, 4–7 business days) or DHL / FedEx Express ($45.00, 2–3 business days). Worldwide shipments outside North America ship via International Tracked Courier ($35.00) or DHL Express Worldwide ($65.00).',
   },
   {
     question: 'What payment methods and bulk discounts do you offer?',
     answer:
-      'We accept Bank Transfer and Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount). Orders of 10+ units also qualify automatically for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.',
+      'For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only. Orders of 10+ units also qualify automatically for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.',
   },
   {
     question: 'What is your 30-day guarantee?',
@@ -44,7 +44,7 @@ const faqSchema = buildFaqSchema([
   {
     question: 'Why do stimulant pre-workouts require age confirmation?',
     answer:
-      'In accordance with UK voluntary standards and European Food Safety Authority (EFSA) guidance regarding high-potency caffeine formulas, we require purchasers to verify they are 21 years of age or older before adding stimulant formulas to their basket.',
+      'In accordance with US industry safety standards regarding high-potency caffeine formulas, we require purchasers to verify they are 21 years of age or older before adding stimulant formulas to their basket.',
   },
   {
     question: 'Are your products suitable for dietary restrictions?',

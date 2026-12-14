@@ -4,6 +4,11 @@ import { getCountryName, getShippingDetails } from './countries'
 import { getBrandLogoUrl, getPublicSiteUrl } from './email-service'
 import { formatWholesalePrice } from './wholesale'
 import { formatInvoiceCurrency, type WholesaleInvoiceData } from './wholesale-invoice'
+import {
+  getPaymentMethodInstruction,
+  getPaymentMethodLabel,
+  getPaymentMethodShortLabel,
+} from './payment-methods'
 import type {
   ContactMessageRecord,
   NewsletterSubscriberRecord,
@@ -33,15 +38,15 @@ function escapeHtml(value: unknown): string {
     .replace(/'/g, '&#39;')
 }
 
-function formatUkDateTime(isoString: string): string {
+function formatUsDateTime(isoString: string): string {
   try {
-    return new Date(isoString).toLocaleString('en-GB', {
+    return new Date(isoString).toLocaleString('en-US', {
       day: '2-digit',
       month: 'short',
       year: 'numeric',
       hour: '2-digit',
       minute: '2-digit',
-      timeZone: 'Europe/London',
+      timeZone: 'America/New_York',
     })
   } catch {
     return isoString
@@ -163,7 +168,7 @@ function renderEmailLayout(options: LayoutOptions): string {
                 </tr>
                 <tr>
                   <td style="padding-top:14px;font-size:11px;line-height:1.6;color:#8D96A3;">
-                    Registered Office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ ·
+                    Registered Office: 1209 Orange Street, Wilmington, DE 19801, USA · WhatsApp only: +1 (912) 838-9469 ·
                     <a href="${escapeHtml(siteUrl)}/shop" style="color:#C9CDD2;text-decoration:underline;">Shop</a> ·
                     <a href="${escapeHtml(siteUrl)}/wholesale" style="color:#C9CDD2;text-decoration:underline;">Wholesale</a> ·
                     <a href="${escapeHtml(siteUrl)}/lab-test" style="color:#C9CDD2;text-decoration:underline;">Lab Reports</a> ·
@@ -236,7 +241,7 @@ const ORDER_STATUS_META: Record<
   paid: {
     label: 'Payment Confirmed',
     description:
-      'We have confirmed your payment and queued your order with our UK fulfillment team for packing.',
+      'We have confirmed your payment and queued your order with our US fulfillment team for packing.',
     badgeBg: '#F5EAF8',
     badgeText: '#5D0261',
   },
@@ -250,14 +255,14 @@ const ORDER_STATUS_META: Record<
   shipped: {
     label: 'Dispatched / Shipped',
     description:
-      'Your parcel has left our UK fulfillment facility. Reply to this email or message WhatsApp if you need courier updates.',
+      'Your parcel has left our US fulfillment facility. Reply to this email or message WhatsApp (+1 (912) 838-9469) if you need courier updates.',
     badgeBg: '#DCFCE7',
     badgeText: '#166534',
   },
   cancelled: {
     label: 'Cancelled',
     description:
-      'This order has been marked as cancelled. Contact our UK support desk if this was unexpected.',
+      'This order has been marked as cancelled. Contact our US support desk if this was unexpected.',
     badgeBg: '#FEE2E2',
     badgeText: '#991B1B',
   },
@@ -333,13 +338,18 @@ function buildOrderLineItemsHtml(order: WholesaleOrderRecord, config: WholesaleC
         : ''
     }
     <tr>
-      <td style="padding:6px 0;font-size:12px;color:${brand.colors.muted};">Delivery (${escapeHtml(deliveryInfo.name)})</td>
-      <td align="right" style="padding:6px 0;font-size:12px;font-weight:700;color:${brand.colors.ink};">${escapeHtml(formatWholesalePrice(order.deliveryCostMinor, config))}</td>
+      <td style="padding:6px 0 10px 0;font-size:12px;color:${brand.colors.muted};border-bottom:1px solid ${brand.colors.border};">Delivery (${escapeHtml(deliveryInfo.name)})</td>
+      <td align="right" style="padding:6px 0 10px 0;font-size:12px;font-weight:700;color:${brand.colors.ink};border-bottom:1px solid ${brand.colors.border};">${escapeHtml(formatWholesalePrice(order.deliveryCostMinor, config))}</td>
     </tr>
+    ${
+      order.vatMinor > 0
+        ? `
     <tr>
-      <td style="padding:6px 0 10px 0;font-size:12px;color:${brand.colors.muted};border-bottom:1px solid ${brand.colors.border};">VAT (20%)</td>
+      <td style="padding:6px 0 10px 0;font-size:12px;color:${brand.colors.muted};border-bottom:1px solid ${brand.colors.border};">Tax</td>
       <td align="right" style="padding:6px 0 10px 0;font-size:12px;font-weight:600;color:${brand.colors.ink};border-bottom:1px solid ${brand.colors.border};">${escapeHtml(formatWholesalePrice(order.vatMinor, config))}</td>
-    </tr>
+    </tr>`
+        : ''
+    }
     <tr>
       <td style="padding:12px 0 8px 0;font-family:${DISPLAY_FONT_STACK};font-size:16px;font-weight:700;text-transform:uppercase;color:${brand.colors.ink};">Order Total</td>
       <td align="right" style="padding:12px 0 8px 0;font-family:${DISPLAY_FONT_STACK};font-size:22px;font-weight:700;color:${brand.colors.ink};">${escapeHtml(formatWholesalePrice(order.totalMinor, config))}</td>
@@ -387,19 +397,19 @@ export function buildOrderCustomerEmail(
   config: WholesaleConfig,
 ): RenderedEmailTemplate {
   const totalFormatted = formatWholesalePrice(order.totalMinor, config)
-  const paymentLabel =
-    order.paymentMethod === 'crypto' ? 'Cryptocurrency (5% Off)' : 'Bank Transfer'
+  const methodLabel = getPaymentMethodLabel(order.paymentMethod)
+  const paymentLabel = order.paymentMethod === 'crypto' ? 'Cryptocurrency (5% Off)' : methodLabel
   const countryName = getCountryName(order.country)
   const siteUrl = getPublicSiteUrl()
   const waHref = getWhatsAppHref(
     config.whatsappNumber,
-    `Hello Pharmaqo, I placed order ${order.reference} via ${order.paymentMethod === 'crypto' ? 'Cryptocurrency' : 'Bank Transfer'} (${totalFormatted}). Please share payment details.`,
+    `Hello Pharmaqo, I placed order ${order.reference} via ${methodLabel} (${totalFormatted}). Please share payment details.`,
   )
 
   const paymentInstructions =
     order.paymentMethod === 'crypto'
-      ? `Save 5% confirmed (-${formatWholesalePrice(order.cryptoDiscountMinor, config)}). Message us via WhatsApp or reply to this email quoting ${order.reference} to receive BTC / USDT / USDC wallet details.`
-      : `Kindly message us via WhatsApp or reply to this email quoting ${order.reference} to receive our Bank Transfer payment details.`
+      ? `Save 5% confirmed (-${formatWholesalePrice(order.cryptoDiscountMinor, config)}). ${getPaymentMethodInstruction(order.paymentMethod, order.reference)}`
+      : getPaymentMethodInstruction(order.paymentMethod, order.reference)
 
   const bodyHtml = `
     <p style="margin:0 0 18px 0;font-size:14px;line-height:1.6;color:${brand.colors.ink};">
@@ -411,7 +421,7 @@ export function buildOrderCustomerEmail(
         label: 'Order Reference',
         valueHtml: `<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;">${escapeHtml(order.reference)}</span>`,
       },
-      { label: 'Date Placed', valueHtml: escapeHtml(formatUkDateTime(order.createdAt)) },
+      { label: 'Date Placed', valueHtml: escapeHtml(formatUsDateTime(order.createdAt)) },
       { label: 'Payment Method', valueHtml: escapeHtml(paymentLabel) },
       { label: 'Order Status', valueHtml: `<span style="color:#92400E;">Pending Payment</span>` },
     ])}
@@ -421,7 +431,7 @@ export function buildOrderCustomerEmail(
       <tr>
         <td style="padding:16px 18px;">
           <div style="font-family:${DISPLAY_FONT_STACK};font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#5D0261;margin-bottom:6px;">
-            ${order.paymentMethod === 'crypto' ? 'Cryptocurrency Payment Instructions' : 'Bank Transfer Instructions'}
+            ${escapeHtml(methodLabel)} Payment Instructions
           </div>
           <p style="margin:0;font-size:13px;line-height:1.55;color:${brand.colors.ink};">
             ${escapeHtml(paymentInstructions)}
@@ -449,7 +459,7 @@ export function buildOrderCustomerEmail(
     `==============================================`,
     `Hi ${order.customerName}, thank you for your order.`,
     `Order Reference: ${order.reference}`,
-    `Placed: ${formatUkDateTime(order.createdAt)}`,
+    `Placed: ${formatUsDateTime(order.createdAt)}`,
     `Payment Method: ${paymentLabel}`,
     `Status: Pending Payment`,
     ``,
@@ -465,7 +475,7 @@ export function buildOrderCustomerEmail(
       ? `Crypto 5% Discount: -${formatWholesalePrice(order.cryptoDiscountMinor, config)}`
       : '',
     `Delivery: ${formatWholesalePrice(order.deliveryCostMinor, config)}`,
-    `VAT (20%): ${formatWholesalePrice(order.vatMinor, config)}`,
+    order.vatMinor > 0 ? `Tax: ${formatWholesalePrice(order.vatMinor, config)}` : '',
     `TOTAL: ${totalFormatted}`,
     ``,
     `SHIPPING TO:`,
@@ -515,7 +525,7 @@ export function buildOrderAdminEmail(
       </td>
       <td width="34%" style="padding:12px;background-color:${brand.colors.paper};border:1px solid ${brand.colors.border};border-radius:0 10px 10px 0;text-align:center;">
         <div style="font-size:10px;font-weight:700;text-transform:uppercase;color:${brand.colors.muted};letter-spacing:0.06em;">Payment</div>
-        <div style="font-family:${DISPLAY_FONT_STACK};font-size:18px;font-weight:700;color:${brand.colors.ink};margin-top:6px;">${order.paymentMethod === 'crypto' ? 'CRYPTO (-5%)' : 'BANK TRANSFER'}</div>
+        <div style="font-family:${DISPLAY_FONT_STACK};font-size:18px;font-weight:700;color:${brand.colors.ink};margin-top:6px;">${escapeHtml(getPaymentMethodShortLabel(order.paymentMethod).toUpperCase())}</div>
       </td>
     </tr>
   </table>`
@@ -544,11 +554,11 @@ export function buildOrderAdminEmail(
     `[ADMIN ALERT] NEW STOREFRONT ORDER — ${order.reference}`,
     `=====================================================`,
     `Total: ${totalFormatted} (${totalUnits} units)`,
-    `Payment: ${order.paymentMethod === 'crypto' ? 'Cryptocurrency (5% discount applied)' : 'Bank Transfer'}`,
+    `Payment: ${getPaymentMethodLabel(order.paymentMethod)}${order.paymentMethod === 'crypto' ? ' (5% discount applied)' : ''}`,
     `Customer: ${order.customerName} <${order.customerEmail}>`,
     order.customerPhone ? `Phone: ${order.customerPhone}` : '',
     `Address: ${order.addressLine1}, ${order.city}, ${order.postcode}, ${countryName}`,
-    `Placed: ${formatUkDateTime(order.createdAt)}`,
+    `Placed: ${formatUsDateTime(order.createdAt)}`,
     ``,
     `ITEMS:`,
     formatOrderLinesText(order, config),
@@ -561,7 +571,7 @@ export function buildOrderAdminEmail(
       ? `Crypto 5% Discount: -${formatWholesalePrice(order.cryptoDiscountMinor, config)}`
       : '',
     `Shipping: ${formatWholesalePrice(order.deliveryCostMinor, config)}`,
-    `VAT (20%): ${formatWholesalePrice(order.vatMinor, config)}`,
+    order.vatMinor > 0 ? `Tax: ${formatWholesalePrice(order.vatMinor, config)}` : '',
     `TOTAL: ${totalFormatted}`,
     ``,
     `Manage in Admin: ${siteUrl}/admin?tab=orders`,
@@ -576,7 +586,7 @@ export function buildOrderAdminEmail(
       badgeText: 'Admin Copy',
       badgeVariant: 'admin',
       title: `New Order ${order.reference}`,
-      subtitle: `${totalFormatted} via ${order.paymentMethod === 'crypto' ? 'Cryptocurrency' : 'Bank Transfer'} · ${countryName}`,
+      subtitle: `${totalFormatted} via ${getPaymentMethodLabel(order.paymentMethod)} · ${countryName}`,
       bodyHtml,
     }),
     text,
@@ -660,14 +670,14 @@ export function buildWholesaleInquiryCustomerEmail(
       },
       {
         label: 'Estimated Quantity',
-        valueHtml: `${inquiry.estimatedQuantity.toLocaleString('en-GB')} units`,
+        valueHtml: `${inquiry.estimatedQuantity.toLocaleString('en-US')} units`,
       },
       {
         label: 'Product Interest',
         valueHtml: escapeHtml(inquiry.productInterest || 'General Catalog'),
       },
       { label: 'Phone', valueHtml: escapeHtml(inquiry.phone || 'Not provided') },
-      { label: 'Submitted At', valueHtml: escapeHtml(formatUkDateTime(inquiry.createdAt)) },
+      { label: 'Submitted At', valueHtml: escapeHtml(formatUsDateTime(inquiry.createdAt)) },
     ])}
 
     <div style="background-color:${brand.colors.paper};border-left:4px solid ${brand.colors.accent};border-radius:8px;padding:14px 16px;margin-bottom:22px;">
@@ -692,7 +702,7 @@ export function buildWholesaleInquiryCustomerEmail(
     `PHARMAQO WHOLESALE — INQUIRY RECEIVED (${inquiry.id})`,
     `===================================================`,
     `Hi ${inquiry.name},`,
-    `Thank you for contacting our UK Wholesale Trade Desk. We will reply within 24 business hours.`,
+    `Thank you for contacting our USA Wholesale Trade Desk. We will reply within 24 business hours.`,
     ``,
     `Reference: ${inquiry.id}`,
     `Estimated Quantity: ${inquiry.estimatedQuantity} units`,
@@ -711,11 +721,11 @@ export function buildWholesaleInquiryCustomerEmail(
   return {
     subject: `Wholesale Inquiry Received (${inquiry.id}) — ${brand.name}`,
     html: renderEmailLayout({
-      preheader: `Reference ${inquiry.id} received for ${inquiry.estimatedQuantity} units. Our UK trade desk will reply shortly.`,
+      preheader: `Reference ${inquiry.id} received for ${inquiry.estimatedQuantity} units. Our USA trade desk will reply shortly.`,
       badgeText: 'Customer Copy',
       badgeVariant: 'customer',
       title: 'Wholesale Inquiry Received',
-      subtitle: 'Direct UK Bulk Fulfillment & Trade Desk',
+      subtitle: 'Direct USA Bulk Fulfillment & Trade Desk',
       bodyHtml,
     }),
     text,
@@ -735,7 +745,7 @@ export function buildWholesaleInquiryAdminEmail(
             Estimated Order Volume
           </div>
           <div style="font-family:${DISPLAY_FONT_STACK};font-size:28px;font-weight:700;color:${brand.colors.ink};margin-top:2px;">
-            ${inquiry.estimatedQuantity.toLocaleString('en-GB')} Units
+            ${inquiry.estimatedQuantity.toLocaleString('en-US')} Units
           </div>
         </td>
       </tr>
@@ -756,7 +766,7 @@ export function buildWholesaleInquiryAdminEmail(
         label: 'Product Interest',
         valueHtml: escapeHtml(inquiry.productInterest || 'Not specified'),
       },
-      { label: 'Submitted', valueHtml: escapeHtml(formatUkDateTime(inquiry.createdAt)) },
+      { label: 'Submitted', valueHtml: escapeHtml(formatUsDateTime(inquiry.createdAt)) },
     ])}
 
     <div style="background-color:${brand.colors.paper};border:1px solid ${brand.colors.border};border-radius:10px;padding:16px;margin-bottom:22px;">
@@ -789,7 +799,7 @@ export function buildWholesaleInquiryAdminEmail(
     `Phone: ${inquiry.phone || 'Not provided'}`,
     `Estimated Quantity: ${inquiry.estimatedQuantity} units`,
     `Product Interest: ${inquiry.productInterest || 'Not specified'}`,
-    `Submitted: ${formatUkDateTime(inquiry.createdAt)}`,
+    `Submitted: ${formatUsDateTime(inquiry.createdAt)}`,
     ``,
     `Message:`,
     inquiry.message,
@@ -804,7 +814,7 @@ export function buildWholesaleInquiryAdminEmail(
       badgeText: 'Admin Copy',
       badgeVariant: 'admin',
       title: 'New Wholesale Inquiry',
-      subtitle: `${inquiry.name} requested pricing for ${inquiry.estimatedQuantity.toLocaleString('en-GB')} units`,
+      subtitle: `${inquiry.name} requested pricing for ${inquiry.estimatedQuantity.toLocaleString('en-US')} units`,
       bodyHtml,
     }),
     text,
@@ -820,7 +830,7 @@ export function buildContactCustomerEmail(record: ContactMessageRecord): Rendere
 
   const bodyHtml = `
     <p style="margin:0 0 18px 0;font-size:14px;line-height:1.6;color:${brand.colors.ink};">
-      Hi <strong>${escapeHtml(record.name)}</strong>, thank you for contacting <strong>${escapeHtml(brand.name)}</strong> UK Support. Your enquiry has been received and our team will respond within <strong>24 business hours</strong>.
+      Hi <strong>${escapeHtml(record.name)}</strong>, thank you for contacting <strong>${escapeHtml(brand.name)}</strong> USA Support. Your inquiry has been received and our team will respond within <strong>24 business hours</strong>.
     </p>
 
     ${renderKeyValueCard([
@@ -829,7 +839,7 @@ export function buildContactCustomerEmail(record: ContactMessageRecord): Rendere
         valueHtml: `<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">${escapeHtml(record.reference)}</span>`,
       },
       { label: 'Subject / Batch Ref', valueHtml: escapeHtml(record.subject || 'General Enquiry') },
-      { label: 'Submitted At', valueHtml: escapeHtml(formatUkDateTime(record.createdAt)) },
+      { label: 'Submitted At', valueHtml: escapeHtml(formatUsDateTime(record.createdAt)) },
     ])}
 
     <div style="background-color:${brand.colors.paper};border-left:4px solid ${brand.colors.accent};border-radius:8px;padding:14px 16px;margin-bottom:22px;">
@@ -854,11 +864,11 @@ export function buildContactCustomerEmail(record: ContactMessageRecord): Rendere
     `PHARMAQO SUPPORT — MESSAGE RECEIVED (${record.reference})`,
     `======================================================`,
     `Hi ${record.name},`,
-    `Thank you for contacting Pharmaqo UK Support. We will respond within 24 business hours.`,
+    `Thank you for contacting Pharmaqo USA Support. We will respond within 24 business hours.`,
     ``,
     `Ticket Reference: ${record.reference}`,
-    `Subject / Batch: ${record.subject || 'General Enquiry'}`,
-    `Submitted: ${formatUkDateTime(record.createdAt)}`,
+    `Subject / Batch: ${record.subject || 'General Inquiry'}`,
+    `Submitted: ${formatUsDateTime(record.createdAt)}`,
     ``,
     `Your Message:`,
     record.message,
@@ -872,11 +882,11 @@ export function buildContactCustomerEmail(record: ContactMessageRecord): Rendere
   return {
     subject: `Support Message Received (${record.reference}) | ${brand.name}`,
     html: renderEmailLayout({
-      preheader: `Ticket ${record.reference} created. Our UK support desk will reply within 24 business hours.`,
+      preheader: `Ticket ${record.reference} created. Our USA support desk will reply within 24 business hours.`,
       badgeText: 'Customer Copy',
       badgeVariant: 'customer',
       title: 'Message Received',
-      subtitle: `Reference ${record.reference} · UK Customer & Batch Support`,
+      subtitle: `Reference ${record.reference} · USA Customer & Batch Support`,
       bodyHtml,
     }),
     text,
@@ -898,7 +908,7 @@ export function buildContactAdminEmail(record: ContactMessageRecord): RenderedEm
         valueHtml: `<a href="mailto:${escapeHtml(record.email)}" style="color:#5D0261;text-decoration:none;">${escapeHtml(record.email)}</a>`,
       },
       { label: 'Subject / Batch Ref', valueHtml: escapeHtml(record.subject || 'General Enquiry') },
-      { label: 'Received At', valueHtml: escapeHtml(formatUkDateTime(record.createdAt)) },
+      { label: 'Received At', valueHtml: escapeHtml(formatUsDateTime(record.createdAt)) },
     ])}
 
     <div style="background-color:${brand.colors.paper};border:1px solid ${brand.colors.border};border-radius:10px;padding:16px;margin-bottom:22px;">
@@ -928,7 +938,7 @@ export function buildContactAdminEmail(record: ContactMessageRecord): RenderedEm
     `=============================================================`,
     `From: ${record.name} <${record.email}>`,
     `Subject / Batch: ${record.subject || 'General Enquiry'}`,
-    `Received: ${formatUkDateTime(record.createdAt)}`,
+    `Received: ${formatUsDateTime(record.createdAt)}`,
     ``,
     `Message:`,
     record.message,
@@ -960,7 +970,7 @@ export function buildNewsletterCustomerEmail(
       Welcome to <strong>${escapeHtml(brand.name)} Training &amp; Nutrition Notes</strong>. You are now subscribed with <strong>${escapeHtml(subscriber.email)}</strong>.
     </p>
     <p style="margin:0 0 20px 0;font-size:14px;line-height:1.65;color:${brand.colors.muted};">
-      We send concise updates covering independent UK batch lab certificates, formulation briefs, stock replenishment notices, and volume-tier releases. No spam — unsubscribe anytime by replying to this email.
+      We send concise updates covering independent USA &amp; international batch lab certificates, formulation briefs, stock replenishment notices, and volume-tier releases. No spam — unsubscribe anytime by replying to this email.
     </p>
 
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F5EAF8;border:1px solid #5D0261;border-radius:12px;margin-bottom:22px;">
@@ -970,7 +980,7 @@ export function buildNewsletterCustomerEmail(
             Quick Storefront Access
           </div>
           <div style="font-size:13px;line-height:1.75;color:${brand.colors.ink};">
-            &bull; <strong>96 Formulations:</strong> Shop verified UK inventory with fast tracked delivery<br />
+            &bull; <strong>101 Formulations:</strong> Shop verified USA inventory with fast tracked delivery<br />
             &bull; <strong>Wholesale Tiers:</strong> Automatic 5–15% bulk discounts from 10+ units<br />
             &bull; <strong>Lab Verified:</strong> Inspect certificate scans &amp; batch HPLC reports online
           </div>
@@ -1031,7 +1041,7 @@ export function buildNewsletterAdminEmail(
       },
       { label: 'Source', valueHtml: escapeHtml(subscriber.source || 'homepage') },
       { label: 'Total Subscribers', valueHtml: `${totalSubscribers}` },
-      { label: 'Subscribed At', valueHtml: escapeHtml(formatUkDateTime(subscriber.createdAt)) },
+      { label: 'Subscribed At', valueHtml: escapeHtml(formatUsDateTime(subscriber.createdAt)) },
     ])}
 
     ${renderButton('View Subscribers in Admin →', `${siteUrl}/admin?tab=messages`, 'dark')}`
@@ -1042,7 +1052,7 @@ export function buildNewsletterAdminEmail(
     `Email: ${subscriber.email}`,
     `Source: ${subscriber.source || 'homepage'}`,
     `Total Subscribers: ${totalSubscribers}`,
-    `Subscribed At: ${formatUkDateTime(subscriber.createdAt)}`,
+    `Subscribed At: ${formatUsDateTime(subscriber.createdAt)}`,
     ``,
     `Admin Dashboard: ${siteUrl}/admin?tab=messages`,
   ].join('\n')
@@ -1104,7 +1114,7 @@ function buildInvoiceLineItemsHtml(invoice: WholesaleInvoiceData): string {
 
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:${brand.colors.paper};border:1px solid ${brand.colors.border};border-radius:12px;padding:6px 14px;margin-bottom:20px;">
     <tr>
-      <td style="padding:8px 0;font-size:12px;color:${brand.colors.muted};">Retail Value (excl. VAT)</td>
+      <td style="padding:8px 0;font-size:12px;color:${brand.colors.muted};">Retail Value</td>
       <td align="right" style="padding:8px 0;font-size:12px;color:${brand.colors.muted};text-decoration:line-through;">${escapeHtml(formatInvoiceCurrency(invoice.retailTotalMinor, invoice))}</td>
     </tr>
     ${
@@ -1117,20 +1127,16 @@ function buildInvoiceLineItemsHtml(invoice: WholesaleInvoiceData): string {
         : ''
     }
     <tr>
-      <td style="padding:8px 0;font-size:12px;color:${brand.colors.muted};">Order Subtotal (excl. VAT)</td>
-      <td align="right" style="padding:8px 0;font-size:12px;font-weight:700;color:${brand.colors.ink};">${escapeHtml(formatInvoiceCurrency(invoice.subtotalMinor, invoice))}</td>
+      <td style="padding:8px 0 10px 0;font-size:12px;color:${brand.colors.muted};border-bottom:1px solid ${brand.colors.border};">Order Subtotal</td>
+      <td align="right" style="padding:8px 0 10px 0;font-size:12px;font-weight:700;color:${brand.colors.ink};border-bottom:1px solid ${brand.colors.border};">${escapeHtml(formatInvoiceCurrency(invoice.subtotalMinor, invoice))}</td>
     </tr>
     <tr>
-      <td style="padding:6px 0 10px 0;font-size:12px;color:${brand.colors.muted};border-bottom:1px solid ${brand.colors.border};">UK VAT (20%)</td>
-      <td align="right" style="padding:6px 0 10px 0;font-size:12px;font-weight:600;color:${brand.colors.ink};border-bottom:1px solid ${brand.colors.border};">${escapeHtml(formatInvoiceCurrency(invoice.vatMinor, invoice))}</td>
-    </tr>
-    <tr>
-      <td style="padding:12px 0 6px 0;font-family:${DISPLAY_FONT_STACK};font-size:16px;font-weight:700;text-transform:uppercase;color:${brand.colors.ink};">Estimated Total (incl. VAT)</td>
+      <td style="padding:12px 0 6px 0;font-family:${DISPLAY_FONT_STACK};font-size:16px;font-weight:700;text-transform:uppercase;color:${brand.colors.ink};">Estimated Total</td>
       <td align="right" style="padding:12px 0 6px 0;font-family:${DISPLAY_FONT_STACK};font-size:22px;font-weight:700;color:${brand.colors.ink};">${escapeHtml(formatInvoiceCurrency(invoice.totalWithVatMinor, invoice))}</td>
     </tr>
     <tr>
       <td colspan="2" style="padding:4px 0 6px 0;font-size:11px;color:${brand.colors.muted};">
-        Delivery (UK Royal Mail £15 / DPD £30 / Europe £25–£45) calculated at checkout. Pay via Cryptocurrency for an extra 5% off subtotal (${escapeHtml(formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice))} est. incl. VAT).
+        Shipping (USPS Priority $15 / UPS-FedEx Express $35 / Worldwide $35–$65) calculated at checkout. Pay via Cryptocurrency for an extra 5% off subtotal (${escapeHtml(formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice))}).
       </td>
     </tr>
   </table>`
@@ -1158,14 +1164,14 @@ export function buildWholesaleInvoiceCustomerEmail(
   const greetingName = invoice.customerName || invoice.companyName || 'there'
   const waHref = getWhatsAppHref(
     config.whatsappNumber,
-    `Hello Pharmaqo, I'm reviewing Wholesale Pro-Forma Invoice ${invoice.reference} (${totalFormatted} incl. VAT, ${invoice.totalUnits} units). Could you assist me?`,
+    `Hello Pharmaqo, I'm reviewing Wholesale Pro-Forma Invoice ${invoice.reference} (${totalFormatted}, ${invoice.totalUnits} units). Could you assist me?`,
   )
 
   const buyerMetaRows = [
     { label: 'Invoice Reference', valueHtml: escapeHtml(invoice.reference) },
-    { label: 'Issued (UK)', valueHtml: escapeHtml(formatUkDateTime(invoice.issuedAtIso)) },
+    { label: 'Issued (EST)', valueHtml: escapeHtml(formatUsDateTime(invoice.issuedAtIso)) },
     ...(invoice.companyName
-      ? [{ label: 'Company / Organisation', valueHtml: escapeHtml(invoice.companyName) }]
+      ? [{ label: 'Company / Organization', valueHtml: escapeHtml(invoice.companyName) }]
       : []),
     ...(invoice.customerName
       ? [{ label: 'Prepared For', valueHtml: escapeHtml(invoice.customerName) }]
@@ -1178,7 +1184,7 @@ export function buildWholesaleInvoiceCustomerEmail(
 
   const bodyHtml = `
     <p style="margin:0 0 18px 0;font-size:15px;line-height:1.6;color:${brand.colors.ink};">
-      Hi ${escapeHtml(greetingName)}, please find your itemized <strong>Pharmaqo Wholesale Pro-Forma Invoice</strong> attached as a PDF and summarized below. All pricing, tier discounts, pack sizes, and 20% UK VAT are calculated directly from our live catalog.
+      Hi ${escapeHtml(greetingName)}, please find your itemized <strong>Pharmaqo Wholesale Pro-Forma Invoice</strong> attached as a PDF and summarized below. All pricing, tier discounts, and pack sizes are calculated directly from our live USD catalog.
     </p>
 
     ${renderKeyValueCard(buyerMetaRows)}
@@ -1207,7 +1213,7 @@ export function buildWholesaleInvoiceCustomerEmail(
   const text = [
     `PHARMAQO WHOLESALE PRO-FORMA INVOICE — ${invoice.reference}`,
     `==========================================================`,
-    `Issued: ${formatUkDateTime(invoice.issuedAtIso)}`,
+    `Issued: ${formatUsDateTime(invoice.issuedAtIso)} EST`,
     invoice.companyName ? `Company: ${invoice.companyName}` : '',
     invoice.customerName ? `Prepared For: ${invoice.customerName}` : '',
     `Attached PDF: Pharmaqo-Wholesale-Invoice-${invoice.reference}.pdf`,
@@ -1216,11 +1222,10 @@ export function buildWholesaleInvoiceCustomerEmail(
     `SELECTED PRODUCTS (${invoice.skuCount} SKUs, ${invoice.totalUnits} units):`,
     formatInvoiceLinesText(invoice),
     ``,
-    `Retail Value (excl. VAT): ${formatInvoiceCurrency(invoice.retailTotalMinor, invoice)}`,
+    `Retail Value: ${formatInvoiceCurrency(invoice.retailTotalMinor, invoice)}`,
     `Wholesale Tier Savings: -${formatInvoiceCurrency(invoice.savingsMinor, invoice)}`,
-    `Subtotal (excl. VAT): ${formatInvoiceCurrency(invoice.subtotalMinor, invoice)}`,
-    `UK VAT (20%): ${formatInvoiceCurrency(invoice.vatMinor, invoice)}`,
-    `ESTIMATED TOTAL (INCL. VAT): ${totalFormatted}`,
+    `Order Subtotal: ${formatInvoiceCurrency(invoice.subtotalMinor, invoice)}`,
+    `ESTIMATED TOTAL: ${totalFormatted}`,
     `Est. Total with 5% Crypto Discount: ${formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice)}`,
     ``,
     `Continue on Storefront: ${siteUrl}/wholesale#bulk-order-builder`,
@@ -1232,13 +1237,13 @@ export function buildWholesaleInvoiceCustomerEmail(
   return {
     subject: `Pharmaqo Wholesale Invoice ${invoice.reference} — ${totalFormatted} (${invoice.totalUnits} units)`,
     html: renderEmailLayout({
-      preheader: `Your Pharmaqo wholesale pro-forma invoice ${invoice.reference} (${totalFormatted} incl. VAT) is attached.`,
+      preheader: `Your Pharmaqo wholesale pro-forma invoice ${invoice.reference} (${totalFormatted}) is attached.`,
       badgeText: 'Pro-Forma Invoice',
       badgeVariant: 'customer',
       title: `Invoice ${invoice.reference}`,
-      subtitle: `${invoice.skuCount} selected products · ${invoice.totalUnits} units · ${totalFormatted} incl. VAT`,
+      subtitle: `${invoice.skuCount} selected products · ${invoice.totalUnits} units · ${totalFormatted}`,
       bodyHtml,
-      footerNote: `Pro-forma invoice ${invoice.reference} issued by ${brand.legalName} (VAT GB389201842).`,
+      footerNote: `Pro-forma invoice ${invoice.reference} issued by ${brand.legalName}.`,
     }),
     text,
   }
@@ -1272,7 +1277,7 @@ export function buildWholesaleInvoiceAdminEmail(
         label: 'Selected Volume',
         valueHtml: `${invoice.skuCount} SKUs · ${invoice.totalUnits} units`,
       },
-      { label: 'Estimated Total (incl. VAT)', valueHtml: escapeHtml(totalFormatted) },
+      { label: 'Estimated Total', valueHtml: escapeHtml(totalFormatted) },
     ])}
 
     ${buildInvoiceLineItemsHtml(invoice)}
@@ -1284,7 +1289,7 @@ export function buildWholesaleInvoiceAdminEmail(
     `Recipient: ${invoice.customerEmail || '—'}`,
     `Buyer/Company: ${[invoice.companyName, invoice.customerName].filter(Boolean).join(' — ') || 'Not specified'}`,
     `Volume: ${invoice.skuCount} SKUs / ${invoice.totalUnits} units`,
-    `Total (incl. VAT): ${totalFormatted}`,
+    `Total: ${totalFormatted}`,
     ``,
     formatInvoiceLinesText(invoice),
     ``,

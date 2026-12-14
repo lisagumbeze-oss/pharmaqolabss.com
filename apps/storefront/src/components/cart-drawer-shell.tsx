@@ -77,11 +77,11 @@ export default function CartDrawerShell() {
           <p className="text-xs font-medium text-ink">
             {isFreeDelivery ? (
               <span className="font-semibold text-[#5D0261]">
-                ✓ You have unlocked Free UK Delivery!
+                ✓ You have unlocked Free USA Delivery!
               </span>
             ) : (
               <>
-                You are {formatWholesalePrice(differencePence, wholesaleConfig)} away from free UK
+                You are {formatWholesalePrice(differencePence, wholesaleConfig)} away from free USA
                 delivery
               </>
             )}
@@ -287,7 +287,8 @@ export default function CartDrawerShell() {
             Save 5% when paying with Cryptocurrency at checkout.
           </p>
           <p className="mt-0.5 text-xs text-ink-muted">
-            VAT (20%) &amp; delivery (Royal Mail £15 / DPD £30) calculated at checkout.
+            Shipping (USPS Priority $15 / UPS-FedEx Express $35) &amp; payment options calculated at
+            checkout.
           </p>
 
           <div className="mt-4 flex flex-col gap-2">

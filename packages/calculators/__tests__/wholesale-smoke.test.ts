@@ -48,7 +48,7 @@ describe('Wholesale End-to-End Smoke Suite', () => {
 
     expect(result.subtotalMinor).toBe(39890 + 211450)
     expect(result.totalSavingsMinor).toBe(41990 - 39890 + (234950 - 211450))
-    expect(formatMinorCurrency(result.subtotalMinor)).toBe('£2,513.40')
+    expect(formatMinorCurrency(result.subtotalMinor)).toBe('$2,513.40')
   })
 
   it('computes variant basis-point scaling without float drift and respects disabled config', () => {

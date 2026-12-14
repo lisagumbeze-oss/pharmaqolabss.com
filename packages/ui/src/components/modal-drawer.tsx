@@ -123,16 +123,16 @@ export interface CartDrawerProps {
   className?: string
 }
 
-function fmt(pence: number, currency = 'GBP') {
-  return new Intl.NumberFormat('en-GB', { style: 'currency', currency }).format(pence / 100)
+function fmt(cents: number, currency = 'USD') {
+  return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100)
 }
 
 export function CartDrawer({
   open,
   onClose,
   items,
-  freeDeliveryThreshold = 4000,
-  currency = 'GBP',
+  freeDeliveryThreshold = 5000,
+  currency = 'USD',
   className,
 }: CartDrawerProps) {
   const drawerRef = useRef<HTMLDivElement>(null)

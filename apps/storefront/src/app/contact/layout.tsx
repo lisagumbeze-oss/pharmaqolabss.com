@@ -4,9 +4,9 @@ import JsonLd from '@/components/json-ld'
 import QuickAnswer from '@/components/quick-answer'
 import InternalLinkHub from '@/components/internal-link-hub'
 
-const CONTACT_TITLE = 'Contact UK Support — Order, Batch & Wholesale Help'
+const CONTACT_TITLE = 'Contact USA Support — Order, Batch & Wholesale Help'
 const CONTACT_DESC =
-  'Contact the Pharmaqo UK support team for order queries, Certificate of Analysis batch verification, or wholesale trade inquiries. Responses within 24 business hours.'
+  'Contact the Pharmaqo USA support team via email (info@pharmaqolabss.com) or WhatsApp only (+1 (912) 838-9469) for order queries, batch verification, or wholesale inquiries.'
 
 export const metadata = buildPageMetadata({
   title: CONTACT_TITLE,

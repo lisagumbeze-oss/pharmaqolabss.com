@@ -119,12 +119,12 @@ export function buildWholesaleInvoiceData(params: {
   }
 
   const savingsMinor = Math.max(0, retailTotalMinor - subtotalMinor)
-  const vatMinor = Math.round(subtotalMinor * 0.2)
-  const totalWithVatMinor = subtotalMinor + vatMinor
+  const vatMinor = 0
+  const totalWithVatMinor = subtotalMinor
   const cryptoDiscountMinor = Math.round(subtotalMinor * 0.05)
   const cryptoSubtotalMinor = subtotalMinor - cryptoDiscountMinor
-  const cryptoVatMinor = Math.round(cryptoSubtotalMinor * 0.2)
-  const cryptoTotalWithVatMinor = cryptoSubtotalMinor + cryptoVatMinor
+  const cryptoVatMinor = 0
+  const cryptoTotalWithVatMinor = cryptoSubtotalMinor
 
   return {
     reference: params.reference || generateWholesaleInvoiceReference(),
@@ -154,15 +154,15 @@ export function formatInvoiceCurrency(minor: number, invoice: WholesaleInvoiceDa
   return formatMinorCurrency(minor, invoice.currency, invoice.locale)
 }
 
-export function formatInvoiceUkDate(isoString: string): string {
+export function formatInvoiceUsDate(isoString: string): string {
   try {
-    return new Date(isoString).toLocaleString('en-GB', {
+    return new Date(isoString).toLocaleString('en-US', {
       day: '2-digit',
       month: 'short',
       year: 'numeric',
       hour: '2-digit',
       minute: '2-digit',
-      timeZone: 'Europe/London',
+      timeZone: 'America/New_York',
     })
   } catch {
     return isoString.slice(0, 10)
@@ -323,10 +323,10 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
     cmds.push(`0 ${headerBottomY.toFixed(2)} ${PAGE_W.toFixed(2)} 4 re f`)
 
     if (!isContinuation) {
-      cmds.push(pdfText('PHARMAQO LABS UK', MARGIN_X, PAGE_H - 30, 18, 'F2', C_WHITE))
+      cmds.push(pdfText('PHARMAQO LABS USA', MARGIN_X, PAGE_H - 30, 18, 'F2', C_WHITE))
       cmds.push(
         pdfText(
-          `${brand.legalName} · Reg No. 14892019 · VAT GB389201842`,
+          `${brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA`,
           MARGIN_X,
           PAGE_H - 47,
           8.5,
@@ -335,7 +335,14 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
         ),
       )
       cmds.push(
-        pdfText(`${brand.url} · ${brand.support.email}`, MARGIN_X, PAGE_H - 61, 8.5, 'F1', C_TEAL),
+        pdfText(
+          `${brand.url} · ${brand.support.email} · WhatsApp only: ${brand.support.phone}`,
+          MARGIN_X,
+          PAGE_H - 61,
+          8.2,
+          'F1',
+          C_TEAL,
+        ),
       )
 
       cmds.push(
@@ -362,7 +369,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
       )
       cmds.push(
         pdfText(
-          `Issued: ${formatInvoiceUkDate(invoice.issuedAtIso)} UK`,
+          `Issued: ${formatInvoiceUsDate(invoice.issuedAtIso)} EST`,
           MARGIN_X + 260,
           PAGE_H - 61,
           8.5,
@@ -461,7 +468,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
   )
   cmds.push(
     pdfText(
-      `Subtotal (excl. VAT): ${formatInvoiceCurrency(invoice.subtotalMinor, invoice)} | Total incl. 20% VAT: ${formatInvoiceCurrency(invoice.totalWithVatMinor, invoice)}`,
+      `Order Subtotal: ${formatInvoiceCurrency(invoice.subtotalMinor, invoice)} | Est. Total: ${formatInvoiceCurrency(invoice.totalWithVatMinor, invoice)}`,
       MARGIN_X + 260,
       y - 31,
       8.5,
@@ -596,14 +603,14 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
 
   cmds.push(pdfText('DELIVERY & SETTLEMENT OPTIONS', MARGIN_X + 12, y - 18, 8.5, 'F2', C_ACCENT))
   const infoLines = [
-    '• UK Royal Mail Tracked 48: £15.00 (2-3 business days)',
-    '• UK DPD Next Day Priority: £30.00 (dispatch before 2 pm)',
-    '• DPD Europe Tracked / Air: £25.00 - £45.00',
-    '• International Tracked / DHL Express: £35.00 - £60.00',
-    '• Bank Transfer: Proceed to Checkout & message WhatsApp link',
+    '• USA USPS Priority Tracked: $15.00 (2-4 business days)',
+    '• USA UPS / FedEx Express: $35.00 (1-2 business days)',
+    '• Canada / Worldwide Tracked: $25.00 - $65.00',
+    '• Orders $100+: Cash App, Zelle, Chime, Bank Transfer',
+    '• Orders under $100: Cryptocurrency only (BTC/USDT/USDC)',
     '• Crypto (BTC/USDT/USDC): Extra 5% off subtotal at checkout',
-    `  Est. Total w/ 5% Crypto Discount: ${formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice)} (incl. VAT)`,
-    `• Support: ${brand.support.email} | https://pharmaqo.co.uk`,
+    `  Est. Total w/ 5% Crypto Discount: ${formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice)}`,
+    `• Support: ${brand.support.email} | WhatsApp: ${brand.support.phone}`,
   ]
   let infoY = y - 34
   for (const il of infoLines) {
@@ -618,7 +625,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
   cmds.push(pdfSetStrokeRgb(...C_INK))
   cmds.push(`1 w ${rightX} ${(y - cardH).toFixed(2)} ${rightW} ${cardH} re S`)
 
-  cmds.push(pdfText('INVOICE TOTALS (GBP)', rightX + 12, y - 18, 9, 'F2', C_INK))
+  cmds.push(pdfText('INVOICE TOTALS (USD)', rightX + 12, y - 18, 9, 'F2', C_INK))
   const drawTotalRow = (
     label: string,
     val: string,
@@ -632,7 +639,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
   }
 
   drawTotalRow(
-    'Retail Value (excl. VAT)',
+    'Retail Value',
     formatInvoiceCurrency(invoice.retailTotalMinor, invoice),
     y - 36,
     false,
@@ -640,31 +647,24 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
   )
   drawTotalRow(
     'Wholesale Tier Savings',
-    invoice.savingsMinor > 0 ? `-${formatInvoiceCurrency(invoice.savingsMinor, invoice)}` : '£0.00',
+    invoice.savingsMinor > 0 ? `-${formatInvoiceCurrency(invoice.savingsMinor, invoice)}` : '$0.00',
     y - 52,
     true,
     C_ACCENT,
   )
   drawTotalRow(
-    'Order Subtotal (excl. VAT)',
+    'Order Subtotal',
     formatInvoiceCurrency(invoice.subtotalMinor, invoice),
     y - 70,
     true,
     C_INK,
     9,
   )
-  drawTotalRow(
-    'UK VAT (20%)',
-    formatInvoiceCurrency(invoice.vatMinor, invoice),
-    y - 86,
-    false,
-    C_MUTED,
-  )
-  drawTotalRow('Delivery', 'Calculated at checkout', y - 102, false, C_MUTED, 7.8)
+  drawTotalRow('Delivery', 'Calculated at checkout', y - 88, false, C_MUTED, 7.8)
 
   cmds.push(pdfSetFillRgb(...C_INK))
   cmds.push(`${rightX} ${(y - cardH).toFixed(2)} ${rightW} 32 re f`)
-  cmds.push(pdfText('TOTAL (INCL. 20% VAT)', rightX + 12, y - 140, 8.5, 'F2', C_TEAL))
+  cmds.push(pdfText('ESTIMATED TOTAL (USD)', rightX + 12, y - 140, 8.5, 'F2', C_TEAL))
   cmds.push(
     pdfText(
       formatInvoiceCurrency(invoice.totalWithVatMinor, invoice),
@@ -686,7 +686,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
       pdfSetStrokeRgb(...C_BORDER),
       `0.6 w ${MARGIN_X} 38 m ${(PAGE_W - MARGIN_X).toFixed(2)} 38 l S`,
       pdfText(
-        `${brand.legalName} · Wholesale Pro-Forma ${invoice.reference} · Valid for 7 days subject to UK stock availability`,
+        `${brand.legalName} · Wholesale Pro-Forma ${invoice.reference} · Valid for 7 days subject to USA stock availability`,
         MARGIN_X,
         24,
         7.5,

@@ -30,10 +30,10 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>${escapeXml(`${brand.name} UK Guides & Lab Verification Journal`)}</title>
+    <title>${escapeXml(`${brand.name} USA Guides & Lab Verification Journal`)}</title>
     <link>${escapeXml(`${brand.url}/blog`)}</link>
-    <description>${escapeXml('Verified UK guides covering Pharmaqo Labs catalog specifications, ISO 17025 lab test reports, wholesale bulk pricing, and tracked shipping.')}</description>
-    <language>en-GB</language>
+    <description>${escapeXml('Verified USA guides covering Pharmaqo Labs catalog specifications, ISO 17025 lab test reports, wholesale bulk pricing, and tracked shipping.')}</description>
+    <language>en-US</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${itemsXml}
   </channel>

@@ -44,10 +44,11 @@ export const BatchVerificationCard: StoryObj = {
             batchCode: code,
             productName: 'Whey Protein Isolate · Vanilla',
             testDate: '14 Oct 2026',
-            labName: 'ALS Life Sciences UK (ISO 17025)',
+            labName: 'ALS Life Sciences USA (ISO/IEC 17025)',
             status: 'passed',
             pdfUrl: '#',
-            testedFor: 'Purity, heavy metals (Pb, Cd, As, Hg), label accuracy, microbiological safety',
+            testedFor:
+              'Purity, heavy metals (Pb, Cd, As, Hg), label accuracy, microbiological safety',
           }
         }}
       />

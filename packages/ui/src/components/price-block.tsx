@@ -17,8 +17,8 @@ export interface PriceBlockProps {
   className?: string
 }
 
-function fmt(pence: number, currency = 'GBP', locale = 'en-GB') {
-  return new Intl.NumberFormat(locale, { style: 'currency', currency }).format(pence / 100)
+function fmt(cents: number, currency = 'USD', locale = 'en-US') {
+  return new Intl.NumberFormat(locale, { style: 'currency', currency }).format(cents / 100)
 }
 
 export function PriceBlock({
@@ -26,8 +26,8 @@ export function PriceBlock({
   originalPrice,
   perServingCost,
   subscribePricePence,
-  currency = 'GBP',
-  locale = 'en-GB',
+  currency = 'USD',
+  locale = 'en-US',
   className,
 }: PriceBlockProps) {
   const isDiscounted = originalPrice && originalPrice > price
@@ -49,14 +49,12 @@ export function PriceBlock({
             {fmt(originalPrice, currency, locale)}
           </span>
         )}
-        <span className="text-xs text-muted">incl. VAT</span>
+        <span className="text-xs text-muted">USD</span>
       </div>
 
       {/* Per-serving cost */}
       {perServingCost && (
-        <p className="text-xs text-muted">
-          {fmt(perServingCost, currency, locale)} per serving
-        </p>
+        <p className="text-xs text-muted">{fmt(perServingCost, currency, locale)} per serving</p>
       )}
 
       {/* Subscribe & save */}

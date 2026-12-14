@@ -12,7 +12,7 @@ export interface Product {
   name: string
   category: string
   categorySlug: string
-  price: number // pence
+  price: number // cents
   salePrice?: number | null
   stock?: number | null
   wholesaleOptOut?: boolean
@@ -49,7 +49,7 @@ export const categories: Category[] = catalogData.meta.categories.map((c) => ({
   slug: c.slug,
   description:
     c.slug === 'pharmagrade'
-      ? 'Official Pharmaqo Labs PHARMAGRADE — complete pharmaceutical-grade cycle stacks, independently lab verified and priced in GBP.'
+      ? 'Official Pharmaqo Labs PHARMAGRADE — complete pharmaceutical-grade cycle stacks, independently lab verified and priced in USD.'
       : `Official Pharmaqo Labs ${c.name} — certified pharmaceutical grade, laboratory tested purity.`,
   productCount: c.count,
 }))
@@ -82,7 +82,7 @@ export const products: Product[] = (catalogData.products as any[]).map((p) => {
     name: cleanTitle(p.title),
     category: primaryCatName,
     categorySlug: primaryCatSlug,
-    price: p.price_gbp || 3500,
+    price: p.price_usd || p.price_gbp || 4500,
     servingSize: activeIngredient || form,
     ingredients: activeIngredient ? [activeIngredient] : ['Pharmaceutical Grade Active Compound'],
     tags: {

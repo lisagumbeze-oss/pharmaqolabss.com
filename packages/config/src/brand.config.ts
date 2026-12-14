@@ -11,22 +11,22 @@ export const brand = {
   name: 'Pharmaqo',
 
   /** Legal / trading name */
-  legalName: 'Pharmaqo Supplements Ltd',
+  legalName: 'Pharmaqo Labs USA LLC',
 
   /** Short tagline used in meta tags and hero sections */
   tagline: 'Performance Fuel. Science Led.',
 
   /** Domain (no protocol) */
-  domain: 'pharmaqo.co.uk',
+  domain: 'pharmaqolabss.com',
 
   /** Full base URL */
-  url: 'https://pharmaqo.co.uk',
+  url: 'https://pharmaqolabss.com',
 
   /** Support contact */
   support: {
-    email: 'info@pharmaqo.co.uk',
-    phone: '+44 7447 412559',
-    whatsapp: '447447412559',
+    email: 'info@pharmaqolabss.com',
+    phone: '+1 (912) 838-9469',
+    whatsapp: '19128389469',
   },
 
   /** Social handles */
@@ -36,10 +36,10 @@ export const brand = {
   },
 
   /** ISO 4217 currency code */
-  currency: 'GBP',
+  currency: 'USD',
 
   /** Default locale */
-  locale: 'en-GB',
+  locale: 'en-US',
 
   /** Design tokens — also mirrored in Tailwind config */
   colors: {

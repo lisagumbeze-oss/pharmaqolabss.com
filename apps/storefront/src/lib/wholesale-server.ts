@@ -19,6 +19,12 @@ import {
   formatWholesalePrice,
 } from './wholesale'
 import {
+  getPaymentMethodShortLabel,
+  NON_CRYPTO_MIN_SUBTOTAL_MINOR,
+  normalizePaymentMethod,
+  type PaymentMethod,
+} from './payment-methods'
+import {
   ensureStoreTables,
   getPgPool,
   getStoreStorageStatus,
@@ -89,7 +95,7 @@ export interface WholesaleOrderRecord {
   postcode: string
   country: string
   deliveryMethod: 'standard' | 'express'
-  paymentMethod: 'bank_transfer' | 'crypto'
+  paymentMethod: PaymentMethod
   deliveryCostMinor: number
   vatMinor: number
   retailSubtotalMinor: number
@@ -688,7 +694,7 @@ export async function notifyOrderParties(
 
   const pricingConfig = getStorefrontWholesaleConfig(settings)
   const totalFormatted = formatWholesalePrice(order.totalMinor, pricingConfig)
-  const paymentLabel = order.paymentMethod === 'crypto' ? 'Crypto (-5%)' : 'Bank Transfer'
+  const paymentLabel = getPaymentMethodShortLabel(order.paymentMethod)
 
   await createAdminNotificationServer({
     type: 'order',
@@ -1000,7 +1006,7 @@ export interface CreateServerOrderInput {
   postcode: string
   country: string
   deliveryMethod: 'standard' | 'express'
-  paymentMethod?: 'bank_transfer' | 'crypto'
+  paymentMethod?: PaymentMethod
   items: { productId: string; variant?: string; quantity: number }[]
 }
 
@@ -1043,22 +1049,22 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
     }
   }
 
-  const countryCode = sanitizePlainText(input.country, 10).toUpperCase() || 'GB'
+  const countryCode = sanitizePlainText(input.country, 10).toUpperCase() || 'US'
   const deliveryMethod = input.deliveryMethod === 'express' ? 'express' : 'standard'
   const shippingDetails = getShippingDetails(countryCode)
-  const paymentMethod = input.paymentMethod === 'crypto' ? 'crypto' : 'bank_transfer'
-  if (paymentMethod === 'bank_transfer' && priced.subtotalMinor < 10000) {
+  const paymentMethod = normalizePaymentMethod(input.paymentMethod, 'bank_transfer')
+  if (paymentMethod !== 'crypto' && priced.subtotalMinor < NON_CRYPTO_MIN_SUBTOTAL_MINOR) {
     return {
       ok: false,
       error:
-        'Bank Transfer is only available on orders of £100.00 or more. Please select Cryptocurrency for orders under £100.00.',
+        'Orders under $100.00 are payable by Cryptocurrency only. Cash App, Zelle, Chime, and Bank Transfer become available on orders of $100.00 or more.',
     }
   }
   const cryptoDiscountMinor =
     paymentMethod === 'crypto' ? Math.round(priced.subtotalMinor * 0.05) : 0
   const discountedSubtotalMinor = priced.subtotalMinor - cryptoDiscountMinor
   const deliveryCostMinor = shippingDetails.methods[deliveryMethod].priceMinor
-  const vatMinor = Math.round(discountedSubtotalMinor * 0.2)
+  const vatMinor = 0
   const totalMinor = discountedSubtotalMinor + deliveryCostMinor + vatMinor
 
   const reference = `PQ-ORD-${crypto.randomInt(10000, 99999)}`
@@ -1139,7 +1145,7 @@ export interface UpdateOrderInput {
   postcode?: string
   country?: string
   deliveryMethod?: 'standard' | 'express'
-  paymentMethod?: 'bank_transfer' | 'crypto'
+  paymentMethod?: PaymentMethod
   items?: { productId: string; variant?: string; quantity: number }[]
 }
 
@@ -1192,20 +1198,18 @@ export async function updateOrderServer(
       : existingOrder.postcode
   const nextCountry =
     patch.country !== undefined
-      ? sanitizePlainText(patch.country, 10).toUpperCase() || existingOrder.country || 'GB'
-      : existingOrder.country || 'GB'
+      ? sanitizePlainText(patch.country, 10).toUpperCase() || existingOrder.country || 'US'
+      : existingOrder.country || 'US'
   const nextDeliveryMethod: 'standard' | 'express' =
     patch.deliveryMethod !== undefined
       ? patch.deliveryMethod === 'express'
         ? 'express'
         : 'standard'
       : existingOrder.deliveryMethod
-  const nextPaymentMethod: 'bank_transfer' | 'crypto' =
+  const nextPaymentMethod: PaymentMethod =
     patch.paymentMethod !== undefined
-      ? patch.paymentMethod === 'crypto'
-        ? 'crypto'
-        : 'bank_transfer'
-      : existingOrder.paymentMethod
+      ? normalizePaymentMethod(patch.paymentMethod, 'bank_transfer')
+      : normalizePaymentMethod(existingOrder.paymentMethod, 'bank_transfer')
 
   const needsRecalc =
     patch.items !== undefined ||
@@ -1256,7 +1260,7 @@ export async function updateOrderServer(
       nextPaymentMethod === 'crypto' ? Math.round(priced.subtotalMinor * 0.05) : 0
     const discountedSubtotalMinor = priced.subtotalMinor - cryptoDiscountMinor
     const deliveryCostMinor = shippingDetails.methods[nextDeliveryMethod].priceMinor
-    const vatMinor = Math.round(discountedSubtotalMinor * 0.2)
+    const vatMinor = 0
     const totalMinor = discountedSubtotalMinor + deliveryCostMinor + vatMinor
 
     updated = {

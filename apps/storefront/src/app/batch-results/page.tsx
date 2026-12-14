@@ -22,7 +22,7 @@ const verifiedReports: BatchReport[] = [
     productName: 'Whey Isolate 90 (Vanilla · 1kg)',
     manufactureDate: '02 Oct 2026',
     testDate: '14 Oct 2026',
-    lab: 'ALS Life Sciences UK (ISO 17025)',
+    lab: 'ALS Life Sciences USA (ISO 17025)',
     status: 'passed',
     purity: '91.4% (label claim 90%)',
     heavyMetals: 'Pass (< 0.05 mg/kg Pb, Cd, As)',
@@ -34,7 +34,7 @@ const verifiedReports: BatchReport[] = [
     productName: 'Creatine Monohydrate Pure (500g)',
     manufactureDate: '05 Oct 2026',
     testDate: '15 Oct 2026',
-    lab: 'Eurofins Scientific UK (ISO 17025)',
+    lab: 'Eurofins Scientific USA (ISO 17025)',
     status: 'passed',
     purity: '99.9% pure Creapure®',
     heavyMetals: 'Pass (Below detectable threshold)',
@@ -58,7 +58,7 @@ const verifiedReports: BatchReport[] = [
     productName: 'High-Stim Pre-Workout (Sour Apple)',
     manufactureDate: '10 Oct 2026',
     testDate: '20 Oct 2026',
-    lab: 'ALS Life Sciences UK (ISO 17025)',
+    lab: 'ALS Life Sciences USA (ISO 17025)',
     status: 'passed',
     purity: '300 mg caffeine confirmed',
     heavyMetals: 'Pass',
@@ -134,7 +134,7 @@ export default function BatchResultsPage() {
           </h1>
           <p className="text-base text-[#C9CDD2] max-w-xl">
             Every single batch produced by {brand.name} is independently tested by accredited
-            third-party UK laboratories for label accuracy, heavy metals, and banned substances.
+            third-party US laboratories for label accuracy, heavy metals, and banned substances.
           </p>
         </div>
       </section>

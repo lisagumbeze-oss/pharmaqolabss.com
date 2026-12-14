@@ -66,8 +66,8 @@ export default function CalculatorsPage() {
       why: 'Closes your protein gap',
       name: 'Whey Isolate 90',
       serving: `${proteinServing.servingsPerDay} serving a day · 27 g protein per serving · ${proteinServing.daysPerTub} days per tub`,
-      pricePence: 3499,
-      costPerDay: `about £${(proteinServing.costPerDayPence / 100).toFixed(2)} a day`,
+      pricePence: 4444,
+      costPerDay: `about $${(proteinServing.costPerDayPence / 100).toFixed(2)} a day`,
       tubColor: '#2B3440',
       variant: 'Vanilla · 1 kg',
     },
@@ -76,8 +76,8 @@ export default function CalculatorsPage() {
       why: 'Daily staple',
       name: 'Creatine Monohydrate Pure',
       serving: `${creatineServing.servingsPerDay} serving a day · 5 g per serving · ${creatineServing.daysPerTub} days per tub`,
-      pricePence: 1499,
-      costPerDay: `about £${(creatineServing.costPerDayPence / 100).toFixed(2)} a day`,
+      pricePence: 1904,
+      costPerDay: `about $${(creatineServing.costPerDayPence / 100).toFixed(2)} a day`,
       tubColor: '#5D0261',
       variant: '500 g · Creapure®',
     },
@@ -86,8 +86,8 @@ export default function CalculatorsPage() {
       why: 'Covers the basics',
       name: 'Daily Multivitamin Elite',
       serving: `${vitaminServing.servingsPerDay} serving a day · ${vitaminServing.daysPerTub} days per pack`,
-      pricePence: 1899,
-      costPerDay: `about £${(vitaminServing.costPerDayPence / 100).toFixed(2)} a day`,
+      pricePence: 2412,
+      costPerDay: `about $${(vitaminServing.costPerDayPence / 100).toFixed(2)} a day`,
       tubColor: '#5B6470',
       variant: '60 tablets · Vegan',
     },
@@ -329,7 +329,8 @@ export default function CalculatorsPage() {
                   </div>
                   <div className="flex flex-col min-w-[120px]">
                     <span className="text-lg font-bold text-[#0E1116]">
-                      £{(p.pricePence / 100).toFixed(2)}
+                      ${'$'}
+                      {(p.pricePence / 100).toFixed(2)}
                     </span>
                     <span className="text-xs text-[#5B6470]">{p.costPerDay}</span>
                   </div>
@@ -357,7 +358,8 @@ export default function CalculatorsPage() {
               <div>
                 <div className="text-xs text-[#C9CDD2]">Whole plan</div>
                 <div className="font-display font-bold text-2xl sm:text-4xl text-white">
-                  £{(totalPlanPricePence / 100).toFixed(2)} · about £
+                  ${'$'}
+                  {(totalPlanPricePence / 100).toFixed(2)} · about ${'$'}
                   {(totalCostPerDayPence / 100).toFixed(2)} a day
                 </div>
               </div>

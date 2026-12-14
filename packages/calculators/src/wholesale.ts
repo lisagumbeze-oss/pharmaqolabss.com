@@ -157,8 +157,8 @@ export const DEFAULT_TIERS: WholesaleTierRule[] = [
 export const DEFAULT_WHOLESALE_CONFIG: WholesalePricingConfig = {
   enabled: true,
   moq: 10,
-  currency: 'GBP',
-  locale: 'en-GB',
+  currency: 'USD',
+  locale: 'en-US',
   stackWithSale: false,
   stackWithCoupon: false,
   countAcrossVariants: true,

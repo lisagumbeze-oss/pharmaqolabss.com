@@ -16,7 +16,7 @@ export interface TrustBarProps {
 }
 
 const defaultItems: TrustItem[] = [
-  { icon: <TruckIcon />, label: 'Free UK Delivery £40+' },
+  { icon: <TruckIcon />, label: 'Free USA Delivery $50+' },
   { icon: <ShieldIcon />, label: 'Batch Tested' },
   { icon: <LockIcon />, label: 'Secure Payments' },
   { icon: <RefreshIcon />, label: '30-Day Returns' },

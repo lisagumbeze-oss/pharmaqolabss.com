@@ -11,7 +11,7 @@ export interface DeliveryMethodInfo {
 }
 
 export interface ShippingRegionDetails {
-  zone: 'uk' | 'europe' | 'worldwide'
+  zone: 'us' | 'north_america' | 'worldwide'
   label: string
   cityLabel: string
   postalLabel: string
@@ -25,20 +25,19 @@ export interface ShippingRegionDetails {
 
 /**
  * Priority shipping destinations:
- * 1. United Kingdom
- * 2. Top 5 European markets
- * 3. United States & Canada
+ * 1. United States (Domestic USPS / UPS / FedEx)
+ * 2. Canada & top international markets
  * Followed alphabetically by the remaining countries worldwide without duplicates.
  */
 const PRIORITY_COUNTRIES: CountryOption[] = [
-  { code: 'GB', name: 'United Kingdom (Royal Mail / DPD)' },
+  { code: 'US', name: 'United States (USPS / UPS / FedEx)' },
+  { code: 'CA', name: 'Canada' },
+  { code: 'GB', name: 'United Kingdom' },
+  { code: 'AU', name: 'Australia' },
   { code: 'DE', name: 'Germany' },
   { code: 'FR', name: 'France' },
   { code: 'NL', name: 'Netherlands' },
   { code: 'ES', name: 'Spain' },
-  { code: 'IE', name: 'Ireland (DPD Europe)' },
-  { code: 'US', name: 'United States' },
-  { code: 'CA', name: 'Canada' },
 ]
 
 const PRIORITY_CODES = new Set(PRIORITY_COUNTRIES.map((c) => c.code))
@@ -284,56 +283,57 @@ const EUROPEAN_CODES = new Set([
 ])
 
 export function getCountryName(countryCode: string): string {
-  const code = (countryCode || 'GB').trim().toUpperCase()
+  const code = (countryCode || 'US').trim().toUpperCase()
   const match = CHECKOUT_COUNTRIES.find((c) => c.code === code)
   return match ? match.name : code
 }
 
 export function getShippingDetails(countryCode: string): ShippingRegionDetails {
-  const code = (countryCode || 'GB').toUpperCase()
+  const code = (countryCode || 'US').toUpperCase()
 
-  if (code === 'GB') {
+  if (code === 'US') {
     return {
-      zone: 'uk',
-      label: 'UK Domestic Fulfillment',
-      cityLabel: 'Town / City',
-      postalLabel: 'Postcode',
-      postalPlaceholder: 'e.g. SW1A 1AA',
+      zone: 'us',
+      label: 'USA Domestic Fulfillment',
+      cityLabel: 'City / State',
+      postalLabel: 'ZIP Code',
+      postalPlaceholder: 'e.g. 10001',
       methods: {
         standard: {
-          name: 'Royal Mail Tracked 48',
-          shortName: 'Royal Mail 48',
-          eta: '2–3 business days',
+          name: 'USPS Priority Mail Tracked',
+          shortName: 'USPS Priority',
+          eta: '2–4 business days',
           priceMinor: 1500,
         },
         express: {
-          name: 'DPD Next Day Priority',
-          shortName: 'DPD Next Day',
-          eta: 'Next working day (order by 2pm)',
-          priceMinor: 3000,
+          name: 'UPS / FedEx Express Priority',
+          shortName: 'UPS / FedEx Express',
+          eta: '1–2 business days (order by 2pm EST)',
+          priceMinor: 3500,
         },
       },
     }
   }
 
-  if (EUROPEAN_CODES.has(code)) {
+  if (code === 'CA') {
     return {
-      zone: 'europe',
-      label: 'European Union & Europe Delivery',
-      cityLabel: 'Town / City',
-      postalLabel: 'Postcode / Postal Code',
-      postalPlaceholder: 'e.g. 75001',
-      regionNote: 'Includes EU/Europe tracked customs documentation via DPD Europe.',
+      zone: 'north_america',
+      label: 'Canada Delivery',
+      cityLabel: 'City / Province',
+      postalLabel: 'Postal Code',
+      postalPlaceholder: 'e.g. M5V 2T6',
+      regionNote:
+        'Includes tracked cross-border customs documentation from our US fulfillment center.',
       methods: {
         standard: {
-          name: 'DPD Europe Tracked Road',
-          shortName: 'DPD Europe',
-          eta: '4–6 business days',
+          name: 'USPS / UPS Tracked Canada',
+          shortName: 'USPS / UPS Canada',
+          eta: '4–7 business days',
           priceMinor: 2500,
         },
         express: {
-          name: 'DPD Europe Air Express',
-          shortName: 'DPD Air Express',
+          name: 'DHL / FedEx Express Priority',
+          shortName: 'DHL / FedEx Express',
           eta: '2–3 business days',
           priceMinor: 4500,
         },
@@ -341,9 +341,10 @@ export function getShippingDetails(countryCode: string): ShippingRegionDetails {
     }
   }
 
-  const postalLabel = code === 'US' ? 'ZIP Code' : 'Postal Code'
+  const postalLabel =
+    EUROPEAN_CODES.has(code) || code === 'GB' ? 'Postcode / Postal Code' : 'Postal Code'
   const postalPlaceholder =
-    code === 'US' ? 'e.g. 10001' : code === 'CA' ? 'e.g. M5V 2T6' : 'Postal code'
+    code === 'GB' ? 'e.g. SW1A 1AA' : EUROPEAN_CODES.has(code) ? 'e.g. 75001' : 'Postal code'
 
   return {
     zone: 'worldwide',
@@ -352,7 +353,7 @@ export function getShippingDetails(countryCode: string): ShippingRegionDetails {
     postalLabel,
     postalPlaceholder,
     regionNote:
-      'Dispatched via tracked international courier. Local import duties or taxes may apply upon arrival.',
+      'Dispatched from the USA via tracked international courier. Local import duties or taxes may apply upon arrival.',
     methods: {
       standard: {
         name: 'International Tracked Courier',
@@ -364,7 +365,7 @@ export function getShippingDetails(countryCode: string): ShippingRegionDetails {
         name: 'DHL Express Worldwide Priority',
         shortName: 'DHL Express',
         eta: '3–5 business days',
-        priceMinor: 6000,
+        priceMinor: 6500,
       },
     },
   }

@@ -368,7 +368,7 @@ export default function ProductView({ product, related }: ProductViewProps) {
                   </span>
                 </>
               )}
-              <span className="text-[11px]">/ unit excl. VAT</span>
+              <span className="text-[11px]">/ unit USD</span>
             </div>
           </div>
 
@@ -565,9 +565,10 @@ export default function ProductView({ product, related }: ProductViewProps) {
 
           {/* Guarantees */}
           <div className="flex flex-col gap-2 text-xs text-[#3D4650] border-t border-[#E3E1DA] pt-4">
-            <div>✓ Royal Mail Tracked 48 (£15) &amp; DPD Next Day (£30)</div>
+            <div>✓ USPS Priority Mail ($15) &amp; UPS / FedEx Express ($35)</div>
             <div>
-              ✓ EU delivery available · Bank Transfer &amp; Cryptocurrency (5% off) accepted
+              ✓ Worldwide delivery available · Cash App, Zelle, Chime, Bank Transfer ($100+) &amp;
+              Cryptocurrency (5% off) accepted
             </div>
             <div>✓ 30-day returns on unopened products</div>
           </div>
@@ -664,8 +665,8 @@ export default function ProductView({ product, related }: ProductViewProps) {
               <div className="text-sm leading-relaxed text-[#3D4650] space-y-3">
                 <p>Format / Administration: {product.servingSize || 'See packaging insert'}.</p>
                 <p>
-                  Dispatched in discreet, protective packaging with tracked UK &amp; EU courier
-                  options.
+                  Dispatched in discreet, protective packaging with tracked USA &amp; worldwide
+                  courier options.
                 </p>
               </div>
             )}

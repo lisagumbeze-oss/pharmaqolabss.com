@@ -6,7 +6,7 @@ import InternalLinkHub from '@/components/internal-link-hub'
 
 const CALC_TITLE = 'Macro, Calorie & Supplement Serving Calculators'
 const CALC_DESC =
-  'Calculate your daily calorie, protein, carbohydrate, and fat targets plus serving duration and cost-per-day estimates using our free UK fitness calculators.'
+  'Calculate your daily calorie, protein, carbohydrate, and fat targets plus serving duration and cost-per-day estimates using our free USA fitness calculators.'
 
 export const metadata = buildPageMetadata({
   title: CALC_TITLE,

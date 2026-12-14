@@ -7,7 +7,7 @@ import InternalLinkHub from '@/components/internal-link-hub'
 
 const TERMS_TITLE = 'Terms of Service'
 const TERMS_DESC =
-  'Terms of Service for Pharmaqo Supplements Ltd (pharmaqo.co.uk): UK GBP pricing with 20% VAT added at checkout, compliance, age restrictions, and governing law of England and Wales.'
+  'Terms of Service for Pharmaqo Labs USA LLC (pharmaqolabss.com): USD pricing, compliance, age restrictions, and governing law of the State of Delaware, USA.'
 
 export const metadata = buildPageMetadata({
   title: TERMS_TITLE,
@@ -54,10 +54,9 @@ export default function TermsPage() {
             1. Legal Nature of Products
           </h2>
           <p>
-            All products supplied by {brand.name} ({brand.legalName}) are legally classified dietary
-            food supplements under the UK Food Supplements Regulations 2003 (as amended) and
-            European Commission Directive 2002/46/EC. We do not sell prescription pharmaceuticals,
-            controlled substances, or hormonal formulations.
+            All products supplied by {brand.name} ({brand.legalName}) are offered in accordance with
+            applicable US federal and state dietary supplement labeling standards. We do not sell
+            prescription-only pharmaceuticals or unauthorized controlled substances.
           </p>
 
           <h2 className="font-display font-bold text-lg uppercase text-[#0E1116]">
@@ -67,14 +66,14 @@ export default function TermsPage() {
             Statements on this website and product packaging are factual representations of verified
             nutrient content. Food supplements must not be used as a substitute for a varied,
             balanced diet and a healthy lifestyle. If you are pregnant, nursing, taking prescription
-            medication, or have a diagnosed medical condition, consult your GP before use.
+            medication, or have a diagnosed medical condition, consult your physician before use.
           </p>
 
           <h2 className="font-display font-bold text-lg uppercase text-[#0E1116]">
             3. Age Restrictions for Stimulant Formulas
           </h2>
           <p>
-            In accordance with voluntary UK safety codes for high-caffeine sports nutrition
+            In accordance with US industry safety standards for high-caffeine sports nutrition
             products, purchasers of stimulant formulas must be at least 21 years of age.
           </p>
 
@@ -82,9 +81,9 @@ export default function TermsPage() {
             4. Pricing and Governing Law
           </h2>
           <p>
-            All prices are quoted in GBP (£) excluding UK Value Added Tax (VAT); 20% UK VAT is
-            calculated and added to the order total at checkout. Contracts for purchase are governed
-            exclusively by the laws of England and Wales.
+            All prices are quoted in US Dollars (USD / $). Shipping is calculated at checkout based
+            on destination and courier tier. Contracts for purchase are governed exclusively by the
+            laws of the State of Delaware, United States.
           </p>
         </div>
       </div>

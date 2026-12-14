@@ -13,9 +13,9 @@ import QuickAnswer from '@/components/quick-answer'
 import FaqSection from '@/components/faq-section'
 import InternalLinkHub from '@/components/internal-link-hub'
 
-const ABOUT_TITLE = 'About Pharmaqo — UK Formulation Standards & Lab Testing'
+const ABOUT_TITLE = 'About Pharmaqo — USA Formulation Standards & Lab Testing'
 const ABOUT_DESC =
-  'Learn about Pharmaqo Supplements Ltd in London, our UKAS ISO 17025 independent laboratory batch testing, and our transparent retail and wholesale standards.'
+  'Learn about Pharmaqo Labs USA LLC, our ISO/IEC 17025 independent laboratory batch testing, and our transparent retail and wholesale standards.'
 
 export const metadata = buildPageMetadata({
   title: ABOUT_TITLE,
@@ -71,8 +71,9 @@ export default function AboutPage() {
 
         <div className="bg-white border border-[#E3E1DA] rounded-2xl p-8 sm:p-10 flex flex-col gap-6 text-[#3D4650] leading-relaxed shadow-sm">
           <p className="text-lg font-medium text-[#0E1116]">
-            {brand.name} was founded in the UK with a single mandate: eliminate proprietary blends,
-            under-dosed ingredients, and opaque quality standards from the sports nutrition market.
+            {brand.name} operates in the United States with a single mandate: eliminate proprietary
+            blends, under-dosed ingredients, and opaque quality standards from the sports nutrition
+            market.
           </p>
 
           <h2 className="font-display font-bold text-2xl uppercase tracking-wider text-[#0E1116] mt-2">
@@ -94,7 +95,7 @@ export default function AboutPage() {
                 2. 100% Public Testing
               </h3>
               <p className="text-xs text-[#5B6470]">
-                We publish third-party UKAS ISO 17025 lab certificates for every single tub batch
+                We publish third-party ISO/IEC 17025 lab certificates for every single tub batch
                 produced.
               </p>
             </div>
@@ -103,16 +104,16 @@ export default function AboutPage() {
                 3. Label Facts Only
               </h3>
               <p className="text-xs text-[#5B6470]">
-                We avoid unverified miracle claims and adhere stringently to UK & EU Food
-                Supplements Regulations.
+                We avoid unverified miracle claims and adhere strictly to US dietary supplement
+                labeling standards.
               </p>
             </div>
           </div>
 
           <div className="border-t border-[#E3E1DA] pt-6 flex flex-wrap gap-4 items-center justify-between">
             <span className="text-xs text-[#5B6470]">
-              {brand.legalName} · 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ · Last
-              updated {LAST_UPDATED_ISO}.
+              {brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA · Last updated{' '}
+              {LAST_UPDATED_ISO}.
             </span>
             <Link
               href="/batch-results"

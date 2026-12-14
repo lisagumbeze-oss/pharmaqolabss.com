@@ -68,7 +68,7 @@ export default function Header() {
             </button>
           </>
         ) : (
-          <span>Tracked UK &amp; EU delivery · Every batch independently lab tested</span>
+          <span>Tracked USA &amp; Worldwide delivery · Every batch independently lab tested</span>
         )}
       </div>
 
