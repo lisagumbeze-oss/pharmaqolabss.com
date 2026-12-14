@@ -1,0 +1,25 @@
+{
+  "campaignId": "winter-new-year-2026",
+  "occasionName": "Year-End & New Year Kickoff",
+  "generatedAt": "2026-12-14T18:42:00Z",
+  "assets": [
+    {
+      "type": "open_graph",
+      "src": "/promos/winter-new-year-2026/og-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "type": "social_post",
+      "src": "/promos/winter-new-year-2026/square-1080x1080.svg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "type": "story_whatsapp_status",
+      "src": "/promos/winter-new-year-2026/story-1080x1920.svg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

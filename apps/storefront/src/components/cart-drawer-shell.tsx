@@ -22,13 +22,18 @@ export default function CartDrawerShell() {
     freeDeliveryThreshold,
     wholesaleConfig,
     addItem,
+    activePromo,
+    promoResult,
   } = useCart()
 
   if (!isOpen) return null
 
-  const differencePence = freeDeliveryThreshold - subtotal
-  const isFreeDelivery = differencePence <= 0
-  const progressPercent = Math.min(100, Math.round((subtotal / freeDeliveryThreshold) * 100))
+  const differencePence = freeDeliveryThreshold > 0 ? freeDeliveryThreshold - subtotal : 0
+  const isFreeDelivery = freeDeliveryThreshold > 0 && differencePence <= 0
+  const progressPercent =
+    freeDeliveryThreshold > 0
+      ? Math.min(100, Math.round((subtotal / freeDeliveryThreshold) * 100))
+      : 0
 
   const crossSell = products[0]
 
@@ -73,31 +78,40 @@ export default function CartDrawerShell() {
         </div>
 
         {/* Free delivery threshold progress bar */}
-        <div className="border-b border-border bg-paper px-6 py-3.5">
-          <p className="text-xs font-medium text-ink">
-            {isFreeDelivery ? (
-              <span className="font-semibold text-[#5D0261]">
-                ✓ You have unlocked Free USA Delivery!
-              </span>
-            ) : (
+        {(freeDeliveryThreshold > 0 || totalSavings > 0) && (
+          <div className="border-b border-border bg-paper px-6 py-3.5">
+            {freeDeliveryThreshold > 0 && (
               <>
-                You are {formatWholesalePrice(differencePence, wholesaleConfig)} away from free USA
-                delivery
+                <p className="text-xs font-medium text-ink">
+                  {isFreeDelivery ? (
+                    <span className="font-semibold text-[#5D0261]">
+                      ✓ You have unlocked Free USA Standard Delivery!
+                    </span>
+                  ) : (
+                    <>
+                      Add {formatWholesalePrice(differencePence, wholesaleConfig)} more for Free USA
+                      Standard Delivery
+                    </>
+                  )}
+                </p>
+                <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-border">
+                  <div
+                    className="h-full bg-accent transition-all duration-300 ease-out"
+                    style={{ width: `${progressPercent}%` }}
+                  />
+                </div>
               </>
             )}
-          </p>
-          <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-border">
-            <div
-              className="h-full bg-accent transition-all duration-300 ease-out"
-              style={{ width: `${progressPercent}%` }}
-            />
+            {totalSavings > 0 && (
+              <p className="mt-2 text-xs font-bold text-[#5D0261]">
+                {promoResult.promoApplied
+                  ? `${activePromo?.occasionName || 'Seasonal'} savings active: `
+                  : 'Wholesale tier savings active: '}
+                −{formatWholesalePrice(totalSavings, wholesaleConfig)}
+              </p>
+            )}
           </div>
-          {totalSavings > 0 && (
-            <p className="mt-2 text-xs font-bold text-[#5D0261]">
-              Wholesale tier savings active: −{formatWholesalePrice(totalSavings, wholesaleConfig)}
-            </p>
-          )}
-        </div>
+        )}
 
         {/* Items list */}
         <div className="flex-1 overflow-y-auto px-6 divide-y divide-border">

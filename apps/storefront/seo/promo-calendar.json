@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-12-14T18:42:00Z",
+  "location": "United States (Wilmington, DE)",
+  "timezone": "America/New_York",
+  "season": "Northern Hemisphere Winter (2026–2027)",
+  "windowDays": 90,
+  "occasions": [
+    {
+      "id": "holiday-dispatch-cutoff-2026",
+      "name": "Holiday Shipping & Year-End Dispatch Window",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-23",
+      "type": "shopping",
+      "relevance": "high",
+      "leadTimeDays": 0,
+      "notes": "Immediate same-day dispatch cutoff (2:00 pm EST) for USPS Priority and UPS/FedEx Express before Christmas transit peak."
+    },
+    {
+      "id": "christmas-2026",
+      "name": "Christmas & Boxing Day Restock",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "type": "cultural",
+      "relevance": "medium",
+      "leadTimeDays": 3,
+      "notes": "Respectful seasonal messaging; self-restock & winter training focus."
+    },
+    {
+      "id": "new-year-kickoff-2027",
+      "name": "New Year Resolution & 2027 Training Kickoff",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-15",
+      "type": "shopping",
+      "relevance": "highest",
+      "leadTimeDays": 5,
+      "notes": "Peak annual demand window for strength, physique, SARMs, and cycle-prep catalog orders in the USA."
+    },
+    {
+      "id": "jan-payday-2027",
+      "name": "Mid-January & Month-End Payday Cycle",
+      "startDate": "2027-01-29",
+      "endDate": "2027-02-01",
+      "type": "payday",
+      "relevance": "medium",
+      "leadTimeDays": 3,
+      "notes": "Month-end US payroll cycle suited for multi-unit restocks."
+    },
+    {
+      "id": "presidents-day-2027",
+      "name": "Presidents' Day Long Weekend Sale",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-16",
+      "type": "national_holiday",
+      "relevance": "high",
+      "leadTimeDays": 7,
+      "notes": "Major US Q1 retail weekend (Presidents' Day is Monday, Feb 15, 2027)."
+    },
+    {
+      "id": "early-spring-prep-2027",
+      "name": "Early Spring Conditioning & Cut Prep",
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-14",
+      "type": "seasonal",
+      "relevance": "high",
+      "leadTimeDays": 7,
+      "notes": "Transition toward spring conditioning, fat burners, and PHARMAGRADE cutting stacks."
+    }
+  ]
+}

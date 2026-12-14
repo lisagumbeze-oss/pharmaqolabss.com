@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { useCart } from '@/context/cart-context'
 import { TubGraphic } from '@pharmaqo/ui'
 import { formatWholesalePrice } from '@/lib/wholesale'
+import { calculateSeasonalCartPromo } from '@/lib/promo'
 import { CHECKOUT_COUNTRIES, getShippingDetails } from '@/lib/countries'
 import {
   getPaymentMethodInstruction,
@@ -26,6 +27,7 @@ export default function CheckoutPage() {
     totalSavings,
     clearCart,
     wholesaleConfig,
+    activePromo,
   } = useCart()
 
   const [deliveryMethod, setDeliveryMethod] = useState<'standard' | 'express'>('standard')
@@ -59,9 +61,19 @@ export default function CheckoutPage() {
 
   const shippingDetails = getShippingDetails(country)
   const selectedDelivery = shippingDetails.methods[deliveryMethod]
+  const checkoutPromo = calculateSeasonalCartPromo(
+    {
+      retailSubtotalMinor: retailSubtotal,
+      wholesaleSubtotalMinor: pricedCart.subtotalMinor,
+      country,
+      deliveryMethod,
+      baseDeliveryCostMinor: selectedDelivery.priceMinor,
+    },
+    activePromo,
+  )
   const cryptoDiscountMinor = effectivePaymentMethod === 'crypto' ? Math.round(subtotal * 0.05) : 0
   const discountedSubtotalMinor = subtotal - cryptoDiscountMinor
-  const deliveryCostMinor = selectedDelivery.priceMinor
+  const deliveryCostMinor = checkoutPromo.effectiveDeliveryCostMinor
   const totalMinor = discountedSubtotalMinor + deliveryCostMinor
 
   const handlePlaceOrder = async (e: React.FormEvent) => {
@@ -659,7 +671,11 @@ export default function CheckoutPage() {
                       </span>
                     </div>
                     <div className="flex justify-between text-[#5D0261] font-bold">
-                      <span>Wholesale Tier Savings</span>
+                      <span>
+                        {checkoutPromo.promoApplied
+                          ? `${activePromo?.occasionName || 'Seasonal'} (${activePromo?.rules.spendDiscountPercent}% Off)`
+                          : 'Wholesale Tier Savings'}
+                      </span>
                       <span>−{formatWholesalePrice(totalSavings, wholesaleConfig)}</span>
                     </div>
                   </>
@@ -679,7 +695,9 @@ export default function CheckoutPage() {
                 <div className="flex justify-between">
                   <span>Delivery ({selectedDelivery.shortName})</span>
                   <span className="font-bold text-ink">
-                    {formatWholesalePrice(deliveryCostMinor, wholesaleConfig)}
+                    {deliveryCostMinor === 0
+                      ? 'Free ($0.00)'
+                      : formatWholesalePrice(deliveryCostMinor, wholesaleConfig)}
                   </span>
                 </div>
               </div>

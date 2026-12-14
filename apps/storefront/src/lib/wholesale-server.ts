@@ -12,6 +12,7 @@ import {
 import type { OrderLineTierSnapshot, WholesalePricingConfig } from '@pharmaqo/calculators'
 import { products, getProductByHandle } from './data'
 import { getShippingDetails } from './countries'
+import { calculateSeasonalCartPromo } from './promo'
 import {
   getStorefrontWholesaleConfig,
   priceStorefrontCart,
@@ -101,6 +102,8 @@ export interface WholesaleOrderRecord {
   retailSubtotalMinor: number
   subtotalMinor: number
   cryptoDiscountMinor: number
+  promoCampaignId?: string | null
+  promoDiscountMinor?: number
   savingsMinor: number
   totalMinor: number
   currency: string
@@ -1052,8 +1055,16 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
   const countryCode = sanitizePlainText(input.country, 10).toUpperCase() || 'US'
   const deliveryMethod = input.deliveryMethod === 'express' ? 'express' : 'standard'
   const shippingDetails = getShippingDetails(countryCode)
+  const promoResult = calculateSeasonalCartPromo({
+    retailSubtotalMinor: priced.retailSubtotalMinor,
+    wholesaleSubtotalMinor: priced.subtotalMinor,
+    country: countryCode,
+    deliveryMethod,
+    baseDeliveryCostMinor: shippingDetails.methods[deliveryMethod].priceMinor,
+  })
+  const effectiveSubtotalMinor = promoResult.effectiveSubtotalMinor
   const paymentMethod = normalizePaymentMethod(input.paymentMethod, 'bank_transfer')
-  if (paymentMethod !== 'crypto' && priced.subtotalMinor < NON_CRYPTO_MIN_SUBTOTAL_MINOR) {
+  if (paymentMethod !== 'crypto' && effectiveSubtotalMinor < NON_CRYPTO_MIN_SUBTOTAL_MINOR) {
     return {
       ok: false,
       error:
@@ -1061,9 +1072,9 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
     }
   }
   const cryptoDiscountMinor =
-    paymentMethod === 'crypto' ? Math.round(priced.subtotalMinor * 0.05) : 0
-  const discountedSubtotalMinor = priced.subtotalMinor - cryptoDiscountMinor
-  const deliveryCostMinor = shippingDetails.methods[deliveryMethod].priceMinor
+    paymentMethod === 'crypto' ? Math.round(effectiveSubtotalMinor * 0.05) : 0
+  const discountedSubtotalMinor = effectiveSubtotalMinor - cryptoDiscountMinor
+  const deliveryCostMinor = promoResult.effectiveDeliveryCostMinor
   const vatMinor = 0
   const totalMinor = discountedSubtotalMinor + deliveryCostMinor + vatMinor
 
@@ -1084,9 +1095,11 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
     deliveryCostMinor,
     vatMinor,
     retailSubtotalMinor: priced.retailSubtotalMinor,
-    subtotalMinor: priced.subtotalMinor,
+    subtotalMinor: effectiveSubtotalMinor,
     cryptoDiscountMinor,
-    savingsMinor: priced.totalSavingsMinor,
+    promoCampaignId: promoResult.campaignId,
+    promoDiscountMinor: promoResult.promoDiscountMinor,
+    savingsMinor: promoResult.totalSavingsMinor,
     totalMinor,
     currency: priced.currency,
     lines: priced.lines.map((line) => ({
@@ -1256,10 +1269,18 @@ export async function updateOrderServer(
 
     const priced = priceStorefrontCart(normalizedLines, pricingConfig)
     const shippingDetails = getShippingDetails(nextCountry)
+    const promoResult = calculateSeasonalCartPromo({
+      retailSubtotalMinor: priced.retailSubtotalMinor,
+      wholesaleSubtotalMinor: priced.subtotalMinor,
+      country: nextCountry,
+      deliveryMethod: nextDeliveryMethod,
+      baseDeliveryCostMinor: shippingDetails.methods[nextDeliveryMethod].priceMinor,
+    })
+    const effectiveSubtotalMinor = promoResult.effectiveSubtotalMinor
     const cryptoDiscountMinor =
-      nextPaymentMethod === 'crypto' ? Math.round(priced.subtotalMinor * 0.05) : 0
-    const discountedSubtotalMinor = priced.subtotalMinor - cryptoDiscountMinor
-    const deliveryCostMinor = shippingDetails.methods[nextDeliveryMethod].priceMinor
+      nextPaymentMethod === 'crypto' ? Math.round(effectiveSubtotalMinor * 0.05) : 0
+    const discountedSubtotalMinor = effectiveSubtotalMinor - cryptoDiscountMinor
+    const deliveryCostMinor = promoResult.effectiveDeliveryCostMinor
     const vatMinor = 0
     const totalMinor = discountedSubtotalMinor + deliveryCostMinor + vatMinor
 
@@ -1278,9 +1299,11 @@ export async function updateOrderServer(
       deliveryCostMinor,
       vatMinor,
       retailSubtotalMinor: priced.retailSubtotalMinor,
-      subtotalMinor: priced.subtotalMinor,
+      subtotalMinor: effectiveSubtotalMinor,
       cryptoDiscountMinor,
-      savingsMinor: priced.totalSavingsMinor,
+      promoCampaignId: promoResult.campaignId,
+      promoDiscountMinor: promoResult.promoDiscountMinor,
+      savingsMinor: promoResult.totalSavingsMinor,
       totalMinor,
       currency: priced.currency,
       lines: priced.lines.map((line) => ({

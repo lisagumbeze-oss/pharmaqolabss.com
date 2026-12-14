@@ -6,7 +6,8 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { brand } from '@/lib/brand'
 import { useCart } from '@/context/cart-context'
-import { trackWholesaleEvent } from '@/lib/analytics'
+import { trackPromoEvent, trackWholesaleEvent } from '@/lib/analytics'
+import { getActiveSeasonalPromo } from '@/lib/promo'
 
 const ANNOUNCEMENT_DISMISSED_KEY = 'pharmaqo_wholesale_announcement_dismissed_v1'
 
@@ -36,6 +37,7 @@ export default function Header() {
   }
 
   const maxDiscount = wholesaleConfig.tiers.reduce((m, t) => Math.max(m, t.discountPercent), 0)
+  const activePromo = getActiveSeasonalPromo()
 
   const navLinkClass = (active: boolean) =>
     `transition-colors ${active ? 'text-[#5D0261] font-semibold' : 'text-[#0E1116] hover:text-accent'}`
@@ -44,7 +46,31 @@ export default function Header() {
     <div className="sticky top-0 z-40 w-full flex flex-col">
       {/* Announcement bar (fixed min-h prevents CLS) */}
       <div className="bg-[#0E1116] text-[#F6F5F1] text-xs font-medium min-h-[36px] flex items-center justify-center px-10 relative tracking-wide">
-        {wholesaleConfig.enabled && !bannerDismissed ? (
+        {activePromo && !bannerDismissed ? (
+          <>
+            <Link
+              href="/deals"
+              onClick={() =>
+                trackPromoEvent('promo_click', {
+                  campaignId: activePromo.campaignId,
+                  location: 'announcement_bar',
+                })
+              }
+              className="hover:text-accent-on-dark transition-colors text-center"
+            >
+              <strong className="text-[#19C3A6]">{activePromo.badgeLabel}:</strong>{' '}
+              {activePromo.headline} — <span className="underline">View Deals</span>
+            </Link>
+            <button
+              type="button"
+              onClick={handleDismissBanner}
+              aria-label="Dismiss seasonal announcement"
+              className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center text-[#9CA3AF] hover:text-white rounded"
+            >
+              ✕
+            </button>
+          </>
+        ) : wholesaleConfig.enabled && !bannerDismissed ? (
           <>
             <Link
               href="/wholesale"
@@ -119,6 +145,21 @@ export default function Header() {
               />
               PHARMAGRADE
             </Link>
+            {activePromo && (
+              <Link
+                href="/deals"
+                onClick={() => {
+                  trackPromoEvent('promo_click', {
+                    campaignId: activePromo.campaignId,
+                    location: 'mobile_menu',
+                  })
+                  setMobileOpen(false)
+                }}
+                className="py-2 text-[#0B6B5B] font-bold"
+              >
+                Deals ({activePromo.occasionName})
+              </Link>
+            )}
             {wholesaleConfig.enabled && (
               <Link
                 href="/wholesale"
@@ -130,6 +171,24 @@ export default function Header() {
                 }`}
               >
                 Wholesale
+              </Link>
+            )}
+            {activePromo && (
+              <Link
+                href="/deals"
+                onClick={() =>
+                  trackPromoEvent('promo_click', {
+                    campaignId: activePromo.campaignId,
+                    location: 'header_nav',
+                  })
+                }
+                className={`inline-flex items-center px-3 py-1 rounded-full border font-semibold text-sm transition-colors ${
+                  pathname.startsWith('/deals')
+                    ? 'bg-[#19C3A6] text-[#0E1116] border-[#19C3A6]'
+                    : 'bg-[#0B6B5B]/10 border-[#0B6B5B]/30 text-[#0B6B5B] hover:bg-[#0B6B5B] hover:text-white'
+                }`}
+              >
+                Deals
               </Link>
             )}
             <Link
@@ -233,6 +292,21 @@ export default function Header() {
             aria-label="Mobile menu"
             className="md:hidden border-t border-[#E3E1DA] bg-white px-6 py-4 flex flex-col gap-2.5 font-display uppercase tracking-wider font-semibold text-sm"
           >
+            {activePromo && (
+              <Link
+                href="/deals"
+                onClick={() => {
+                  trackPromoEvent('promo_click', {
+                    campaignId: activePromo.campaignId,
+                    location: 'mobile_menu',
+                  })
+                  setMobileOpen(false)
+                }}
+                className="py-2 text-[#0B6B5B] font-bold"
+              >
+                Deals ({activePromo.occasionName})
+              </Link>
+            )}
             {wholesaleConfig.enabled && (
               <Link
                 href="/wholesale"
@@ -264,6 +338,24 @@ export default function Header() {
             >
               Shop All Products
             </Link>
+            {activePromo && (
+              <Link
+                href="/deals"
+                onClick={() =>
+                  trackPromoEvent('promo_click', {
+                    campaignId: activePromo.campaignId,
+                    location: 'header_nav',
+                  })
+                }
+                className={`inline-flex items-center px-3 py-1 rounded-full border font-semibold text-sm transition-colors ${
+                  pathname.startsWith('/deals')
+                    ? 'bg-[#19C3A6] text-[#0E1116] border-[#19C3A6]'
+                    : 'bg-[#0B6B5B]/10 border-[#0B6B5B]/30 text-[#0B6B5B] hover:bg-[#0B6B5B] hover:text-white'
+                }`}
+              >
+                Deals
+              </Link>
+            )}
             <Link
               href="/lab-test"
               className="min-h-[42px] flex items-center"

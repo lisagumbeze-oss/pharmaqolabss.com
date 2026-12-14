@@ -10,6 +10,8 @@ import Hero from '@/components/hero'
 import QuickAnswer from '@/components/quick-answer'
 import FaqSection from '@/components/faq-section'
 import InternalLinkHub from '@/components/internal-link-hub'
+import PromoCountdown from '@/components/promo-countdown'
+import { getActiveSeasonalPromo } from '@/lib/promo'
 import { TubGraphic } from '@pharmaqo/ui'
 
 export default function HomePage() {
@@ -176,6 +178,36 @@ export default function HomePage() {
       </section>
 
       {/* ── 3. Shop by Category ───────────────────────── */}
+      {(() => {
+        const activePromo = getActiveSeasonalPromo()
+        if (!activePromo) return null
+        return (
+          <section className="max-w-[1280px] w-full mx-auto px-6 sm:px-8 pt-10">
+            <div className="rounded-2xl bg-[#0E1116] text-[#F6F5F1] border border-[#2B3440] p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+              <div className="flex flex-col gap-2">
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="inline-flex items-center px-3 py-0.5 rounded-full bg-[#19C3A6]/15 border border-[#19C3A6]/40 font-display text-xs font-bold uppercase tracking-wider text-[#19C3A6]">
+                    {activePromo.badgeLabel} · {activePromo.occasionName}
+                  </span>
+                  <PromoCountdown endAt={activePromo.endAt} />
+                </div>
+                <h2 className="font-display font-bold text-2xl sm:text-3xl uppercase text-white">
+                  {activePromo.headline}
+                </h2>
+                <p className="text-xs sm:text-sm text-[#C9CDD2] max-w-2xl">
+                  {activePromo.subheadline}
+                </p>
+              </div>
+              <Link
+                href="/deals"
+                className="inline-flex items-center justify-center min-h-[48px] px-7 bg-accent text-white font-display font-bold text-xs uppercase tracking-wider rounded-md hover:bg-accent-bright transition-colors shrink-0"
+              >
+                Explore Seasonal Deals →
+              </Link>
+            </div>
+          </section>
+        )
+      })()}
       <section className="max-w-[1280px] w-full mx-auto px-6 sm:px-8 py-16 sm:py-20 flex flex-col gap-9">
         <div className="flex justify-between items-end flex-wrap gap-4">
           <h2 className="font-display font-bold text-xl sm:text-2xl uppercase tracking-[0.02em] text-[#0E1116]">

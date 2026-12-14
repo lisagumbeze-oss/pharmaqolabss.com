@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-12-14T18:42:00Z",
+  "campaigns": [
+    {
+      "campaignId": "winter-new-year-2026",
+      "occasionName": "Year-End & New Year Kickoff",
+      "startAt": "2026-12-14T00:00:00-05:00",
+      "endAt": "2027-01-15T23:59:59-05:00",
+      "status": "active",
+      "mechanics": [
+        "Spend $150.00+ -> 10% automatic order discount (best-of vs wholesale/sale, no double stack)",
+        "Free USA Standard Shipping (USPS Priority, saves $15.00) on orders $175.00+",
+        "Existing 5% Cryptocurrency checkout discount (BTC, USDT, USDC)"
+      ],
+      "results": null,
+      "lessons": "Initial seasonal promo engine launch; aligned cart/checkout/server free-shipping threshold from legacy $40 mismatch to real $175 threshold."
+    }
+  ]
+}

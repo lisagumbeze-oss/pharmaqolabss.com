@@ -13,6 +13,12 @@ import {
   resolveVariantBasePriceMinor,
 } from '@/lib/wholesale'
 import { trackWholesaleEvent } from '@/lib/analytics'
+import {
+  calculateSeasonalCartPromo,
+  getActiveSeasonalPromo,
+  type SeasonalCartPromoResult,
+  type SeasonalPromoConfig,
+} from '@/lib/promo'
 
 const STORAGE_KEY = 'pharmaqo_cart_v1'
 
@@ -49,7 +55,9 @@ interface CartContextValue {
   retailSubtotal: number // pre-discount retail subtotal in cents
   totalSavings: number // cents saved via bulk pricing
   hasBulkDiscount: boolean
-  freeDeliveryThreshold: number // cents ($50 = 5000)
+  freeDeliveryThreshold: number // cents ($175 = 17500 when promo active, 0 when off)
+  activePromo: SeasonalPromoConfig | null
+  promoResult: SeasonalCartPromoResult
 }
 
 const CartContext = createContext<CartContextValue | null>(null)
@@ -110,7 +118,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     }
   }, [rawItems, hydrated])
 
-  const freeDeliveryThreshold = 4000
+  const activePromo = useMemo(() => getActiveSeasonalPromo(), [])
+  const freeDeliveryThreshold = activePromo ? activePromo.rules.freeUsShippingMinMinor : 0
 
   const pricedCart = useMemo(() => {
     const inputs = rawItems.map((it) => {
@@ -149,9 +158,24 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     })
   }, [rawItems, pricedCart])
 
-  const subtotal = pricedCart.subtotalMinor
+  const promoResult = useMemo(
+    () =>
+      calculateSeasonalCartPromo(
+        {
+          retailSubtotalMinor: pricedCart.retailSubtotalMinor,
+          wholesaleSubtotalMinor: pricedCart.subtotalMinor,
+          country: 'US',
+          deliveryMethod: 'standard',
+          baseDeliveryCostMinor: 1500,
+        },
+        activePromo,
+      ),
+    [pricedCart.retailSubtotalMinor, pricedCart.subtotalMinor, activePromo],
+  )
+
+  const subtotal = promoResult.effectiveSubtotalMinor
   const retailSubtotal = pricedCart.retailSubtotalMinor
-  const totalSavings = pricedCart.totalSavingsMinor
+  const totalSavings = promoResult.totalSavingsMinor
   const itemCount = pricedCart.totalUnits
 
   const openCart = () => setIsOpen(true)
@@ -319,6 +343,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         totalSavings,
         hasBulkDiscount: pricedCart.hasBulkDiscount,
         freeDeliveryThreshold,
+        activePromo,
+        promoResult,
       }}
     >
       {children}

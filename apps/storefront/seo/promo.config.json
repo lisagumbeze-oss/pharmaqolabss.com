@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "campaignId": "winter-new-year-2026",
+  "slug": "/deals",
+  "occasionName": "Year-End & New Year Kickoff",
+  "badgeLabel": "WINTER OFFER",
+  "headline": "Spend $150+, Save 10% · Free USA Shipping at $175+",
+  "subheadline": "Automatic Year-End & New Year Kickoff savings on lab-tested USA formulations — plus an extra 5% off with Cryptocurrency at checkout.",
+  "timezone": "America/New_York",
+  "startAt": "2026-12-14T00:00:00-05:00",
+  "endAt": "2027-01-15T23:59:59-05:00",
+  "rules": {
+    "spendMinMinor": 15000,
+    "spendDiscountPercent": 10,
+    "freeUsShippingMinMinor": 17500,
+    "freeShippingCountry": "US",
+    "freeShippingMethod": "standard",
+    "maxDiscountPercent": 20,
+    "stackWithWholesale": false,
+    "stackWithSale": false,
+    "stackWithCrypto": true
+  },
+  "featuredHandles": [
+    "testosterone-c-200mg-pharmaqo-labs-amps",
+    "anavar-10mg-pharmaqo-labs",
+    "clomid-50mg-pharmaqo-labs",
+    "hcg-5000iu-pharmaqo-labs",
+    "proviron-pharmaqo-labs-50tab-25mg",
+    "tri-ester-test-400-pharmaqo-labs"
+  ],
+  "nextCampaignTeaser": "Mid-Winter & Presidents' Day Performance Event (Feb 2027)"
+}

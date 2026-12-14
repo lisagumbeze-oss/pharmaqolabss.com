@@ -21,10 +21,12 @@ export default function CartPage() {
     totalSavings,
     freeDeliveryThreshold,
     wholesaleConfig,
+    activePromo,
+    promoResult,
   } = useCart()
 
-  const differencePence = freeDeliveryThreshold - subtotal
-  const isFreeDelivery = differencePence <= 0
+  const differencePence = freeDeliveryThreshold > 0 ? freeDeliveryThreshold - subtotal : 0
+  const isFreeDelivery = freeDeliveryThreshold > 0 && differencePence <= 0
   const deliveryPence = isFreeDelivery ? 0 : 1500
   const totalPence = subtotal + deliveryPence
 
@@ -73,24 +75,33 @@ export default function CartPage() {
             {/* Items Column */}
             <div className="lg:col-span-2 bg-white border border-[#E3E1DA] rounded-xl p-6 sm:p-8 shadow-sm">
               {/* Free delivery banner */}
-              <div className="border border-[#E3E1DA] bg-paper rounded-lg p-4 mb-6">
-                <p className="text-xs font-semibold text-[#0E1116]">
-                  {isFreeDelivery ? (
-                    <span className="text-[#5D0261]">✓ You qualify for Free USA Delivery!</span>
-                  ) : (
-                    <>
-                      You are {formatWholesalePrice(differencePence, wholesaleConfig)} away from
-                      Free USA Delivery
-                    </>
-                  )}
-                </p>
-                <div className="mt-2 h-2 w-full rounded-full bg-[#E3E1DA] overflow-hidden">
-                  <div
-                    className="h-full bg-accent transition-all duration-300"
-                    style={{ width: `${Math.min(100, (subtotal / freeDeliveryThreshold) * 100)}%` }}
-                  />
+              {freeDeliveryThreshold > 0 && (
+                <div className="border border-[#E3E1DA] bg-paper rounded-lg p-4 mb-6">
+                  <p className="text-xs font-semibold text-[#0E1116]">
+                    {isFreeDelivery ? (
+                      <span className="text-[#5D0261]">
+                        ✓ You qualify for Free USA Standard Delivery!
+                      </span>
+                    ) : (
+                      <>
+                        Add {formatWholesalePrice(differencePence, wholesaleConfig)} more to unlock{' '}
+                        <strong>Free USA Standard Delivery</strong>
+                        {activePromo && promoResult.amountToSpendTierMinor > 0
+                          ? ` (or ${formatWholesalePrice(promoResult.amountToSpendTierMinor, wholesaleConfig)} for ${activePromo.rules.spendDiscountPercent}% off)`
+                          : ''}
+                      </>
+                    )}
+                  </p>
+                  <div className="mt-2 h-2 w-full rounded-full bg-[#E3E1DA] overflow-hidden">
+                    <div
+                      className="h-full bg-accent transition-all duration-300"
+                      style={{
+                        width: `${Math.min(100, (subtotal / freeDeliveryThreshold) * 100)}%`,
+                      }}
+                    />
+                  </div>
                 </div>
-              </div>
+              )}
 
               {pricedCart.stockErrors.length > 0 && (
                 <div
@@ -273,7 +284,11 @@ export default function CartPage() {
                       </span>
                     </div>
                     <div className="flex justify-between text-[#5D0261] font-bold">
-                      <span>Wholesale Tier Savings</span>
+                      <span>
+                        {promoResult.promoApplied
+                          ? `${activePromo?.occasionName || 'Seasonal'} (${activePromo?.rules.spendDiscountPercent}% Off)`
+                          : 'Wholesale Tier Savings'}
+                      </span>
                       <span>−{formatWholesalePrice(totalSavings, wholesaleConfig)}</span>
                     </div>
                   </>

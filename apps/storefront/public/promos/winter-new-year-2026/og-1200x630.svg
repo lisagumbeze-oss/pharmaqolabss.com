@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Pharmaqo Year-End &amp; New Year Kickoff: Spend $150+, Save 10% and Free USA Shipping at $175+">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1116"/>
+      <stop offset="55%" stop-color="#1A2029"/>
+      <stop offset="100%" stop-color="#5D0261"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="990" cy="290" r="190" fill="none" stroke="#19C3A6" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="990" cy="290" r="130" fill="none" stroke="#D98CE6" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="72" y="72" width="290" height="36" rx="18" fill="#19C3A6" fill-opacity="0.18" stroke="#19C3A6"/>
+  <text x="217" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#19C3A6" letter-spacing="2">WINTER · NEW YEAR KICKOFF</text>
+  <text x="72" y="195" font-family="Arial, sans-serif" font-size="60" font-weight="800" fill="#FFFFFF">SPEND $150+, SAVE 10%</text>
+  <text x="72" y="265" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#D98CE6">FREE USA SHIPPING AT $175+</text>
+  <text x="72" y="340" font-family="Arial, sans-serif" font-size="24" fill="#C9CDD2">Plus 5% extra off with Cryptocurrency · ISO/IEC 17025 lab verified</text>
+  <rect x="72" y="425" width="320" height="60" rx="8" fill="#5D0261"/>
+  <text x="232" y="463" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">PHARMAQOLABSS.COM/DEALS</text>
+  <text x="72" y="555" font-family="Arial, sans-serif" font-size="16" fill="#8E97A4">Valid Dec 14, 2026 – Jan 15, 2027 (EST) · Best-of vs 5–15% bulk tiers</text>
+</svg>

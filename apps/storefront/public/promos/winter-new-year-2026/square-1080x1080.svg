@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="Pharmaqo Winter &amp; New Year Kickoff Offer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1116"/>
+      <stop offset="60%" stop-color="#1A2029"/>
+      <stop offset="100%" stop-color="#5D0261"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <circle cx="880" cy="210" r="140" fill="none" stroke="#19C3A6" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="80" y="110" width="340" height="44" rx="22" fill="#19C3A6" fill-opacity="0.18" stroke="#19C3A6"/>
+  <text x="250" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#19C3A6" letter-spacing="2">YEAR-END &amp; NEW YEAR KICKOFF</text>
+  <text x="80" y="310" font-family="Arial, sans-serif" font-size="80" font-weight="800" fill="#FFFFFF">SPEND $150+</text>
+  <text x="80" y="405" font-family="Arial, sans-serif" font-size="80" font-weight="800" fill="#D98CE6">SAVE 10%</text>
+  <text x="80" y="510" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">+ Free USA Standard Shipping at $175+</text>
+  <text x="80" y="580" font-family="Arial, sans-serif" font-size="28" fill="#C9CDD2">+ Extra 5% off with BTC / USDT / USDC</text>
+  <rect x="80" y="720" width="440" height="72" rx="10" fill="#5D0261"/>
+  <text x="300" y="766" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">SHOP PHARMAQOLABSS.COM/DEALS</text>
+  <text x="80" y="950" font-family="Arial, sans-serif" font-size="20" fill="#8E97A4">Ends Jan 15, 2027 (EST) · Lab Tested · Tracked USA Dispatch</text>
+</svg>
