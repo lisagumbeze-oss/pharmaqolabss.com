@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { brand } from '@/lib/brand'
 
-const DISALLOWED_PATHS = ['/api/', '/admin/', '/checkout', '/cart', '/styleguide']
+const DISALLOWED_PATHS = ['/api/', '/admin', '/checkout', '/cart', '/styleguide']
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -16,6 +16,7 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: [
           'Googlebot',
           'Bingbot',
+          'Applebot',
           'OAI-SearchBot',
           'ChatGPT-User',
           'PerplexityBot',

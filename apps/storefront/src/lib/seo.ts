@@ -4,7 +4,7 @@ import { brand } from '@/lib/brand'
 export const SITE_URL = brand.url.replace(/\/+$/, '')
 export const ORG_ID = `${SITE_URL}/#organization`
 export const WEBSITE_ID = `${SITE_URL}/#website`
-export const LAST_UPDATED_ISO = '2026-12-10'
+export const LAST_UPDATED_ISO = '2026-12-14'
 
 export interface PageMetadataOptions {
   /** Page title WITHOUT brand suffix (root layout template appends `| Pharmaqo`) */
@@ -115,6 +115,14 @@ export function buildOrganizationAndWebsiteGraph(): Record<string, unknown> {
         publisher: {
           '@id': ORG_ID,
         },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: {
+            '@type': 'EntryPoint',
+            urlTemplate: `${SITE_URL}/shop?q={search_term_string}`,
+          },
+          'query-input': 'required name=search_term_string',
+        },
       },
     ],
   }
@@ -205,7 +213,7 @@ export function buildCollectionSchema(options: {
         position: idx + 1,
         name: item.name,
         url: buildAbsoluteUrl(item.path),
-        ...(item.image ? { image: item.image } : {}),
+        ...(item.image ? { image: buildAbsoluteUrl(item.image) } : {}),
       })),
     },
   }
@@ -222,12 +230,12 @@ export interface ProductSeoOverride {
  */
 export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
   'hcg-5000iu-pharmaqo-labs': {
-    title: 'Order HCG 5000iu Pharmaqo Labs USA — Lab Tested & Tracked',
+    title: 'HCG 5000iu Pharmaqo Labs USA — Lab Tested',
     description:
       'Order Pharmaqo Labs HCG 5000iu online in the USA with tracked USPS Priority or UPS/FedEx Express delivery, independent lab verification, and up to 15% bulk savings.',
   },
   'clenbuterol-pharmaqo-labs': {
-    title: 'Buy Clenbuterol 40mcg Tablets USA (Clenbolic) — Pharmaqo',
+    title: 'Buy Clenbuterol 40mcg Tablets USA (Clenbolic)',
     description:
       'Buy Pharmaqo Labs Clenbuterol 40mcg tablets (Clenbolic / Clen pills) online in the USA. Independently batch tested with tracked US & worldwide delivery and up to 15% bulk savings.',
   },
@@ -237,7 +245,7 @@ export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
       'Buy authentic Pharmaqo Labs Proviron 25mg (50 tablets, Mesterolone) online in the USA. Batch verified, tracked US & worldwide dispatch, and 5–15% bulk tier discounts.',
   },
   'mt-2-melanotan-10mg-pharmaqo-labs': {
-    title: 'MT-2 Melanotan 2 (10mg) — Pharmaqo Labs USA & Worldwide',
+    title: 'MT-2 Melanotan 2 (10mg) USA — Pharmaqo Labs',
     description:
       'Order Pharmaqo Labs MT-2 (Melanotan 2, 10mg) with tracked USPS/UPS USA & worldwide delivery, public batch lab reports, and bulk tier savings up to 15%.',
   },
@@ -267,12 +275,12 @@ export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
       'Shop authentic Pharmaqo Labs Primobolan Depot online in the USA. Independent lab test verification, tracked US & worldwide delivery, and automatic bulk tier discounts.',
   },
   'testosterone-e-300mg-pharmaqo-labs-amps': {
-    title: 'Testosterone E 300 (300mg/ml Amps) USA — Pharmaqo Labs',
+    title: 'Testosterone E 300mg/ml Amps USA — Lab Tested',
     description:
       'Order Pharmaqo Labs Testosterone E 300mg/ml ampoules in the USA. Batch tested for purity and potency with tracked US & worldwide courier dispatch and bulk pricing.',
   },
   'testosterone-c-200mg-pharmaqo-labs-amps': {
-    title: 'Testosterone C 200 (200mg/ml Amps) USA — Pharmaqo Labs',
+    title: 'Testosterone C 200mg/ml Amps USA — Lab Tested',
     description:
       'Shop Pharmaqo Labs Testosterone C 200mg/ml ampoules online in the USA. Independent lab verification, tracked US & worldwide delivery, and up to 15% wholesale savings.',
   },
@@ -282,7 +290,7 @@ export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
       'Order Pharmaqo Labs YK-11 5mg online in the USA. Lab-verified SARM formulation with tracked US & worldwide shipping and automatic 5–15% wholesale tier discounts.',
   },
   'clomid-50mg-pharmaqo-labs': {
-    title: 'Buy Clomid 50mg Online USA (Clomiphene) — Pharmaqo Labs',
+    title: 'Buy Clomid 50mg (Clomiphene) USA — Lab Tested',
     description:
       'Buy authentic Pharmaqo Labs Clomid 50mg tablets online in the USA. Independently batch tested for purity and potency with tracked US & worldwide delivery and 5–15% bulk savings.',
   },
@@ -292,7 +300,7 @@ export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
       'Order lab-tested Pharmaqo Labs Tamoxifen (Nolvadex) 20mg tablets online in the USA. Public batch lab reports, tracked US & worldwide courier dispatch, and automatic wholesale tiers.',
   },
   'halotestin-pharmaqo-labs-10mg-60tabs': {
-    title: 'Buy Halotestin 10mg Tablets USA (60 Tabs) — Pharmaqo',
+    title: 'Buy Halotestin 10mg (60 Tabs) USA — Lab Tested',
     description:
       'Check Pharmaqo Labs Halotestin 10mg (60 tablets) USD price and order online in the USA with independent lab verification, tracked US & worldwide delivery, and automatic 5–15% bulk discounts.',
   },
@@ -302,12 +310,12 @@ export const PRODUCT_SEO_OVERRIDES: Record<string, ProductSeoOverride> = {
       'Order Pharmaqo Labs Winstrol 100mg/ml injectable online in the USA. Transparent USD retail and bulk tier pricing, ISO/IEC 17025 lab testing, and tracked US & worldwide dispatch.',
   },
   'dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs': {
-    title: 'DHB 1-Testosterone Cypionate USA — Pharmaqo Labs',
+    title: 'DHB 1-Testosterone Cypionate USA — Lab Tested',
     description:
       'Shop Pharmaqo Labs DHB 1-Testosterone Cypionate online in the USA. Independently batch verified with tracked USPS & UPS/FedEx delivery and automatic bulk discounts up to 15%.',
   },
   'masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps': {
-    title: 'Buy Masteron Propionate 100mg Amps USA — Pharmaqo Labs',
+    title: 'Masteron Propionate 100mg Amps USA — Lab Tested',
     description:
       'Buy Pharmaqo Labs Masteron (Drostanolone Propionate 100mg/ml ampoules) online in the USA. Independent lab certificates, tracked US & worldwide delivery, and up to 15% bulk savings.',
   },

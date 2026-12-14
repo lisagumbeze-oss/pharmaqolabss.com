@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import type { Category, Product } from '@/lib/data'
@@ -34,6 +34,13 @@ export default function ShopCatalogClient({
   const [bulkOnly, setBulkOnly] = useState(false)
   const [search, setSearch] = useState('')
   const [sortBy, setSortBy] = useState<SortOption>('featured')
+
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.search).get('q')
+    if (query) {
+      setSearch(query)
+    }
+  }, [])
 
   const maxDiscount = useMemo(() => {
     return wholesaleConfig.tiers.reduce((m, t) => Math.max(m, t.discountPercent), 0)

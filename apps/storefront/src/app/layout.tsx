@@ -32,6 +32,10 @@ const DEFAULT_TITLE = 'Pharmaqo Labs USA — Official Storefront, Lab Tests & Bu
 const DEFAULT_DESCRIPTION =
   'Official Pharmaqo Labs USA storefront: browse 101 lab-tested formulations with public batch verification, 5–15% wholesale tier discounts, and tracked USA & worldwide delivery.'
 
+const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim()
+const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim()
+const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim()
+
 export const metadata: Metadata = {
   title: {
     default: DEFAULT_TITLE,
@@ -42,6 +46,14 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
+  ...(googleVerification || bingVerification
+    ? {
+        verification: {
+          ...(googleVerification ? { google: googleVerification } : {}),
+          ...(bingVerification ? { other: { 'msvalidate.01': bingVerification } } : {}),
+        },
+      }
+    : {}),
   openGraph: {
     type: 'website',
     locale: brand.locale,
@@ -103,6 +115,22 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             Smartsupp
           </a>
         </noscript>
+        {gaMeasurementId && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaMeasurementId)}`}
+              strategy="afterInteractive"
+            />
+            <Script id="ga4-init" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', ${JSON.stringify(gaMeasurementId)}, { anonymize_ip: true });
+              `}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   )

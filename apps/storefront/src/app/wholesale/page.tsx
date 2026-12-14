@@ -5,6 +5,7 @@ import { brand } from '@/lib/brand'
 import { categories, products } from '@/lib/data'
 import { getWholesalePricingConfigServer } from '@/lib/wholesale-server'
 import { formatWholesalePrice } from '@/lib/wholesale'
+import { buildPageMetadata } from '@/lib/seo'
 import JsonLd from '@/components/json-ld'
 import WholesaleBuilderShell from '@/components/wholesale-builder-shell'
 import WholesaleInquiryForm from '@/components/wholesale-inquiry-form'
@@ -15,28 +16,13 @@ import { getPageQuickAnswer } from '@/lib/quick-answer'
 
 const ogImageUrl = products.find((p) => Boolean(p.image))?.image
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: 'Wholesale & Bulk Orders — Save Up to 15%',
-  description:
-    'Order Pharmaqo Labs wholesale and bulk USA stock directly. Save 5% at 10+, 10% at 50+, and 15% at 100+ units with instant tier pricing and tracked shipping.',
-  alternates: {
-    canonical: '/wholesale',
-  },
-  openGraph: {
-    title: `Wholesale & Bulk Orders — Save Up to 15% | ${brand.name}`,
-    description:
-      'Public quantity-tier bulk pricing across 96 Pharmaqo Labs products. No trade login required.',
-    url: `${brand.url}/wholesale`,
-    type: 'website',
-    images: ogImageUrl ? [{ url: ogImageUrl, alt: `${brand.name} Wholesale Catalog` }] : undefined,
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: `Wholesale & Bulk Orders | ${brand.name}`,
-    description: 'Automatic wholesale quantity discounts up to 15% on Pharmaqo Labs stock in USD.',
-    images: ogImageUrl ? [ogImageUrl] : undefined,
-  },
-}
+  description: `Order Pharmaqo Labs wholesale and bulk USA stock directly across ${products.length} products. Save 5% at 10+, 10% at 50+, and 15% at 100+ units with tracked shipping.`,
+  path: '/wholesale',
+  image: ogImageUrl,
+  imageAlt: `${brand.name} Wholesale Catalog`,
+})
 
 export const dynamic = 'force-dynamic'
 

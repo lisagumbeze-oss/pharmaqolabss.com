@@ -2,7 +2,13 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { products, getProductByHandle, getProductsByCategory } from '@/lib/data'
 import { brand } from '@/lib/brand'
-import { ORG_ID, PRODUCT_SEO_OVERRIDES, buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo'
+import {
+  ORG_ID,
+  PRODUCT_SEO_OVERRIDES,
+  buildAbsoluteUrl,
+  buildBreadcrumbSchema,
+  buildPageMetadata,
+} from '@/lib/seo'
 import { getProductTiers, getStorefrontWholesaleConfig } from '@/lib/wholesale'
 import ProductView from '@/components/product-view'
 import QuickAnswer from '@/components/quick-answer'
@@ -16,7 +22,12 @@ interface ProductPageProps {
 }
 
 export async function generateStaticParams() {
-  return products.map((p) => ({ handle: p.handle })).concat(products.map((p) => ({ handle: p.id })))
+  const handles = new Set<string>()
+  for (const p of products) {
+    handles.add(p.handle)
+    handles.add(p.id)
+  }
+  return Array.from(handles, (handle) => ({ handle }))
 }
 
 export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
@@ -55,7 +66,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
     description: product.description,
     sku: product.handle,
     category: product.category,
-    image: product.images && product.images.length > 0 ? product.images : undefined,
+    image:
+      product.images && product.images.length > 0
+        ? product.images.map((img) => buildAbsoluteUrl(img))
+        : undefined,
     brand: {
       '@type': 'Brand',
       name: `${brand.name} Labs`,
@@ -86,9 +100,38 @@ export default async function ProductPage({ params }: ProductPageProps) {
               seller: { '@id': ORG_ID },
               hasMerchantReturnPolicy: {
                 '@type': 'MerchantReturnPolicy',
-                applicableCountry: ['GB', 'EU'],
+                applicableCountry: ['US', 'CA', 'GB', 'EU'],
                 returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
                 merchantReturnDays: 30,
+                returnMethod: 'https://schema.org/ReturnByMail',
+                returnFees: 'https://schema.org/FreeReturn',
+              },
+              shippingDetails: {
+                '@type': 'OfferShippingDetails',
+                shippingRate: {
+                  '@type': 'MonetaryAmount',
+                  value: '15.00',
+                  currency: config.currency,
+                },
+                shippingDestination: {
+                  '@type': 'DefinedRegion',
+                  addressCountry: 'US',
+                },
+                deliveryTime: {
+                  '@type': 'ShippingDeliveryTime',
+                  handlingTime: {
+                    '@type': 'QuantitativeValue',
+                    minValue: 0,
+                    maxValue: 1,
+                    unitCode: 'DAY',
+                  },
+                  transitTime: {
+                    '@type': 'QuantitativeValue',
+                    minValue: 2,
+                    maxValue: 4,
+                    unitCode: 'DAY',
+                  },
+                },
               },
               eligibleQuantity: {
                 '@type': 'QuantitativeValue',
@@ -108,9 +151,38 @@ export default async function ProductPage({ params }: ProductPageProps) {
             seller: { '@id': ORG_ID },
             hasMerchantReturnPolicy: {
               '@type': 'MerchantReturnPolicy',
-              applicableCountry: ['GB', 'EU'],
+              applicableCountry: ['US', 'CA', 'GB', 'EU'],
               returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
               merchantReturnDays: 30,
+              returnMethod: 'https://schema.org/ReturnByMail',
+              returnFees: 'https://schema.org/FreeReturn',
+            },
+            shippingDetails: {
+              '@type': 'OfferShippingDetails',
+              shippingRate: {
+                '@type': 'MonetaryAmount',
+                value: '15.00',
+                currency: config.currency,
+              },
+              shippingDestination: {
+                '@type': 'DefinedRegion',
+                addressCountry: 'US',
+              },
+              deliveryTime: {
+                '@type': 'ShippingDeliveryTime',
+                handlingTime: {
+                  '@type': 'QuantitativeValue',
+                  minValue: 0,
+                  maxValue: 1,
+                  unitCode: 'DAY',
+                },
+                transitTime: {
+                  '@type': 'QuantitativeValue',
+                  minValue: 2,
+                  maxValue: 4,
+                  unitCode: 'DAY',
+                },
+              },
             },
           },
   }
