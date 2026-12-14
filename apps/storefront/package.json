@@ -1,0 +1,49 @@
+{
+  "name": "storefront",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "prebuild": "node scripts/build-links.mjs && node scripts/build-questions.mjs && node scripts/build-quick-answers.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "links:build": "node scripts/build-links.mjs",
+    "links:check": "node scripts/check-links.mjs",
+    "questions:build": "node scripts/build-questions.mjs",
+    "questions:check": "node scripts/check-questions.mjs",
+    "quickanswers:build": "node scripts/build-quick-answers.mjs",
+    "quickanswers:check": "node scripts/check-quick-answers.mjs",
+    "blog:plan": "node scripts/blog-engine.mjs plan",
+    "blog:generate": "node scripts/blog-engine.mjs generate",
+    "blog:publish": "node scripts/blog-engine.mjs publish",
+    "blog:check": "node scripts/blog-engine.mjs check",
+    "blog:unpublish": "node scripts/blog-engine.mjs unpublish"
+  },
+  "dependencies": {
+    "@pharmaqo/calculators": "workspace:*",
+    "@pharmaqo/config": "workspace:*",
+    "@pharmaqo/ui": "workspace:*",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.0",
+    "pg": "^8.13.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "^15.1.0",
+    "eslint-config-prettier": "^9.1.0",
+    "postcss": "^8.4.49",
+    "prettier": "^3.4.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
