@@ -68,6 +68,35 @@ export function trackPromoEvent(
   window.dispatchEvent(new CustomEvent('pharmaqo:analytics', { detail: payload }))
 }
 
+export type SocialProofAnalyticsEvent =
+  | 'social_proof_view'
+  | 'social_proof_click'
+  | 'social_proof_dismiss'
+  | 'social_proof_purchase_attributed'
+
+export function trackSocialProofEvent(
+  event: SocialProofAnalyticsEvent,
+  params: Record<string, string | number | boolean | undefined> = {},
+): void {
+  if (typeof window === 'undefined') return
+  const payload = {
+    event,
+    ...params,
+    timestamp: new Date().toISOString(),
+  }
+  const win = window as unknown as {
+    dataLayer?: Record<string, unknown>[]
+    gtag?: (cmd: string, name: string, args: Record<string, unknown>) => void
+  }
+  if (Array.isArray(win.dataLayer)) {
+    win.dataLayer.push(payload)
+  }
+  if (typeof win.gtag === 'function') {
+    win.gtag('event', event, params)
+  }
+  window.dispatchEvent(new CustomEvent('pharmaqo:analytics', { detail: payload }))
+}
+
 const AI_REFERRER_SOURCES: { match: RegExp; source: string }[] = [
   { match: /(^|\.)chatgpt\.com$/i, source: 'chatgpt' },
   { match: /(^|\.)perplexity\.ai$/i, source: 'perplexity' },

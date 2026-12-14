@@ -39,6 +39,7 @@ export default function CheckoutPage() {
   const [city, setCity] = useState('')
   const [postcode, setPostcode] = useState('')
   const [country, setCountry] = useState('US')
+  const [socialProofOptOut, setSocialProofOptOut] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
   const [confirmedOrder, setConfirmedOrder] = useState<WholesaleOrderRecord | null>(null)
@@ -95,6 +96,7 @@ export default function CheckoutPage() {
           country,
           deliveryMethod,
           paymentMethod: effectivePaymentMethod,
+          socialProofOptOut,
           items: items.map((it) => ({
             productId: it.id,
             variant: it.variant || 'Standard',
@@ -600,6 +602,19 @@ export default function CheckoutPage() {
                   {submitError}
                 </div>
               )}
+
+              <label className="flex items-start gap-3 rounded-xl border border-[#E3E1DA] bg-white px-4 py-3 text-xs text-[#3D4650] cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={socialProofOptOut}
+                  onChange={(e) => setSocialProofOptOut(e.target.checked)}
+                  className="mt-0.5 h-4 w-4 accent-[#0E1116]"
+                />
+                <span>
+                  Do not include my purchase in public recent-order notices (anonymized product and
+                  general region only).
+                </span>
+              </label>
 
               <button
                 type="submit"

@@ -10,6 +10,7 @@ import MobileBottomNav from '@/components/mobile-bottom-nav'
 import BackToTop from '@/components/back-to-top'
 import ScrollToTopOnLoad from '@/components/scroll-to-top'
 import MotionProvider from '@/components/motion-provider'
+import SocialProofToast from '@/components/social-proof-toast'
 import { CartProvider } from '@/context/cart-context'
 import CartDrawerShell from '@/components/cart-drawer-shell'
 import JsonLd from '@/components/json-ld'
@@ -97,6 +98,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Footer />
           <MobileBottomNav />
           <BackToTop />
+          <SocialProofToast />
           <CartDrawerShell />
         </CartProvider>
         {/* Smartsupp Live Chat script */}

@@ -107,6 +107,7 @@ export interface WholesaleOrderRecord {
   savingsMinor: number
   totalMinor: number
   currency: string
+  socialProofOptOut?: boolean
   lines: WholesaleOrderLineRecord[]
   createdAt: string
 }
@@ -1010,6 +1011,7 @@ export interface CreateServerOrderInput {
   country: string
   deliveryMethod: 'standard' | 'express'
   paymentMethod?: PaymentMethod
+  socialProofOptOut?: boolean
   items: { productId: string; variant?: string; quantity: number }[]
 }
 
@@ -1102,6 +1104,7 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
     savingsMinor: promoResult.totalSavingsMinor,
     totalMinor,
     currency: priced.currency,
+    socialProofOptOut: Boolean(input.socialProofOptOut),
     lines: priced.lines.map((line) => ({
       productId: line.productId,
       productName: line.productName,
