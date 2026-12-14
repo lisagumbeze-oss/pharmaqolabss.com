@@ -232,7 +232,7 @@ export default function CheckoutPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-md bg-[#0E1116] text-[#F6F5F1] font-display font-bold text-xs uppercase tracking-wider hover:bg-black transition-colors"
               >
-                Contact on WhatsApp (+1 912 838 9469) →
+                Contact on WhatsApp →
               </a>
             )}
           </div>
@@ -349,7 +349,7 @@ export default function CheckoutPage() {
                       autoComplete="tel"
                       value={customerPhone}
                       onChange={(e) => setCustomerPhone(e.target.value)}
-                      placeholder="+1 (912) 838-9469"
+                      placeholder="+1 (555) 123-4567"
                       className="w-full h-12 border border-[#CFCDC5] rounded-md px-4 text-sm bg-white focus:outline-none focus:border-accent"
                     />
                   </div>
@@ -561,8 +561,7 @@ export default function CheckoutPage() {
                                 Save <strong className="text-[#5D0261]">5%</strong> ( −
                                 {formatWholesalePrice(Math.round(subtotal * 0.05), wholesaleConfig)}
                                 ) when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details
-                                will be shared via WhatsApp (+1 (912) 838-9469, WhatsApp only) or
-                                email after placing your order.
+                                will be shared via WhatsApp or email after placing your order.
                               </>
                             ) : (
                               opt.checkoutDescription

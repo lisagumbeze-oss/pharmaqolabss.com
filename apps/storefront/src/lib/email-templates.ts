@@ -168,7 +168,7 @@ function renderEmailLayout(options: LayoutOptions): string {
                 </tr>
                 <tr>
                   <td style="padding-top:14px;font-size:11px;line-height:1.6;color:#8D96A3;">
-                    Registered Office: 1209 Orange Street, Wilmington, DE 19801, USA · WhatsApp only: +1 (912) 838-9469 ·
+                    Registered Office: 1209 Orange Street, Wilmington, DE 19801, USA ·
                     <a href="${escapeHtml(siteUrl)}/shop" style="color:#C9CDD2;text-decoration:underline;">Shop</a> ·
                     <a href="${escapeHtml(siteUrl)}/wholesale" style="color:#C9CDD2;text-decoration:underline;">Wholesale</a> ·
                     <a href="${escapeHtml(siteUrl)}/lab-test" style="color:#C9CDD2;text-decoration:underline;">Lab Reports</a> ·
@@ -255,7 +255,7 @@ const ORDER_STATUS_META: Record<
   shipped: {
     label: 'Dispatched / Shipped',
     description:
-      'Your parcel has left our US fulfillment facility. Reply to this email or message WhatsApp (+1 (912) 838-9469) if you need courier updates.',
+      'Your parcel has left our US fulfillment facility. Reply to this email or message us on WhatsApp if you need courier updates.',
     badgeBg: '#DCFCE7',
     badgeText: '#166534',
   },

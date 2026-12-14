@@ -6,7 +6,7 @@ import InternalLinkHub from '@/components/internal-link-hub'
 
 const CONTACT_TITLE = 'Contact USA Support — Order, Batch & Wholesale Help'
 const CONTACT_DESC =
-  'Contact the Pharmaqo USA support team via email (info@pharmaqolabss.com) or WhatsApp only (+1 (912) 838-9469) for order queries, batch verification, or wholesale inquiries.'
+  'Contact the Pharmaqo USA support team via email (info@pharmaqolabss.com) or our on-site WhatsApp chat link for order queries, batch verification, or wholesale inquiries.'
 
 export const metadata = buildPageMetadata({
   title: CONTACT_TITLE,

@@ -228,7 +228,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="text-accent underline"
               >
-                {brand.support.phone} →
+                Chat on WhatsApp →
               </a>
             </div>
             <div>

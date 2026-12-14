@@ -99,7 +99,6 @@ export function buildOrganizationAndWebsiteGraph(): Record<string, unknown> {
             '@type': 'ContactPoint',
             contactType: 'customer support',
             email: brand.support.email,
-            telephone: brand.support.phone,
             areaServed: ['US', 'CA', 'GB', 'EU', 'Worldwide'],
             availableLanguage: ['English'],
           },

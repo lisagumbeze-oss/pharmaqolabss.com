@@ -130,8 +130,16 @@ export default function Footer() {
           </p>
           <div className="flex flex-wrap gap-4 justify-between items-center text-[11px]">
             <span>
-              © {currentYear} {brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA ·
-              WhatsApp only: {brand.support.phone}.
+              © {currentYear} {brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA ·{' '}
+              <a
+                href={`https://wa.me/${brand.support.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-white transition-colors"
+              >
+                Chat on WhatsApp
+              </a>
+              .
             </span>
             <div className="flex gap-5">
               <Link href="/terms" className="hover:text-white transition-colors">

@@ -335,14 +335,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
         ),
       )
       cmds.push(
-        pdfText(
-          `${brand.url} · ${brand.support.email} · WhatsApp only: ${brand.support.phone}`,
-          MARGIN_X,
-          PAGE_H - 61,
-          8.2,
-          'F1',
-          C_TEAL,
-        ),
+        pdfText(`${brand.url} · ${brand.support.email}`, MARGIN_X, PAGE_H - 61, 8.2, 'F1', C_TEAL),
       )
 
       cmds.push(
@@ -610,7 +603,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
     '• Orders under $100: Cryptocurrency only (BTC/USDT/USDC)',
     '• Crypto (BTC/USDT/USDC): Extra 5% off subtotal at checkout',
     `  Est. Total w/ 5% Crypto Discount: ${formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice)}`,
-    `• Support: ${brand.support.email} | WhatsApp: ${brand.support.phone}`,
+    `• Support: ${brand.support.email} | WhatsApp chat on ${brand.url}/contact`,
   ]
   let infoY = y - 34
   for (const il of infoLines) {

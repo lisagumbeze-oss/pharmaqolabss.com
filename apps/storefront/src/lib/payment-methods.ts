@@ -17,36 +17,36 @@ export const PAYMENT_METHOD_OPTIONS: PaymentMethodOption[] = [
     label: 'Cash App',
     shortLabel: 'Cash App',
     checkoutDescription:
-      'Pay fast via Cash App ($Cashtag). Payment details will be shared on WhatsApp (+1 (912) 838-9469) or email after placing your order.',
+      'Pay fast via Cash App ($Cashtag). Payment details will be shared on WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp (+1 (912) 838-9469, WhatsApp only) or email to receive our Cash App ($Cashtag) payment details.',
+      'Kindly contact us via WhatsApp or email to receive our Cash App ($Cashtag) payment details.',
   },
   {
     id: 'zelle',
     label: 'Zelle',
     shortLabel: 'Zelle',
     checkoutDescription:
-      'Pay directly from your US bank via Zelle. Recipient details will be shared on WhatsApp (+1 (912) 838-9469) or email after placing your order.',
+      'Pay directly from your US bank via Zelle. Recipient details will be shared on WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp (+1 (912) 838-9469, WhatsApp only) or email to receive our Zelle payment details.',
+      'Kindly contact us via WhatsApp or email to receive our Zelle payment details.',
   },
   {
     id: 'chime',
     label: 'Chime',
     shortLabel: 'Chime',
     checkoutDescription:
-      'Pay instantly via Chime Pay Anyone. Details will be shared on WhatsApp (+1 (912) 838-9469) or email after placing your order.',
+      'Pay instantly via Chime Pay Anyone. Details will be shared on WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp (+1 (912) 838-9469, WhatsApp only) or email to receive our Chime payment details.',
+      'Kindly contact us via WhatsApp or email to receive our Chime payment details.',
   },
   {
     id: 'bank_transfer',
     label: 'Bank Transfer',
     shortLabel: 'Bank Transfer',
     checkoutDescription:
-      'Pay via US domestic ACH / wire or international bank transfer. Details will be shared on WhatsApp (+1 (912) 838-9469) or email after placing your order.',
+      'Pay via US domestic ACH / wire or international bank transfer. Details will be shared on WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp (+1 (912) 838-9469, WhatsApp only) or email for bank transfer details after placing your order.',
+      'Kindly contact us via WhatsApp or email for bank transfer details after placing your order.',
   },
   {
     id: 'crypto',
@@ -54,9 +54,9 @@ export const PAYMENT_METHOD_OPTIONS: PaymentMethodOption[] = [
     shortLabel: 'Crypto (-5%)',
     badge: '5% OFF',
     checkoutDescription:
-      'Save 5% when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details will be shared via WhatsApp (+1 (912) 838-9469) or email after placing your order.',
+      'Save 5% when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details will be shared via WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp (+1 (912) 838-9469, WhatsApp only) or email to receive our cryptocurrency wallet details.',
+      'Kindly contact us via WhatsApp or email to receive our cryptocurrency wallet details.',
   },
 ]
 
@@ -95,7 +95,6 @@ export function getPaymentMethodInstruction(
 ): string {
   const found = PAYMENT_METHOD_OPTIONS.find((m) => m.id === method)
   const base =
-    found?.postOrderInstruction ||
-    'Kindly contact us via WhatsApp (+1 (912) 838-9469, WhatsApp only) or email for payment details.'
+    found?.postOrderInstruction || 'Kindly contact us via WhatsApp or email for payment details.'
   return `${base} Quote reference ${reference}.`
 }

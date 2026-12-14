@@ -1617,7 +1617,7 @@ export default function AdminDashboard({
                 <input
                   id="admin-wa"
                   type="text"
-                  placeholder="19128389469"
+                  placeholder="15551234567"
                   value={settings.whatsappNumber}
                   onChange={(e) => setSettings({ ...settings, whatsappNumber: e.target.value })}
                   className="w-full h-11 rounded-md border border-[#CFCDC5] px-3 text-sm"
