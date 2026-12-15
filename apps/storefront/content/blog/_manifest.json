@@ -1,5 +1,203 @@
 [
   {
+    "slug": "pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+    "topicId": "topic_pharmaqo_guide",
+    "title": "Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ",
+    "metaDescription": "Factual USA guide to Pharmaqo on pharmaqolabss.com: verified lab testing, 5–15% bulk discounts, and tracked USA & worldwide delivery.",
+    "excerpt": "Structured comparison of single-unit vs 10+/50+/100+ bulk tiers, USA & worldwide courier options, and payment methods for Pharmaqo. Verified against pharmaqolabss.com catalog data, ISO/IEC 17025 lab testing protocols, and current USA & worldwide shipping rates.",
+    "keyword": "Pharmaqo",
+    "secondaryKeywords": ["Pharmaqo Labs", "Pharmaqo Labs USA", "Pharmaqo USA"],
+    "intent": "navigational",
+    "contentType": "comparison-faq",
+    "targetPage": "/",
+    "category": "USA Storefront Guides",
+    "tags": ["Pharmaqo", "comparison-faq", "Pharmaqo Labs USA"],
+    "author": {
+      "name": "Pharmaqo Editorial Team",
+      "role": "USA Quality & Formulation Desk",
+      "bio": "USA-based catalog, laboratory verification, and fulfillment editorial desk for Pharmaqo Labs USA LLC (Wilmington, DE, USA).",
+      "url": "/about"
+    },
+    "aiAssistedDisclosure": true,
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "wordCount": 756,
+    "readingTimeMinutes": 4,
+    "images": {
+      "featured": {
+        "src": "/images/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq-featured.svg",
+        "width": 1200,
+        "height": 630,
+        "alt": "Editorial laboratory visual for Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ"
+      },
+      "inPost": {
+        "src": "/images/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq-guide.svg",
+        "width": 960,
+        "height": 540,
+        "alt": "Analytical quality verification diagram for Pharmaqo"
+      }
+    },
+    "quickAnswer": {
+      "question": "What should USA buyers verify about Pharmaqo on pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com (operated by Pharmaqo Labs USA LLC in the USA) supplies lab-tested Pharmaqo with public third-party ISO/IEC 17025 verification, automatic 5% to 15% bulk discounts from 10 units, and tracked USA USPS Priority ($15.00), UPS/FedEx Express ($35.00), and worldwide delivery. Review specifications and lab reports before ordering."
+    },
+    "sections": [
+      {
+        "heading": "Retail vs Automatic Bulk Tier Breakdown for Pharmaqo",
+        "body": "Planning unit costs accurately for Pharmaqo (Pharmaqo, USA Storefront Catalog) starts with understanding how our real-time volume brackets work. Rather than forcing buyers through manual trade applications, pharmaqolabss.com applies tiered discounts dynamically in the basket, on product pages, and inside the Bulk Order Builder. A single unit retails at $45.00+, while 10 units drop to 5% off each (5% basket reduction subtotal), 50 units drop to 10% off each (10% basket reduction subtotal), and 100+ units reach 15% off each (15% basket reduction subtotal).",
+        "table": {
+          "headers": [
+            "Quantity Tier",
+            "Unit Range",
+            "Automatic Reduction",
+            "Unit Rate (USD)",
+            "Example Bracket Total"
+          ],
+          "rows": [
+            ["Standard Retail", "1–9 units", "0%", "$45.00+", "$45.00+"],
+            ["Bulk Tier 1", "10–49 units", "5% automatic", "5% off", "5% basket reduction"],
+            ["Bulk Tier 2", "50–99 units", "10% automatic", "10% off", "10% basket reduction"],
+            ["Bulk Tier 3", "100+ units", "15% automatic", "15% off", "15% basket reduction"],
+            ["Pallet / Trade", "500+ units", "Custom quote", "Via /wholesale", "Bespoke allocation"]
+          ]
+        }
+      },
+      {
+        "heading": "Catalog Context: USA Storefront Catalog & Related Formulations",
+        "body": "Within the broader Pharmaqo Labs catalog of 101 stocked SKUs across 11 categories (PHARMAGRADE (5 items), Injectable Steroids (52 items), Oral Steroids (24 items), Bundle Deals (7 items), Sarms (5 items), Growth Hormone (2 items)), Pharmaqo stands out in the USA Storefront Catalog range as a Pharmaceutical-grade formulation featuring USA Storefront Catalog. Buyers building multi-SKU baskets frequently compare Pharmaqo alongside complementary catalog items such as Testosterone-E 300 – Test E ($53.33), Anavar 10mg ($59.68), Anavar 50mg ($104.01), Tri Ester Test 400 ($55.87), all of which share the same automatic 5% to 15% quantity thresholds and public batch verification standards.",
+        "table": {
+          "headers": ["Specification Key", "Verified Catalog Value"],
+          "rows": [
+            ["Category", "USA Storefront Catalog"],
+            ["Active Compound", "USA Storefront Catalog"],
+            ["Format", "Pharmaceutical-grade formulation"],
+            ["Storage", "cool, dry indoor storage away from sunlight"]
+          ]
+        }
+      },
+      {
+        "heading": "Stacking Rules: Sale Markdowns vs Cryptocurrency Savings",
+        "body": "To keep checkout calculations predictable, automatic bulk brackets do not double-stack onto promotional sale prices; instead, the cart engine automatically chooses whichever single unit price is lowest. However, choosing Cryptocurrency (BTC, USDT, or USDC) at checkout adds an extra 5% reduction across your entire basket subtotal and serves as the sole accepted payment rail for orders under $100.00. Orders totaling $100.00 or more also unlock Cash App, Zelle, Chime, and Bank Transfer.",
+        "bullets": [
+          "Lowest-price engine automatically compares sale rates against 5%, 10%, and 15% bulk tiers.",
+          "Extra 5% checkout savings on BTC, USDT, and USDC payments (required under $100.00).",
+          "Cash App, Zelle, Chime, and Bank Transfer enabled at $100.00+ via our on-site WhatsApp link."
+        ]
+      },
+      {
+        "heading": "Domestic USA, Canada, UK & Worldwide Courier Comparison",
+        "body": "Selecting the right shipping speed keeps inventory schedules tight. In-stock orders for Pharmaqo confirmed prior to 2:00 pm EST (same business day dispatch for in-stock USA orders) ship the same business day from US inventory. Domestic USA customers choose between economical USPS Priority Mail Tracked ($15.00, 2–4 business days) and rapid UPS / FedEx Express Priority ($35.00, 1–2 business days), while Canadian, UK, European, and global orders dispatch via tracked international couriers or DHL Express.",
+        "table": {
+          "headers": ["Destination", "Courier Service", "Transit Window", "Rate (USD)"],
+          "rows": [
+            ["USA", "USPS Priority Mail Tracked", "2–4 business days", "$15.00"],
+            [
+              "USA",
+              "UPS / FedEx Express Priority",
+              "1–2 business days (when ordered before 2 pm EST)",
+              "$35.00"
+            ],
+            [
+              "Canada",
+              "USPS / UPS Tracked Canada",
+              "4–7 business days (customs documentation included)",
+              "$25.00"
+            ],
+            [
+              "Canada",
+              "DHL / FedEx Express Priority",
+              "2–3 business days (customs documentation included)",
+              "$45.00"
+            ],
+            [
+              "UK, Europe & Worldwide",
+              "International Tracked Courier",
+              "7–12 business days (local import duties or taxes may apply)",
+              "$35.00"
+            ],
+            [
+              "UK, Europe & Worldwide",
+              "DHL Express Worldwide Priority",
+              "3–5 business days (local import duties or taxes may apply)",
+              "$65.00"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Pre-Checkout Verification & Compliance Checklist",
+        "body": "Before submitting your Pharmaqo order, double-check four essentials: verify whether adding one or two units unlocks the next 10, 50, or 100-unit discount tier; inspect relevant analytical certificates on /lab-test; confirm your shipping zone and courier rate; and note that all catalog details are provided purely for informational reference rather than medical guidance. Always consult a qualified healthcare professional and respect 18+ / 21+ age requirements."
+      },
+      {
+        "heading": "Returns, Invoice Support & USA Desk Turnaround",
+        "body": "Every order is billed transparently in USD ($) with a downloadable confirmation summary. Unopened containers retaining intact induction seals are eligible for 30 days from receipt returns upon authorization through info@pharmaqolabss.com. For 500+ unit wholesale pro-forma invoices or batch questions, contact info@pharmaqolabss.com or click our on-site WhatsApp button — our USA team answers within 24 business hours."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a trade login needed to access bulk pricing on Pharmaqo?",
+        "answer": "No. Automatic discounts of 5% (10–49 units), 10% (50–99 units), and 15% (100+ units) apply immediately inside the shopping cart and Bulk Order Builder with no approval wait."
+      },
+      {
+        "question": "Which payment options work for orders under and over $100.00?",
+        "answer": "Orders under $100.00 require Cryptocurrency (BTC, USDT, or USDC, which includes 5% off). Orders of $100.00 or more also accept Cash App, Zelle, Chime, and Bank Transfer."
+      },
+      {
+        "question": "Which courier delivers Pharmaqo fastest in the USA and abroad?",
+        "answer": "Within the USA, UPS / FedEx Express Priority ($35.00, 1–2 business days before 2 pm EST) is fastest. Internationally, DHL / FedEx Express handles Canada in 2–3 business days ($45.00) and DHL Express Worldwide reaches global destinations in 3–5 business days ($65.00)."
+      },
+      {
+        "question": "Does the 5% crypto checkout discount combine with bulk tier rates?",
+        "answer": "Yes. Your basket applies the qualifying 5%–15% bulk tier first, and paying via Cryptocurrency deducts an additional 5% from the subtotal at checkout."
+      }
+    ],
+    "internalLinks": [
+      {
+        "href": "/",
+        "anchor": "Pharmaqo"
+      },
+      {
+        "href": "/shop",
+        "anchor": "full Pharmaqo catalog"
+      },
+      {
+        "href": "/wholesale",
+        "anchor": "wholesale bulk tier pricing"
+      },
+      {
+        "href": "/lab-test",
+        "anchor": "Pharmaqo reviews"
+      },
+      {
+        "href": "/shipping",
+        "anchor": "tracked USA & worldwide delivery"
+      },
+      {
+        "href": "/batch-results",
+        "anchor": "is Pharmaqo legit"
+      }
+    ],
+    "outboundSources": [
+      {
+        "href": "https://pubchem.ncbi.nlm.nih.gov/",
+        "anchor": "NIH PubChem chemical compound database",
+        "domain": "pubchem.ncbi.nlm.nih.gov"
+      },
+      {
+        "href": "https://pubmed.ncbi.nlm.nih.gov/",
+        "anchor": "peer-reviewed studies indexed on PubMed",
+        "domain": "pubmed.ncbi.nlm.nih.gov"
+      },
+      {
+        "href": "https://www.fda.gov/food/dietary-supplements",
+        "anchor": "US FDA dietary supplement regulatory overview",
+        "domain": "www.fda.gov"
+      }
+    ],
+    "reciprocalLinks": [],
+    "claimsToVerify": []
+  },
+  {
     "slug": "how-to-verify-pharmaqo-batch-reports-authenticity-in-the-uk",
     "topicId": "topic_pharmaqo_informational",
     "title": "How to Verify Pharmaqo Batch Reports & Authenticity in the USA",
@@ -169,7 +367,12 @@
         "domain": "www.fda.gov"
       }
     ],
-    "reciprocalLinks": [],
+    "reciprocalLinks": [
+      {
+        "href": "/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+        "anchor": "Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ"
+      }
+    ],
     "claimsToVerify": []
   },
   {
@@ -384,6 +587,10 @@
       {
         "href": "/blog/how-to-verify-pharmaqo-batch-reports-authenticity-in-the-uk",
         "anchor": "How to Verify Pharmaqo Batch Reports & Authenticity in the USA"
+      },
+      {
+        "href": "/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+        "anchor": "Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ"
       }
     ],
     "claimsToVerify": []

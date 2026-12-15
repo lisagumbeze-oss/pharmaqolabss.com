@@ -2,7 +2,7 @@
   "version": 1,
   "mode": "provided",
   "keywordsHash": "e52166e0bc3c9ba5",
-  "updatedAt": "2026-12-14T12:02:04.551Z",
+  "updatedAt": "2026-12-15T11:17:20.917Z",
   "topics": [
     {
       "id": "topic_pharmaqo_commercial",
@@ -70,11 +70,14 @@
       ],
       "targetPage": "/",
       "priority": 1,
-      "status": "scheduled",
-      "publishAt": "2026-12-14",
+      "status": "published",
+      "publishAt": "2026-12-15",
       "week": 1,
-      "url": null,
-      "quarantineReasons": []
+      "url": "/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "quarantineReasons": [],
+      "publishedAt": "2026-12-15T11:17:20.914Z",
+      "wordCount": 756,
+      "gateResult": "passed"
     },
     {
       "id": "topic_pharmaqo-labs-review_commercial",

@@ -1,15 +1,15 @@
 # Pharmaqo Auto Blog — 12-Week Content Calendar
 
-- **Updated:** 2026-12-14T12:02:04.575Z
+- **Updated:** 2026-12-15T11:17:20.917Z
 - **Cadence:** 3 posts/week (Monday, Wednesday, Friday at 09:00 America/New_York)
 - **Automation Enabled:** `true` | **Require Approval:** `false`
-- **Totals:** 48 topics (2 published, 46 scheduled, 0 quarantined)
+- **Totals:** 48 topics (3 published, 45 scheduled, 0 quarantined)
 
 | Week | Publish Date | Status      | Type           | Primary Keyword         | Working Title                                                                                                                       | Target Page                                        |
 | ---: | ------------ | ----------- | -------------- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 |   W1 | 2026-12-10   | `published` | buying-guide   | Pharmaqo                | [Pharmaqo: USA Catalog Specs, Lab Verification & Bulk Pricing](/blog/pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing)       | `/`                                                |
 |   W1 | 2026-12-13   | `published` | how-to-verify  | Pharmaqo                | [How to Verify Pharmaqo Batch Reports & Authenticity in the USA](/blog/how-to-verify-pharmaqo-batch-reports-authenticity-in-the-uk) | `/`                                                |
-|   W1 | 2026-12-14   | `scheduled` | comparison-faq | Pharmaqo                | Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ                                                                          | `/`                                                |
+|   W1 | 2026-12-15   | `published` | comparison-faq | Pharmaqo                | [Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ](/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq)          | `/`                                                |
 |   W1 | 2026-12-16   | `scheduled` | buying-guide   | Pharmaqo Labs review    | Pharmaqo Labs review: USA Lab Verification & Bulk Specs                                                                             | `/lab-test`                                        |
 |   W1 | 2026-12-18   | `scheduled` | how-to-verify  | Pharmaqo Labs review    | Pharmaqo Labs review: How to Verify USA Batch Reports                                                                               | `/lab-test`                                        |
 |   W2 | 2026-12-21   | `scheduled` | comparison-faq | Pharmaqo Labs review    | Pharmaqo Labs review: USA Retail, Bulk Pricing & FAQ                                                                                | `/lab-test`                                        |

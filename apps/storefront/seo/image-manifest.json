@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:27:29.652Z",
+  "updatedAt": "2026-12-15T11:17:20.909Z",
   "images": [
     {
       "slug": "pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing",
@@ -480,6 +480,16 @@
       "generator": "branded-svg-fallback",
       "aiGenerated": false,
       "date": "2026-12-13"
+    },
+    {
+      "slug": "pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "src": "/images/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq-featured.svg",
+      "width": 1200,
+      "height": 630,
+      "alt": "Editorial laboratory visual for Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ",
+      "generator": "branded-svg-fallback",
+      "aiGenerated": false,
+      "date": "2026-12-15"
     }
   ]
 }

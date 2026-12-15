@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:02:04.575Z",
+  "updatedAt": "2026-12-15T11:17:20.917Z",
   "enabled": true,
   "requireApproval": false,
   "postsPerWeek": 3,
@@ -8,8 +8,8 @@
   "timezone": "America/New_York",
   "summary": {
     "total": 48,
-    "published": 2,
-    "scheduled": 46,
+    "published": 3,
+    "scheduled": 45,
     "quarantined": 0,
     "needsRefresh": 0
   },
@@ -54,16 +54,16 @@
     },
     {
       "week": 1,
-      "publishAt": "2026-12-14",
+      "publishAt": "2026-12-15",
       "topicId": "topic_pharmaqo_guide",
       "keyword": "Pharmaqo",
       "contentType": "comparison-faq",
       "workingTitle": "Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ",
       "targetPage": "/",
-      "status": "scheduled",
-      "url": null,
-      "wordCount": null,
-      "gateResult": null,
+      "status": "published",
+      "url": "/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "wordCount": 756,
+      "gateResult": "passed",
       "quarantineReasons": [],
       "promotionChecklist": [
         "Share guide in weekly newsletter",
