@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "inputHash": "74bf74d824fe7d64",
+  "inputHash": "4b6175d8e3fd5a12",
   "updatedAt": "2026-12-14",
   "summary": {
-    "totalUrls": 133,
-    "done": 126,
+    "totalUrls": 134,
+    "done": 127,
     "excluded": 7,
     "coveragePercent": 100
   },
@@ -2097,6 +2097,20 @@
       },
       "wordCount": 48,
       "source": "catalog.product + seo/facts.json",
+      "schemaOk": true,
+      "lastGenerated": "2026-12-14"
+    },
+    "/blog/pharmaqo-labs-review-usa-lab-verification-bulk-specs": {
+      "url": "/blog/pharmaqo-labs-review-usa-lab-verification-bulk-specs",
+      "templateType": "blog-post",
+      "status": "done",
+      "exclusionReason": null,
+      "id": "qa-blog-pharmaqo-labs-review-usa-lab-verification-bulk-specs",
+      "question": "What should USA buyers verify about Pharmaqo Labs review on pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com (operated by Pharmaqo Labs USA LLC in the USA) supplies lab-tested Pharmaqo Labs review with public third-party ISO/IEC 17025 verification, automatic 5% to 15% bulk discounts from 10 units, and tracked USA USPS Priority ($15.00), UPS/FedEx Express ($35.00), and worldwide delivery. Review specifications and lab reports before ordering.",
+      "link": null,
+      "wordCount": 49,
+      "source": "content/blog/pharmaqo-labs-review-usa-lab-verification-bulk-specs.json",
       "schemaOk": true,
       "lastGenerated": "2026-12-14"
     },

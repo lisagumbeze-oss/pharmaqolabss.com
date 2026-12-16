@@ -193,6 +193,11 @@
       "domain": "www.fda.gov"
     }
   ],
-  "reciprocalLinks": [],
+  "reciprocalLinks": [
+    {
+      "href": "/blog/pharmaqo-labs-review-usa-lab-verification-bulk-specs",
+      "anchor": "Pharmaqo Labs review: USA Lab Verification & Bulk Specs"
+    }
+  ],
   "claimsToVerify": []
 }

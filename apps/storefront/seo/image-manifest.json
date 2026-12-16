@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:17:20.909Z",
+  "updatedAt": "2026-12-16T22:07:47.455Z",
   "images": [
     {
       "slug": "pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing",
@@ -490,6 +490,16 @@
       "generator": "branded-svg-fallback",
       "aiGenerated": false,
       "date": "2026-12-15"
+    },
+    {
+      "slug": "pharmaqo-labs-review-usa-lab-verification-bulk-specs",
+      "src": "/images/blog/pharmaqo-labs-review-usa-lab-verification-bulk-specs-featured.svg",
+      "width": 1200,
+      "height": 630,
+      "alt": "Editorial laboratory visual for Pharmaqo Labs review: USA Lab Verification & Bulk Specs",
+      "generator": "branded-svg-fallback",
+      "aiGenerated": false,
+      "date": "2026-12-16"
     }
   ]
 }
