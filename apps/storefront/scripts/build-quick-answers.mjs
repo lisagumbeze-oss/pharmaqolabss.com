@@ -123,7 +123,7 @@ function buildProductQuickAnswer(prod, index, facts) {
     answer = `${name} is stocked on ${facts.brand.domain} for USA, UK, European, and worldwide tracked delivery at ${priceStr} per unit. ${specClause} Automatic bulk tiers reduce pricing to ${bulk100Price} at 100 units, with 5% off via Cryptocurrency. Compare options in the ${link.anchor} below.`
   } else if (variant === 2) {
     link = { href: '/wholesale', anchor: 'wholesale bulk tier pricing' }
-    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in ${catName}, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See ${link.anchor} below.`
+    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in ${catName}, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See ${link.anchor} below.`
   } else {
     link = { href: '/shipping', anchor: 'USA and worldwide shipping rates' }
     answer = `${facts.brand.domain} supplies ${name} in the ${catName} category at ${priceStr} per unit, dispatched same business day for USA orders before 2 pm EST. ${specClause} Independent third-party testing covers purity and potency. Review ${link.anchor} and 30-day unopened return terms before checkout.`
@@ -294,7 +294,7 @@ function main() {
     id: 'qa-faq',
     question: 'What are the most common questions about ordering from Pharmaqo USA?',
     answer:
-      'Customers most often ask how to verify tub batch codes, USA and worldwide courier rates (from $15.00 via USPS Priority or $35.00 UPS/FedEx Express), payment methods (Cash App, Zelle, Chime, Bank Transfer for $100+, and Crypto 5% off required under $100), and our 30-day returns. Read below or contact Pharmaqo USA support.',
+      'Customers most often ask how to verify tub batch codes, USA and worldwide courier rates (from $15.00 via USPS Priority or $35.00 UPS/FedEx Express), payment methods (Chime, Bank Transfer, Zelle, Gift Card for $100+, and Crypto 5% off required under $100), and our 30-day returns. Read below or contact Pharmaqo USA support.',
     link: { href: '/contact', anchor: 'contact Pharmaqo USA support' },
     source: 'seo/facts.json',
   })
@@ -303,7 +303,7 @@ function main() {
     id: 'qa-contact',
     question: 'How can I contact Pharmaqo USA customer support?',
     answer:
-      'Reach Pharmaqo Labs USA LLC via the online support form below, by email at info@pharmaqolabss.com, or through our on-site WhatsApp chat link for Cash App, Zelle, Chime, Bank Transfer, or Crypto payment details and order assistance. Our USA support desk responds within 24 business hours; check USA and worldwide shipping rates below.',
+      'Reach Pharmaqo Labs USA LLC via the online support form below, by email at info@pharmaqolabss.com, or through our on-site WhatsApp chat link for Chime, Bank Transfer, Zelle, Gift Card, or Crypto payment details and order assistance. Our USA support desk responds within 24 business hours; check USA and worldwide shipping rates below.',
     link: { href: '/shipping', anchor: 'USA and worldwide shipping rates' },
     source: 'seo/facts.json',
   })

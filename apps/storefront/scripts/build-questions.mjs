@@ -118,7 +118,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${opening} Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to ${cryptoPrice}; required for orders under $100.00), or Cash App, Zelle, Chime, or Bank Transfer on orders of $100.00 or more.`,
+        answer: `${opening} Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to ${cryptoPrice}; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.`,
         answerSource: qDef.answerSource,
         links: [
           { label: 'Shipping & Delivery Rates', href: '/shipping' },
@@ -316,7 +316,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${name} orders of $100.00 or more can be paid via Cash App, Zelle, Chime, Bank Transfer, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`,
+        answer: `${name} orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`,
         answerSource: qDef.answerSource,
         links: [{ label: 'Contact Support', href: '/contact' }],
       }
@@ -373,7 +373,7 @@ function buildCategoryFaqEntries(category, catProducts, readyQuestions, facts) {
         links = [{ label: 'Full Shipping & Returns Policy', href: '/shipping' }]
         break
       case 'q-0022':
-        answer = `For ${category.name} orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`
+        answer = `For ${category.name} orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`
         break
       case 'q-0023':
         answer = `Yes. Public bulk pricing on ${facts.brand.domain} requires no trade account or approval—increase any ${category.name} product quantity to 10+, 50+, or 100+ units for instant 5%–15% discounts, or request a 500+ unit quote via our wholesale page.`
@@ -424,7 +424,7 @@ function buildStaticPageFaqs(pageType, readyQuestions, facts) {
         links = [{ label: 'Wholesale Pricing', href: '/wholesale' }]
         break
       case 'q-0027':
-        answer = `For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Orders under $100.00 are payable by Cryptocurrency only.`
+        answer = `For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Orders under $100.00 are payable by Cryptocurrency only.`
         break
       case 'q-0028':
         answer = `Every production batch is independently screened under ISO/IEC 17025 standards for purity, potency, stability, and microbial safety. Review certificates on our Lab Test Results page or enter your 6-character batch code on the Batch Results lookup page.`
@@ -472,7 +472,7 @@ function buildStaticPageFaqs(pageType, readyQuestions, facts) {
         answer = `Our USA support team responds to email (${facts.brand.contact.email}) and contact form submissions within 24 business hours, and you can also message us directly via our WhatsApp chat button for fast order or payment assistance.`
         break
       case 'q-0040':
-        answer = `Yes. After placing your order on ${facts.brand.domain}, message our support team via our WhatsApp chat button with your order reference to receive Cash App, Zelle, Chime, Bank Transfer, or Crypto payment details, or ask product questions directly from any product page.`
+        answer = `Yes. After placing your order on ${facts.brand.domain}, message our support team via our WhatsApp chat button with your order reference to receive Chime, Bank Transfer, Zelle, Gift Card, or Crypto payment details, or ask product questions directly from any product page.`
         break
       case 'q-0041':
         answer = `For bulk orders of 500+ units or pallet loads, visit our Wholesale page and submit the wholesale inquiry form with your target SKUs and quantities, or message our team via WhatsApp for bespoke dispatch scheduling.`

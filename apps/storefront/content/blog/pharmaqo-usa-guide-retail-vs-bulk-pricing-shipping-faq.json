@@ -76,11 +76,11 @@
     },
     {
       "heading": "Stacking Rules: Sale Markdowns vs Cryptocurrency Savings",
-      "body": "To keep checkout calculations predictable, automatic bulk brackets do not double-stack onto promotional sale prices; instead, the cart engine automatically chooses whichever single unit price is lowest. However, choosing Cryptocurrency (BTC, USDT, or USDC) at checkout adds an extra 5% reduction across your entire basket subtotal and serves as the sole accepted payment rail for orders under $100.00. Orders totaling $100.00 or more also unlock Cash App, Zelle, Chime, and Bank Transfer.",
+      "body": "To keep checkout calculations predictable, automatic bulk brackets do not double-stack onto promotional sale prices; instead, the cart engine automatically chooses whichever single unit price is lowest. However, choosing Cryptocurrency (BTC, USDT, or USDC) at checkout adds an extra 5% reduction across your entire basket subtotal and serves as the sole accepted payment rail for orders under $100.00. Orders totaling $100.00 or more also unlock Chime, Bank Transfer, Zelle, and Gift Card.",
       "bullets": [
         "Lowest-price engine automatically compares sale rates against 5%, 10%, and 15% bulk tiers.",
         "Extra 5% checkout savings on BTC, USDT, and USDC payments (required under $100.00).",
-        "Cash App, Zelle, Chime, and Bank Transfer enabled at $100.00+ via our on-site WhatsApp link."
+        "Chime, Bank Transfer, Zelle, and Gift Card enabled at $100.00+ via our on-site WhatsApp link."
       ]
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "question": "Which payment options work for orders under and over $100.00?",
-      "answer": "Orders under $100.00 require Cryptocurrency (BTC, USDT, or USDC, which includes 5% off). Orders of $100.00 or more also accept Cash App, Zelle, Chime, and Bank Transfer."
+      "answer": "Orders under $100.00 require Cryptocurrency (BTC, USDT, or USDC, which includes 5% off). Orders of $100.00 or more also accept Chime, Bank Transfer, Zelle, and Gift Card."
     },
     {
       "question": "Which courier delivers Pharmaqo fastest in the USA and abroad?",

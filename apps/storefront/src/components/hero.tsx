@@ -468,7 +468,7 @@ export default function Hero() {
                     Crypto 5% Off
                   </div>
                   <p className="text-[11px] leading-snug text-[#5B6470] mt-0.5">
-                    Under $100: Crypto · $100+: Cash App, Zelle, Chime, Bank
+                    Under $100: Crypto · $100+: Chime, Bank, Zelle, Gift Card
                   </p>
                 </div>
               </div>

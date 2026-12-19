@@ -6,7 +6,7 @@ Questions that require any of the unverified facts below are marked `status: "ne
 
 - [ ] **Order tracking portal URL & tracking email timeline**: Exact URL or steps customers use to track USPS, UPS, FedEx, and DHL parcels after dispatch, and how many hours after dispatch tracking numbers are emailed.
 - [ ] **Customer support working hours**: Exact USA opening days/hours (e.g. Mon–Fri 9:00–17:00 EST) for email and WhatsApp responses.
-- [ ] **Refund processing timeframe**: Exact number of business days for Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency refunds after a returned parcel is received.
+- [ ] **Refund processing timeframe**: Exact number of business days for Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency refunds after a returned parcel is received.
 - [ ] **Discreet packaging details**: Exact packaging specification (plain unbranded box/envelope, sender label format) if you want to answer packaging/privacy questions.
 - [ ] **Local pickup / physical retail store**: Confirm explicitly whether in-person collection is unavailable (online-only fulfillment from US warehouse/office address).
 - [ ] **Out-of-stock restock schedule**: Typical restock cadence or back-in-stock notification availability.

@@ -38,7 +38,7 @@
   },
   "quickAnswer": {
     "question": "What catalog specs, bulk tiers, and shipping options does Pharmaqo USA offer?",
-    "answer": "Pharmaqo Labs USA LLC (Wilmington, DE) stocks 101 lab-tested Pharmaqo Labs products across 11 categories in USD on pharmaqolabss.com with automatic 5% to 15% bulk discounts from 10 units. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off), with tracked USA, Canada, UK, European, and worldwide delivery."
+    "answer": "Pharmaqo Labs USA LLC (Wilmington, DE) stocks 101 lab-tested Pharmaqo Labs products across 11 categories in USD on pharmaqolabss.com with automatic 5% to 15% bulk discounts from 10 units. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off), with tracked USA, Canada, UK, European, and worldwide delivery."
   },
   "sections": [
     {
@@ -133,10 +133,10 @@
     },
     {
       "heading": "Payment Methods, 5% Crypto Discount & 30-Day Returns",
-      "body": "Checkout on pharmaqolabss.com supports Cash App, Zelle, Chime, Bank Transfer (available on orders of $100 or more), and Cryptocurrency (BTC, USDT, or USDC). Selecting Cryptocurrency automatically applies an additional 5% checkout discount on top of your basket subtotal and is required for orders under $100. Buyers choosing Cash App, Zelle, Chime, or Bank Transfer receive payment instructions via the on-site WhatsApp chat link or info@pharmaqolabss.com with their order reference. All unopened items in original sealed packaging with the safety induction seal intact are covered by a 30-day return policy; contact info@pharmaqolabss.com with your order reference to request return authorisation.",
+      "body": "Checkout on pharmaqolabss.com supports Chime, Bank Transfer, Zelle, Gift Card (available on orders of $100 or more), and Cryptocurrency (BTC, USDT, or USDC). Selecting Cryptocurrency automatically applies an additional 5% checkout discount on top of your basket subtotal and is required for orders under $100. Buyers choosing Chime, Bank Transfer, Zelle, or Gift Card receive payment instructions via the on-site WhatsApp chat link or info@pharmaqolabss.com with their order reference. All unopened items in original sealed packaging with the safety induction seal intact are covered by a 30-day return policy; contact info@pharmaqolabss.com with your order reference to request return authorisation.",
       "bullets": [
         "Cryptocurrency (BTC, USDT, USDC): automatic 5% checkout discount (required for orders under $100).",
-        "Cash App, Zelle, Chime & Bank Transfer ($100+): quote your order reference via our on-site WhatsApp chat button or info@pharmaqolabss.com.",
+        "Chime, Bank Transfer, Zelle & Gift Card ($100+): quote your order reference via our on-site WhatsApp chat button or info@pharmaqolabss.com.",
         "30-day returns on unopened sealed items with full refund upon inspection."
       ]
     },
@@ -160,7 +160,7 @@
     },
     {
       "question": "What payment methods and return terms apply?",
-      "answer": "We accept Cash App, Zelle, Chime, and Bank Transfer on orders of $100+, plus Cryptocurrency (BTC, USDT, USDC with an automatic 5% discount, required under $100). Unopened sealed items qualify for 30-day returns."
+      "answer": "We accept Chime, Bank Transfer, Zelle, and Gift Card on orders of $100+, plus Cryptocurrency (BTC, USDT, USDC with an automatic 5% discount, required under $100). Unopened sealed items qualify for 30-day returns."
     }
   ],
   "internalLinks": [

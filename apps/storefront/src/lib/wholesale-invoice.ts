@@ -599,7 +599,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
     '• USA USPS Priority Tracked: $15.00 (2-4 business days)',
     '• USA UPS / FedEx Express: $35.00 (1-2 business days)',
     '• Canada / Worldwide Tracked: $25.00 - $65.00',
-    '• Orders $100+: Cash App, Zelle, Chime, Bank Transfer',
+    '• Orders $100+: Chime, Bank Transfer, Zelle, Gift Card',
     '• Orders under $100: Cryptocurrency only (BTC/USDT/USDC)',
     '• Crypto (BTC/USDT/USDC): Extra 5% off subtotal at checkout',
     `  Est. Total w/ 5% Crypto Discount: ${formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice)}`,

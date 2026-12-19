@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "inputHash": "4b6175d8e3fd5a12",
+  "inputHash": "d5b969a452270976",
   "updatedAt": "2026-12-14",
   "summary": {
     "totalUrls": 134,
@@ -152,7 +152,7 @@
       "exclusionReason": null,
       "id": "qa-faq",
       "question": "What are the most common questions about ordering from Pharmaqo USA?",
-      "answer": "Customers most often ask how to verify tub batch codes, USA and worldwide courier rates (from $15.00 via USPS Priority or $35.00 UPS/FedEx Express), payment methods (Cash App, Zelle, Chime, Bank Transfer for $100+, and Crypto 5% off required under $100), and our 30-day returns. Read below or contact Pharmaqo USA support.",
+      "answer": "Customers most often ask how to verify tub batch codes, USA and worldwide courier rates (from $15.00 via USPS Priority or $35.00 UPS/FedEx Express), payment methods (Chime, Bank Transfer, Zelle, Gift Card for $100+, and Crypto 5% off required under $100), and our 30-day returns. Read below or contact Pharmaqo USA support.",
       "link": {
         "href": "/contact",
         "anchor": "contact Pharmaqo USA support"
@@ -169,7 +169,7 @@
       "exclusionReason": null,
       "id": "qa-contact",
       "question": "How can I contact Pharmaqo USA customer support?",
-      "answer": "Reach Pharmaqo Labs USA LLC via the online support form below, by email at info@pharmaqolabss.com, or through our on-site WhatsApp chat link for Cash App, Zelle, Chime, Bank Transfer, or Crypto payment details and order assistance. Our USA support desk responds within 24 business hours; check USA and worldwide shipping rates below.",
+      "answer": "Reach Pharmaqo Labs USA LLC via the online support form below, by email at info@pharmaqolabss.com, or through our on-site WhatsApp chat link for Chime, Bank Transfer, Zelle, Gift Card, or Crypto payment details and order assistance. Our USA support desk responds within 24 business hours; check USA and worldwide shipping rates below.",
       "link": {
         "href": "/shipping",
         "anchor": "USA and worldwide shipping rates"
@@ -424,7 +424,7 @@
       "exclusionReason": null,
       "id": "qa-prod-anavar-50mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Anavar 50mg?",
-      "answer": "Anavar 50mg by Pharmaqo Labs retails at $104.01 in Oral Steroids, scaling to $98.81 at 10 units and $88.41 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Anavar 50mg by Pharmaqo Labs retails at $104.01 in Oral Steroids, scaling to $98.81 at 10 units and $88.41 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -492,7 +492,7 @@
       "exclusionReason": null,
       "id": "qa-prod-clenbuterol-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Clenbuterol (Clen) 40mg?",
-      "answer": "Clenbuterol (Clen) 40mg by Pharmaqo Labs retails at $41.26 in Oral Steroids, scaling to $39.20 at 10 units and $35.07 at 100 units. Its profile lists supplied as tablet. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Clenbuterol (Clen) 40mg by Pharmaqo Labs retails at $41.26 in Oral Steroids, scaling to $39.20 at 10 units and $35.07 at 100 units. Its profile lists supplied as tablet. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -560,7 +560,7 @@
       "exclusionReason": null,
       "id": "qa-prod-tamoxifen-nolvadex-20mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Tamoxifen / Nolvadex 20mg?",
-      "answer": "Tamoxifen / Nolvadex 20mg by Pharmaqo Labs retails at $44.32 in Oral Steroids, scaling to $42.10 at 10 units and $37.67 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Tamoxifen / Nolvadex 20mg by Pharmaqo Labs retails at $44.32 in Oral Steroids, scaling to $42.10 at 10 units and $37.67 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -628,7 +628,7 @@
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-e-200-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Trenbolone-E 200?",
-      "answer": "Trenbolone-E 200 by Pharmaqo Labs retails at $70.99 in Injectable Steroids, scaling to $67.44 at 10 units and $60.34 at 100 units. Its profile lists active compound Trenbolone Enanthate. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Trenbolone-E 200 by Pharmaqo Labs retails at $70.99 in Injectable Steroids, scaling to $67.44 at 10 units and $60.34 at 100 units. Its profile lists active compound Trenbolone Enanthate. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -696,7 +696,7 @@
       "exclusionReason": null,
       "id": "qa-prod-nandrodec-300-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Nandrodec 300?",
-      "answer": "Nandrodec 300 by Pharmaqo Labs retails at $55.75 in Injectable Steroids, scaling to $52.96 at 10 units and $47.39 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Nandrodec 300 by Pharmaqo Labs retails at $55.75 in Injectable Steroids, scaling to $52.96 at 10 units and $47.39 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -764,7 +764,7 @@
       "exclusionReason": null,
       "id": "qa-prod-anadrol-50mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Anadrol 50mg?",
-      "answer": "Anadrol 50mg by Pharmaqo Labs retails at $66.04 in Oral Steroids, scaling to $62.74 at 10 units and $56.13 at 100 units. Its profile lists active compound OXYMETHOLONE. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Anadrol 50mg by Pharmaqo Labs retails at $66.04 in Oral Steroids, scaling to $62.74 at 10 units and $56.13 at 100 units. Its profile lists active compound OXYMETHOLONE. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -832,7 +832,7 @@
       "exclusionReason": null,
       "id": "qa-prod-turinabol-10mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Turinabol 10mg?",
-      "answer": "Turinabol 10mg by Pharmaqo Labs retails at $62.10 in Oral Steroids, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Turinabol 10mg by Pharmaqo Labs retails at $62.10 in Oral Steroids, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Oral Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -900,7 +900,7 @@
       "exclusionReason": null,
       "id": "qa-prod-semaglutide-5mg-pharmaqo",
       "question": "What are the key details and bulk pricing for Semaglutide 5MG – PharmaQo?",
-      "answer": "Semaglutide 5MG – PharmaQo by Pharmaqo Labs retails at $109.11 in Injectable Steroids, scaling to $103.65 at 10 units and $92.74 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Semaglutide 5MG – PharmaQo by Pharmaqo Labs retails at $109.11 in Injectable Steroids, scaling to $103.65 at 10 units and $92.74 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -968,7 +968,7 @@
       "exclusionReason": null,
       "id": "qa-prod-bulking-tablets-stack-oral-only-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Bulking Tablets Stack (Oral only)?",
-      "answer": "Bulking Tablets Stack (Oral only) by Pharmaqo Labs retails at $143.36 in Bundle Deals, scaling to $136.19 at 10 units and $121.86 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Bulking Tablets Stack (Oral only) by Pharmaqo Labs retails at $143.36 in Bundle Deals, scaling to $136.19 at 10 units and $121.86 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1036,7 +1036,7 @@
       "exclusionReason": null,
       "id": "qa-prod-lgd-403-12mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for LGD 4033?",
-      "answer": "LGD 4033 by Pharmaqo Labs retails at $69.11 in Oral Steroids, scaling to $65.65 at 10 units and $58.74 at 100 units. Its profile lists supplied as oral capsules. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "LGD 4033 by Pharmaqo Labs retails at $69.11 in Oral Steroids, scaling to $65.65 at 10 units and $58.74 at 100 units. Its profile lists supplied as oral capsules. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1104,7 +1104,7 @@
       "exclusionReason": null,
       "id": "qa-prod-methyltrienolone-1mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Methyltrienolone 1mg?",
-      "answer": "Methyltrienolone 1mg by Pharmaqo Labs retails at $62.10 in Injectable Steroids, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Methyltrienolone 1mg by Pharmaqo Labs retails at $62.10 in Injectable Steroids, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1172,7 +1172,7 @@
       "exclusionReason": null,
       "id": "qa-prod-cutting-stack-injectable-tablets-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Cutting Stack (Injectable + Tablets)?",
-      "answer": "Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at $298.81 in Bundle Deals, scaling to $283.87 at 10 units and $253.99 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at $298.81 in Bundle Deals, scaling to $283.87 at 10 units and $253.99 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1240,7 +1240,7 @@
       "exclusionReason": null,
       "id": "qa-prod-cutting-tablets-stack-oral-only-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Cutting Tablets Stack (Oral only)?",
-      "answer": "Cutting Tablets Stack (Oral only) by Pharmaqo Labs retails at $236.82 in Bundle Deals, scaling to $224.98 at 10 units and $201.30 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Cutting Tablets Stack (Oral only) by Pharmaqo Labs retails at $236.82 in Bundle Deals, scaling to $224.98 at 10 units and $201.30 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1308,7 +1308,7 @@
       "exclusionReason": null,
       "id": "qa-prod-beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Beginners Cutting Stack (Injectable + Tablets)?",
-      "answer": "Beginners Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at $244.18 in Bundle Deals, scaling to $231.97 at 10 units and $207.55 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Beginners Cutting Stack (Injectable + Tablets) by Pharmaqo Labs retails at $244.18 in Bundle Deals, scaling to $231.97 at 10 units and $207.55 at 100 units. Stocked in the Bundle Deals range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1376,7 +1376,7 @@
       "exclusionReason": null,
       "id": "qa-prod-sarms-advanced-hardness-stack",
       "question": "What are the key details and bulk pricing for Sarms Advanced Hardness Stack?",
-      "answer": "Sarms Advanced Hardness Stack by Pharmaqo Labs retails at $165.10 in Fat Burner, scaling to $156.85 at 10 units and $140.34 at 100 units. Stocked in the Fat Burner range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Sarms Advanced Hardness Stack by Pharmaqo Labs retails at $165.10 in Fat Burner, scaling to $156.85 at 10 units and $140.34 at 100 units. Stocked in the Fat Burner range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1444,7 +1444,7 @@
       "exclusionReason": null,
       "id": "qa-prod-trt-formula-pharmaqo-labs-200-5mg",
       "question": "What are the key details and bulk pricing for TRT Formula – PharmaQo Labs [200.5mg]?",
-      "answer": "TRT Formula – PharmaQo Labs [200.5mg] by Pharmaqo Labs retails at $49.40 in Injectable Steroids, scaling to $46.93 at 10 units and $41.99 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "TRT Formula – PharmaQo Labs [200.5mg] by Pharmaqo Labs retails at $49.40 in Injectable Steroids, scaling to $46.93 at 10 units and $41.99 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1512,7 +1512,7 @@
       "exclusionReason": null,
       "id": "qa-prod-primobol-5mg-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Primobol 5mg?",
-      "answer": "Primobol 5mg by Pharmaqo Labs retails at $54.48 in Oral Steroids, scaling to $51.76 at 10 units and $46.31 at 100 units. Its profile lists supplied as oral tablets (5 mg per tablet). Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Primobol 5mg by Pharmaqo Labs retails at $54.48 in Oral Steroids, scaling to $51.76 at 10 units and $46.31 at 100 units. Its profile lists supplied as oral tablets (5 mg per tablet). Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1580,7 +1580,7 @@
       "exclusionReason": null,
       "id": "qa-prod-testoprop-100-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for TestoProp 100?",
-      "answer": "TestoProp 100 by Pharmaqo Labs retails at $41.78 in Injectable Steroids, scaling to $39.69 at 10 units and $35.51 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "TestoProp 100 by Pharmaqo Labs retails at $41.78 in Injectable Steroids, scaling to $39.69 at 10 units and $35.51 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1648,7 +1648,7 @@
       "exclusionReason": null,
       "id": "qa-prod-bpc-157-pharmaqo-labs-5mg",
       "question": "What are the key details and bulk pricing for BPC-157 – PharmaQo Labs [5mg]?",
-      "answer": "BPC-157 – PharmaQo Labs [5mg] by Pharmaqo Labs retails at $62.10 in Injectable Steroids, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "BPC-157 – PharmaQo Labs [5mg] by Pharmaqo Labs retails at $62.10 in Injectable Steroids, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1716,7 +1716,7 @@
       "exclusionReason": null,
       "id": "qa-prod-trenbolone-e-200mg-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Trenbolone E 200mg – PharmaQo Labs [Amps]?",
-      "answer": "Trenbolone E 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $83.71 in Injectable Steroids, scaling to $79.52 at 10 units and $71.15 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Trenbolone E 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $83.71 in Injectable Steroids, scaling to $79.52 at 10 units and $71.15 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1784,7 +1784,7 @@
       "exclusionReason": null,
       "id": "qa-prod-testosterone-c-200mg-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Testosterone C 200mg – PharmaQo Labs [Amps]?",
-      "answer": "Testosterone C 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $62.10 in Testosterone, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Testosterone range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Testosterone C 200mg – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $62.10 in Testosterone, scaling to $59.00 at 10 units and $52.79 at 100 units. Stocked in the Testosterone range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1852,7 +1852,7 @@
       "exclusionReason": null,
       "id": "qa-prod-dianabolan-50-pharmaqo-labs",
       "question": "What are the key details and bulk pricing for Dianabolan 50?",
-      "answer": "Dianabolan 50 by Pharmaqo Labs retails at $53.21 in Injectable Steroids, scaling to $50.55 at 10 units and $45.23 at 100 units. Its profile lists active compound Metandienone, also known as methandienone or methandrostenolone. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Dianabolan 50 by Pharmaqo Labs retails at $53.21 in Injectable Steroids, scaling to $50.55 at 10 units and $45.23 at 100 units. Its profile lists active compound Metandienone, also known as methandienone or methandrostenolone. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1920,7 +1920,7 @@
       "exclusionReason": null,
       "id": "qa-prod-primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS]?",
-      "answer": "Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] by Pharmaqo Labs retails at $88.79 in Injectable Steroids, scaling to $84.35 at 10 units and $75.47 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] by Pharmaqo Labs retails at $88.79 in Injectable Steroids, scaling to $84.35 at 10 units and $75.47 at 100 units. Stocked in the Injectable Steroids range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -1988,7 +1988,7 @@
       "exclusionReason": null,
       "id": "qa-prod-sustanon-250-pharmaqo-labs-amps",
       "question": "What are the key details and bulk pricing for Sustanon 250 – PharmaQo Labs [Amps]?",
-      "answer": "Sustanon 250 – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $57.02 in Sustanon, scaling to $54.17 at 10 units and $48.47 at 100 units. Stocked in the Sustanon range for USA domestic, UK, European, and worldwide dispatch. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Sustanon 250 – PharmaQo Labs [Amps] by Pharmaqo Labs retails at $57.02 in Sustanon, scaling to $54.17 at 10 units and $48.47 at 100 units. Stocked in the Sustanon range for USA domestic, UK, European, and worldwide dispatch. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -2056,7 +2056,7 @@
       "exclusionReason": null,
       "id": "qa-prod-beginner-bulk-cycle",
       "question": "What are the key details and bulk pricing for Beginner Bulk Cycle?",
-      "answer": "Beginner Bulk Cycle by Pharmaqo Labs retails at $231.14 in PHARMAGRADE, scaling to $219.58 at 10 units and $196.47 at 100 units. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
+      "answer": "Beginner Bulk Cycle by Pharmaqo Labs retails at $231.14 in PHARMAGRADE, scaling to $219.58 at 10 units and $196.47 at 100 units. Its profile lists supplied as complete pharmaceutical-grade cycle stack. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See wholesale bulk tier pricing below.",
       "link": {
         "href": "/wholesale",
         "anchor": "wholesale bulk tier pricing"
@@ -2149,7 +2149,7 @@
       "exclusionReason": null,
       "id": "qa-blog-pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing",
       "question": "What catalog specs, bulk tiers, and shipping options does Pharmaqo USA offer?",
-      "answer": "Pharmaqo Labs USA LLC (Wilmington, DE) stocks 101 lab-tested Pharmaqo Labs products across 11 categories in USD on pharmaqolabss.com with automatic 5% to 15% bulk discounts from 10 units. Pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Crypto (5% off), with tracked USA, Canada, UK, European, and worldwide delivery.",
+      "answer": "Pharmaqo Labs USA LLC (Wilmington, DE) stocks 101 lab-tested Pharmaqo Labs products across 11 categories in USD on pharmaqolabss.com with automatic 5% to 15% bulk discounts from 10 units. Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off), with tracked USA, Canada, UK, European, and worldwide delivery.",
       "link": null,
       "wordCount": 51,
       "source": "content/blog/pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing.json",

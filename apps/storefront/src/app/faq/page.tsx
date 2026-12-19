@@ -35,7 +35,7 @@ const faqItems = [
     title: 'What payment methods and bulk discounts do you offer?',
     content: (
       <p className="text-sm text-[#3D4650] leading-relaxed">
-        For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and
+        For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and
         Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount). Orders under
         $100.00 are payable by Cryptocurrency only. Orders of 10+ units also qualify automatically
         for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+

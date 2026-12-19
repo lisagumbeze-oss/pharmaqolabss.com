@@ -567,8 +567,8 @@ export default function ProductView({ product, related }: ProductViewProps) {
           <div className="flex flex-col gap-2 text-xs text-[#3D4650] border-t border-[#E3E1DA] pt-4">
             <div>✓ USPS Priority Mail ($15) &amp; UPS / FedEx Express ($35)</div>
             <div>
-              ✓ Worldwide delivery available · Cash App, Zelle, Chime, Bank Transfer ($100+) &amp;
-              Cryptocurrency (5% off) accepted
+              ✓ Worldwide delivery available · Cryptocurrency (5% off), Chime, Bank Transfer, Zelle
+              &amp; Gift Card ($100+) accepted
             </div>
             <div>✓ 30-day returns on unopened products</div>
           </div>

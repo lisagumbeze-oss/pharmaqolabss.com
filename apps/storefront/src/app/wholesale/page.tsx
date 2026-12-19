@@ -60,7 +60,7 @@ export default async function WholesalePage({
     {
       question: 'Which payment methods are accepted for bulk orders?',
       answer:
-        'For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, USDC — 5% off). Orders under $100.00 are payable by Cryptocurrency only.',
+        'For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, USDC — 5% off). Orders under $100.00 are payable by Cryptocurrency only.',
     },
     {
       question: 'What is the return policy on bulk and wholesale orders?',
@@ -247,7 +247,7 @@ export default async function WholesalePage({
               {
                 step: '03',
                 title: 'Place Your Order',
-                desc: 'Add your bulk schedule straight into the basket and pay via Cash App, Zelle, Chime, Bank Transfer ($100+), or Cryptocurrency (5% off).',
+                desc: 'Add your bulk schedule straight into the basket and pay via Cryptocurrency (5% off), Chime, Bank Transfer, Zelle, or Gift Card ($100+).',
               },
               {
                 step: '04',
@@ -333,8 +333,8 @@ export default async function WholesalePage({
               <li className="flex gap-2">
                 <span className="font-bold text-[#5D0261]">✓</span>
                 <span>
-                  <strong>Flexible Payments:</strong> Orders $100+ support Cash App, Zelle, Chime,
-                  Bank Transfer, and Cryptocurrency (5% off); orders under $100 are Crypto only.
+                  <strong>Flexible Payments:</strong> Orders $100+ support Chime, Bank Transfer,
+                  Zelle, Gift Card, and Cryptocurrency (5% off); orders under $100 are Crypto only.
                 </span>
               </li>
               <li className="flex gap-2">

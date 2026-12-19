@@ -70,7 +70,7 @@
   "payments": {
     "methods": [
       {
-        "name": "Cash App",
+        "name": "Gift Card",
         "discount": null,
         "notes": "Available for orders of $100.00 or more; payment details shared via WhatsApp or email after checkout."
       },
@@ -95,7 +95,7 @@
         "notes": "Instant 5% savings applied at checkout; required payment method for orders under $100.00."
       }
     ],
-    "summary": "Cash App, Zelle, Chime, and Bank Transfer for orders of $100.00 or more, plus Cryptocurrency (BTC, USDT, USDC with an automatic 5% checkout discount, required for orders under $100.00)."
+    "summary": "Chime, Bank Transfer, Zelle, and Gift Card for orders of $100.00 or more, plus Cryptocurrency (BTC, USDT, USDC with an automatic 5% checkout discount, required for orders under $100.00)."
   },
   "returns": {
     "window": "30 days from receipt",

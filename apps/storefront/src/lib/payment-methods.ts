@@ -1,4 +1,4 @@
-export type PaymentMethod = 'cash_app' | 'zelle' | 'chime' | 'bank_transfer' | 'crypto'
+export type PaymentMethod = 'crypto' | 'chime' | 'bank_transfer' | 'zelle' | 'gift_card'
 
 export const NON_CRYPTO_MIN_SUBTOTAL_MINOR = 10000 // $100.00
 
@@ -13,22 +13,14 @@ export interface PaymentMethodOption {
 
 export const PAYMENT_METHOD_OPTIONS: PaymentMethodOption[] = [
   {
-    id: 'cash_app',
-    label: 'Cash App',
-    shortLabel: 'Cash App',
+    id: 'crypto',
+    label: 'Cryptocurrency',
+    shortLabel: 'Crypto (-5%)',
+    badge: '5% OFF',
     checkoutDescription:
-      'Pay fast via Cash App ($Cashtag). Payment details will be shared on WhatsApp or email after placing your order.',
+      'Save 5% when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details will be shared via WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp or email to receive our Cash App ($Cashtag) payment details.',
-  },
-  {
-    id: 'zelle',
-    label: 'Zelle',
-    shortLabel: 'Zelle',
-    checkoutDescription:
-      'Pay directly from your US bank via Zelle. Recipient details will be shared on WhatsApp or email after placing your order.',
-    postOrderInstruction:
-      'Kindly contact us via WhatsApp or email to receive our Zelle payment details.',
+      'Kindly contact us via WhatsApp or email to receive our cryptocurrency wallet details.',
   },
   {
     id: 'chime',
@@ -49,23 +41,31 @@ export const PAYMENT_METHOD_OPTIONS: PaymentMethodOption[] = [
       'Kindly contact us via WhatsApp or email for bank transfer details after placing your order.',
   },
   {
-    id: 'crypto',
-    label: 'Cryptocurrency',
-    shortLabel: 'Crypto (-5%)',
-    badge: '5% OFF',
+    id: 'zelle',
+    label: 'Zelle',
+    shortLabel: 'Zelle',
     checkoutDescription:
-      'Save 5% when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details will be shared via WhatsApp or email after placing your order.',
+      'Pay directly from your US bank via Zelle. Recipient details will be shared on WhatsApp or email after placing your order.',
     postOrderInstruction:
-      'Kindly contact us via WhatsApp or email to receive our cryptocurrency wallet details.',
+      'Kindly contact us via WhatsApp or email to receive our Zelle payment details.',
+  },
+  {
+    id: 'gift_card',
+    label: 'Gift Card',
+    shortLabel: 'Gift Card',
+    checkoutDescription:
+      'Pay with a major US or digital Gift Card. Redemption instructions will be shared on WhatsApp or email after placing your order.',
+    postOrderInstruction:
+      'Kindly contact us via WhatsApp or email to share and verify your Gift Card payment details.',
   },
 ]
 
 const VALID_METHODS = new Set<PaymentMethod>([
-  'cash_app',
-  'zelle',
+  'crypto',
   'chime',
   'bank_transfer',
-  'crypto',
+  'zelle',
+  'gift_card',
 ])
 
 export function isValidPaymentMethod(val: unknown): val is PaymentMethod {

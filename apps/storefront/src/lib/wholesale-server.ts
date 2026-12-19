@@ -1070,7 +1070,7 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
     return {
       ok: false,
       error:
-        'Orders under $100.00 are payable by Cryptocurrency only. Cash App, Zelle, Chime, and Bank Transfer become available on orders of $100.00 or more.',
+        'Orders under $100.00 are payable by Cryptocurrency only. Chime, Bank Transfer, Zelle, and Gift Card become available on orders of $100.00 or more.',
     }
   }
   const cryptoDiscountMinor =

@@ -113,8 +113,8 @@ export default function ShopCatalogClient({
           </span>
           <span>
             Pay with <strong className="font-bold">Cryptocurrency</strong> at checkout to get an
-            extra <strong className="text-[#5D0261]">5% off</strong> your order (Cash App, Zelle,
-            Chime &amp; Bank Transfer available on orders $100+).
+            extra <strong className="text-[#5D0261]">5% off</strong> your order (Chime, Bank
+            Transfer, Zelle &amp; Gift Card available on orders $100+).
           </span>
         </div>
         <Link

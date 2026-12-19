@@ -472,7 +472,7 @@
     },
     {
       "id": "q-0040",
-      "question": "Can I place an order or request Cash App, Zelle, Chime, or bank transfer details via WhatsApp?",
+      "question": "Can I place an order or request Gift Card, Zelle, Chime, or bank transfer details via WhatsApp?",
       "type": "can",
       "intent": "transactional",
       "priority": 1,

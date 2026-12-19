@@ -695,8 +695,8 @@ export default function BulkOrderBuilder() {
 
           <p className="text-[11px] text-[#5B6470] leading-relaxed">
             Invoices include only your selected products with sizes, specifications &amp; tier
-            savings. Shipping and payment options (Cash App, Zelle, Chime, Bank Transfer for $100+,
-            or Crypto 5% off) apply at Checkout.
+            savings. Shipping and payment options (Cryptocurrency 5% off, or Chime, Bank Transfer,
+            Zelle, and Gift Card for $100+) apply at Checkout.
           </p>
         </aside>
       </div>

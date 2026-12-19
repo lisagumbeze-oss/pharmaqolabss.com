@@ -905,7 +905,7 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       },
       {
         heading: `Proper Storage & Order Documentation Best Practices`,
-        body: `After confirming your ${productName} batch record, keep containers in ${storageSpec}. Archive your digital PQ-ORD order email showing itemized USD pricing, selected courier, and payment method (Cryptocurrency with 5% off, or Cash App, Zelle, Chime, or Bank Transfer on orders $100.00+) alongside a clear photo of the batch stamp for seamless future reorders or bulk tier planning.`,
+        body: `After confirming your ${productName} batch record, keep containers in ${storageSpec}. Archive your digital PQ-ORD order email showing itemized USD pricing, selected courier, and payment method (Cryptocurrency with 5% off, or Chime, Bank Transfer, Zelle, or Gift Card on orders $100.00+) alongside a clear photo of the batch stamp for seamless future reorders or bulk tier planning.`,
       },
       {
         heading: `Ordering Verified ${topic.keyword} Directly from ${facts.brand.domain}`,
@@ -977,11 +977,11 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       },
       {
         heading: `Stacking Rules: Sale Markdowns vs Cryptocurrency Savings`,
-        body: `To keep checkout calculations predictable, automatic bulk brackets do not double-stack onto promotional sale prices; instead, the cart engine automatically chooses whichever single unit price is lowest. However, choosing Cryptocurrency (BTC, USDT, or USDC) at checkout adds an extra 5% reduction across your entire basket subtotal and serves as the sole accepted payment rail for orders under $100.00. Orders totaling $100.00 or more also unlock Cash App, Zelle, Chime, and Bank Transfer.`,
+        body: `To keep checkout calculations predictable, automatic bulk brackets do not double-stack onto promotional sale prices; instead, the cart engine automatically chooses whichever single unit price is lowest. However, choosing Cryptocurrency (BTC, USDT, or USDC) at checkout adds an extra 5% reduction across your entire basket subtotal and serves as the sole accepted payment rail for orders under $100.00. Orders totaling $100.00 or more also unlock Chime, Bank Transfer, Zelle, and Gift Card.`,
         bullets: [
           `Lowest-price engine automatically compares sale rates against 5%, 10%, and 15% bulk tiers.`,
           `Extra 5% checkout savings on BTC, USDT, and USDC payments (required under $100.00).`,
-          `Cash App, Zelle, Chime, and Bank Transfer enabled at $100.00+ via our on-site WhatsApp link.`,
+          `Chime, Bank Transfer, Zelle, and Gift Card enabled at $100.00+ via our on-site WhatsApp link.`,
         ],
       },
       {
@@ -1009,7 +1009,7 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       },
       {
         question: `Which payment options work for orders under and over $100.00?`,
-        answer: `Orders under $100.00 require Cryptocurrency (BTC, USDT, or USDC, which includes 5% off). Orders of $100.00 or more also accept Cash App, Zelle, Chime, and Bank Transfer.`,
+        answer: `Orders under $100.00 require Cryptocurrency (BTC, USDT, or USDC, which includes 5% off). Orders of $100.00 or more also accept Chime, Bank Transfer, Zelle, and Gift Card.`,
       },
       {
         question: `Which courier delivers ${productName} fastest in the USA and abroad?`,
@@ -1077,10 +1077,10 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       },
       {
         heading: `Checkout Payment Rails, 5% Crypto Savings & Returns`,
-        body: `Orders totaling $100.00 or more support Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, USDC), whereas orders under $100.00 settle exclusively via Cryptocurrency — which automatically trims an extra 5% off your subtotal. Payment instructions are delivered via our on-site WhatsApp link or email immediately after checkout. Unopened items with intact induction seals are backed by a 30-day return guarantee through ${facts.brand.contact.email}.`,
+        body: `Orders totaling $100.00 or more support Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, USDC), whereas orders under $100.00 settle exclusively via Cryptocurrency — which automatically trims an extra 5% off your subtotal. Payment instructions are delivered via our on-site WhatsApp link or email immediately after checkout. Unopened items with intact induction seals are backed by a 30-day return guarantee through ${facts.brand.contact.email}.`,
         bullets: [
           `Cryptocurrency (BTC, USDT, USDC): 5% automatic checkout discount (mandatory below $100.00).`,
-          `Cash App, Zelle, Chime & Bank Transfer: unlocked on orders of $100.00+ via WhatsApp or email.`,
+          `Chime, Bank Transfer, Zelle & Gift Card: unlocked on orders of $100.00+ via WhatsApp or email.`,
           `30-day unopened return window with prepaid return label upon authorization.`,
         ],
       },
@@ -1105,7 +1105,7 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       },
       {
         question: `Which payment methods and return protections apply?`,
-        answer: `Cryptocurrency (BTC, USDT, USDC) takes 5% off all orders and is required under $100.00; Cash App, Zelle, Chime, and Bank Transfer unlock at $100.00+. Unopened sealed products have a 30-day return window.`,
+        answer: `Cryptocurrency (BTC, USDT, USDC) takes 5% off all orders and is required under $100.00; Chime, Bank Transfer, Zelle, and Gift Card unlock at $100.00+. Unopened sealed products have a 30-day return window.`,
       },
     ]
   }

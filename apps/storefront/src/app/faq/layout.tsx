@@ -13,7 +13,7 @@ import { getPageQuickAnswer } from '@/lib/quick-answer'
 
 const FAQ_TITLE = 'Frequently Asked Questions — Shipping, Lab Reports & Payment'
 const FAQ_DESC =
-  'Answers to common questions about Pharmaqo batch lab verification, USA & worldwide tracked shipping rates, Cash App, Zelle, Chime, Bank Transfer & Cryptocurrency (5% off) payments, and 30-day returns.'
+  'Answers to common questions about Pharmaqo batch lab verification, USA & worldwide tracked shipping rates, Cryptocurrency (5% off), Chime, Bank Transfer, Zelle & Gift Card payments, and 30-day returns.'
 
 export const metadata = buildPageMetadata({
   title: FAQ_TITLE,
@@ -35,7 +35,7 @@ const faqSchema = buildFaqSchema([
   {
     question: 'What payment methods and bulk discounts do you offer?',
     answer:
-      'For orders of $100.00 or more, we accept Cash App, Zelle, Chime, Bank Transfer, and Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only. Orders of 10+ units also qualify automatically for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.',
+      'For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only. Orders of 10+ units also qualify automatically for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.',
   },
   {
     question: 'What is your 30-day guarantee?',

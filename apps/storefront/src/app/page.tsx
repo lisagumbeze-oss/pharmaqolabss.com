@@ -156,7 +156,7 @@ export default function HomePage() {
                 Flexible payment
               </div>
               <div className="text-[11px] sm:text-xs text-[#5B6470] mt-0.5">
-                Cash App, Zelle, Chime, Bank &amp; Crypto
+                Crypto, Chime, Bank, Zelle &amp; Gift Card
               </div>
             </div>
           </div>
