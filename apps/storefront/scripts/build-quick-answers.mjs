@@ -123,7 +123,7 @@ function buildProductQuickAnswer(prod, index, facts) {
     answer = `${name} is stocked on ${facts.brand.domain} for USA, UK, European, and worldwide tracked delivery at ${priceStr} per unit. ${specClause} Automatic bulk tiers reduce pricing to ${bulk100Price} at 100 units, with 5% off via Cryptocurrency. Compare options in the ${link.anchor} below.`
   } else if (variant === 2) {
     link = { href: '/wholesale', anchor: 'wholesale bulk tier pricing' }
-    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in ${catName}, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Chime, Bank Transfer, Zelle, Gift Card ($100+), or Crypto (5% off). See ${link.anchor} below.`
+    answer = `${name} by ${facts.brand.brandLine} retails at ${priceStr} in ${catName}, scaling to ${bulk10Price} at 10 units and ${bulk100Price} at 100 units. ${specClause} Pay via Cryptocurrency (5% off), Chime, Bank Transfer, Zelle, Gift Card ($100 min), or Crypto (5% off). See ${link.anchor} below.`
   } else {
     link = { href: '/shipping', anchor: 'USA and worldwide shipping rates' }
     answer = `${facts.brand.domain} supplies ${name} in the ${catName} category at ${priceStr} per unit, dispatched same business day for USA orders before 2 pm EST. ${specClause} Independent third-party testing covers purity and potency. Review ${link.anchor} and 30-day unopened return terms before checkout.`

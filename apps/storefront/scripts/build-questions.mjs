@@ -118,7 +118,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${opening} Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to ${cryptoPrice}; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.`,
+        answer: `${opening} Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to ${cryptoPrice}), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).`,
         answerSource: qDef.answerSource,
         links: [
           { label: 'Shipping & Delivery Rates', href: '/shipping' },
@@ -316,7 +316,7 @@ function buildProductFaqEntry(qDef, product, facts, variantIndex) {
         id: qDef.id,
         type: qDef.type,
         question,
-        answer: `${name} orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`,
+        answer: `${name} orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.`,
         answerSource: qDef.answerSource,
         links: [{ label: 'Contact Support', href: '/contact' }],
       }
@@ -373,7 +373,7 @@ function buildCategoryFaqEntries(category, catProducts, readyQuestions, facts) {
         links = [{ label: 'Full Shipping & Returns Policy', href: '/shipping' }]
         break
       case 'q-0022':
-        answer = `For ${category.name} orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.`
+        answer = `For ${category.name} orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.`
         break
       case 'q-0023':
         answer = `Yes. Public bulk pricing on ${facts.brand.domain} requires no trade account or approval—increase any ${category.name} product quantity to 10+, 50+, or 100+ units for instant 5%–15% discounts, or request a 500+ unit quote via our wholesale page.`
@@ -424,7 +424,7 @@ function buildStaticPageFaqs(pageType, readyQuestions, facts) {
         links = [{ label: 'Wholesale Pricing', href: '/wholesale' }]
         break
       case 'q-0027':
-        answer = `For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Orders under $100.00 are payable by Cryptocurrency only.`
+        answer = `Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Minimum order subtotal is $100.00 across all payment methods.`
         break
       case 'q-0028':
         answer = `Every production batch is independently screened under ISO/IEC 17025 standards for purity, potency, stability, and microbial safety. Review certificates on our Lab Test Results page or enter your 6-character batch code on the Batch Results lookup page.`

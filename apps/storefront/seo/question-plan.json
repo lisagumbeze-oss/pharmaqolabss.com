@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T03:45:59.058Z",
-  "inputHash": "c2c921216d644dc1",
+  "generatedAt": "2026-12-19T03:50:44.201Z",
+  "inputHash": "fc46607f3886468b",
   "stats": {
     "bankTotal": 52,
     "bankReady": 42,
@@ -56,7 +56,7 @@
           "id": "q-0027",
           "type": "what",
           "question": "What payment methods are accepted on Pharmaqo and how do I get 5% off?",
-          "answer": "For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         },
         {
@@ -152,7 +152,7 @@
           "id": "q-0027",
           "type": "what",
           "question": "What payment methods are accepted on Pharmaqo and how do I get 5% off?",
-          "answer": "For orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, and USDC)—which applies an automatic 5% discount at checkout. Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         },
         {
@@ -429,7 +429,7 @@
           "id": "q-0022",
           "type": "which",
           "question": "Which payment methods can I use for PHARMAGRADE orders?",
-          "answer": "For PHARMAGRADE orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "For PHARMAGRADE orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         }
       ]
@@ -489,7 +489,7 @@
           "id": "q-0022",
           "type": "which",
           "question": "Which payment methods can I use for Injectable Steroids orders?",
-          "answer": "For Injectable Steroids orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "For Injectable Steroids orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         },
         {
@@ -654,7 +654,7 @@
           "id": "q-0022",
           "type": "which",
           "question": "Which payment methods can I use for Bundle Deals orders?",
-          "answer": "For Bundle Deals orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "For Bundle Deals orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         }
       ]
@@ -793,7 +793,7 @@
           "id": "q-0022",
           "type": "which",
           "question": "Which payment methods can I use for Growth Hormone orders?",
-          "answer": "For Growth Hormone orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "For Growth Hormone orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         },
         {
@@ -1195,7 +1195,7 @@
           "id": "q-0022",
           "type": "which",
           "question": "Which payment methods can I use for Sustanon orders?",
-          "answer": "For Sustanon orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "For Sustanon orders of $100.00 or more, we accept Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, or USDC for an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments"
         }
       ]
@@ -1209,7 +1209,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Testosterone-E 300 – Test E online in the USA?",
-          "answer": "Ordering Testosterone-E 300 – Test E in the USA takes under two minutes on pharmaqolabss.com (retail price $53.33 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.66; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Testosterone-E 300 – Test E in the USA takes under two minutes on pharmaqolabss.com (retail price $53.33 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.66), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -1289,7 +1289,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Anavar 10mg online in the USA?",
-          "answer": "Ordering Anavar 10mg in the USA takes under two minutes on pharmaqolabss.com (retail price $59.68 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $56.70; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Anavar 10mg in the USA takes under two minutes on pharmaqolabss.com (retail price $59.68 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $56.70), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -1379,7 +1379,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Anavar 50mg online in the USA?",
-          "answer": "Anavar 50mg is available to order online directly through pharmaqolabss.com for $104.01 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $98.81; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Anavar 50mg is available to order online directly through pharmaqolabss.com for $104.01 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $98.81), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -1444,7 +1444,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Anavar 50mg online in the USA?",
-          "answer": "Anavar 50mg is available to order online directly through pharmaqolabss.com for $104.01 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $98.81; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Anavar 50mg is available to order online directly through pharmaqolabss.com for $104.01 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $98.81), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -1465,7 +1465,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Tri Ester Test 400 online in the USA?",
-          "answer": "Ordering Tri Ester Test 400 in the USA takes under two minutes on pharmaqolabss.com (retail price $55.87 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $53.08; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Tri Ester Test 400 in the USA takes under two minutes on pharmaqolabss.com (retail price $55.87 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $53.08), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -1551,7 +1551,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Supersus 400 online in the USA?",
-          "answer": "Supersus 400 is available to order online directly through pharmaqolabss.com for $55.75 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Supersus 400 is available to order online directly through pharmaqolabss.com for $55.75 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -1773,7 +1773,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Clenbuterol (Clen) 40mg?",
-          "answer": "Clenbuterol (Clen) 40mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Clenbuterol (Clen) 40mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -1835,7 +1835,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenabolone Ace. online in the USA?",
-          "answer": "You can order Trenabolone Ace. directly online from pharmaqolabss.com at $55.75 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Trenabolone Ace. directly online from pharmaqolabss.com at $55.75 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -1905,7 +1905,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Dianabol 10mg online in the USA?",
-          "answer": "You can order Dianabol 10mg directly online from pharmaqolabss.com at $41.90 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.81; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Dianabol 10mg directly online from pharmaqolabss.com at $41.90 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.81), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2043,7 +2043,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Testex-C 200?",
-          "answer": "Testex-C 200 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Testex-C 200 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -2079,7 +2079,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Tamoxifen / Nolvadex 20mg online in the USA?",
-          "answer": "You can order Tamoxifen / Nolvadex 20mg directly online from pharmaqolabss.com at $44.32 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $42.10; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Tamoxifen / Nolvadex 20mg directly online from pharmaqolabss.com at $44.32 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $42.10), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2148,7 +2148,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Tamoxifen / Nolvadex 20mg online in the USA?",
-          "answer": "You can order Tamoxifen / Nolvadex 20mg directly online from pharmaqolabss.com at $44.32 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $42.10; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Tamoxifen / Nolvadex 20mg directly online from pharmaqolabss.com at $44.32 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $42.10), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -2251,7 +2251,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Superbolan 400 online in the USA?",
-          "answer": "You can order Superbolan 400 directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Superbolan 400 directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2423,7 +2423,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenbolone-E 200 online in the USA?",
-          "answer": "You can order Trenbolone-E 200 directly online from pharmaqolabss.com at $70.99 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $67.44; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Trenbolone-E 200 directly online from pharmaqolabss.com at $70.99 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $67.44), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2509,7 +2509,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Boldenone 300 online in the USA?",
-          "answer": "You can order Boldenone 300 directly online from pharmaqolabss.com at $53.21 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Boldenone 300 directly online from pharmaqolabss.com at $53.21 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2584,7 +2584,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Boldenone 300 online in the USA?",
-          "answer": "You can order Boldenone 300 directly online from pharmaqolabss.com at $53.21 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Boldenone 300 directly online from pharmaqolabss.com at $53.21 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -2605,7 +2605,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Winstrol 50mg online in the USA?",
-          "answer": "You can order Winstrol 50mg directly online from pharmaqolabss.com at $76.20 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.39; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Winstrol 50mg directly online from pharmaqolabss.com at $76.20 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.39), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2773,7 +2773,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Nandrodec 300 online in the USA?",
-          "answer": "You can order Nandrodec 300 directly online from pharmaqolabss.com at $55.75 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Nandrodec 300 directly online from pharmaqolabss.com at $55.75 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -2842,7 +2842,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Nandrodec 300 online in the USA?",
-          "answer": "You can order Nandrodec 300 directly online from pharmaqolabss.com at $55.75 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Nandrodec 300 directly online from pharmaqolabss.com at $55.75 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -2991,7 +2991,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Winstrol 10mg?",
-          "answer": "Winstrol 10mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Winstrol 10mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -3027,7 +3027,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order QOMATROPIN HGH 100IU online in the USA?",
-          "answer": "You can order QOMATROPIN HGH 100IU directly online from pharmaqolabss.com at $247.65 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $235.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order QOMATROPIN HGH 100IU directly online from pharmaqolabss.com at $247.65 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $235.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3241,7 +3241,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenbolone Hexy online in the USA?",
-          "answer": "You can order Trenbolone Hexy directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Trenbolone Hexy directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3281,7 +3281,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order RAD 140 20mg online in the USA?",
-          "answer": "RAD 140 20mg is available to order online directly through pharmaqolabss.com for $111.63 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $106.05; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "RAD 140 20mg is available to order online directly through pharmaqolabss.com for $111.63 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $106.05), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3331,7 +3331,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for RAD 140 20mg?",
-          "answer": "RAD 140 20mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "RAD 140 20mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -3459,7 +3459,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Turinabol 10mg online in the USA?",
-          "answer": "You can order Turinabol 10mg directly online from pharmaqolabss.com at $62.10 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Turinabol 10mg directly online from pharmaqolabss.com at $62.10 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3581,7 +3581,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Tri-Tren online in the USA?",
-          "answer": "You can order Tri-Tren directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Tri-Tren directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3737,7 +3737,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order IGF1-DES 1-3 online in the USA?",
-          "answer": "IGF1-DES 1-3 is available to order online directly through pharmaqolabss.com for $49.40 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "IGF1-DES 1-3 is available to order online directly through pharmaqolabss.com for $49.40 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3915,7 +3915,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order IGF1-LR3 online in the USA?",
-          "answer": "Ordering IGF1-LR3 in the USA takes under two minutes on pharmaqolabss.com (retail price $247.65 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $235.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering IGF1-LR3 in the USA takes under two minutes on pharmaqolabss.com (retail price $247.65 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $235.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -3995,7 +3995,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Oxydrol online in the USA?",
-          "answer": "Oxydrol is available to order online directly through pharmaqolabss.com for $55.75 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Oxydrol is available to order online directly through pharmaqolabss.com for $55.75 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4060,7 +4060,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Oxydrol online in the USA?",
-          "answer": "Oxydrol is available to order online directly through pharmaqolabss.com for $55.75 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Oxydrol is available to order online directly through pharmaqolabss.com for $55.75 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $52.96), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -4167,7 +4167,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Bulking Tablets Stack (Oral only) online in the USA?",
-          "answer": "Bulking Tablets Stack (Oral only) is available to order online directly through pharmaqolabss.com for $143.36 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $136.19; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Bulking Tablets Stack (Oral only) is available to order online directly through pharmaqolabss.com for $143.36 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $136.19), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4232,7 +4232,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Bulking Tablets Stack (Oral only) online in the USA?",
-          "answer": "Bulking Tablets Stack (Oral only) is available to order online directly through pharmaqolabss.com for $143.36 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $136.19; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Bulking Tablets Stack (Oral only) is available to order online directly through pharmaqolabss.com for $143.36 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $136.19), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -4345,7 +4345,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Androbolan 400 online in the USA?",
-          "answer": "Androbolan 400 is available to order online directly through pharmaqolabss.com for $96.39 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $91.57; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Androbolan 400 is available to order online directly through pharmaqolabss.com for $96.39 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $91.57), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4375,7 +4375,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Androbolan 400?",
-          "answer": "Androbolan 400 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Androbolan 400 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -4420,7 +4420,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Androbolan 400 online in the USA?",
-          "answer": "Androbolan 400 is available to order online directly through pharmaqolabss.com for $96.39 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $91.57; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Androbolan 400 is available to order online directly through pharmaqolabss.com for $96.39 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $91.57), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -4441,7 +4441,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order MGF online in the USA?",
-          "answer": "MGF is available to order online directly through pharmaqolabss.com for $49.53 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $47.05; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "MGF is available to order online directly through pharmaqolabss.com for $49.53 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $47.05), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4577,7 +4577,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for LGD 4033?",
-          "answer": "LGD 4033 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "LGD 4033 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -4613,7 +4613,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenbolone Hex 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Trenbolone Hex 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $87.52 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $83.14; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Trenbolone Hex 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $87.52 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $83.14), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4688,7 +4688,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenbolone Hex 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Trenbolone Hex 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $87.52 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $83.14; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Trenbolone Hex 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $87.52 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $83.14), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -4709,7 +4709,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order FermaProvi 5mg 100 tabs online in the USA?",
-          "answer": "You can order FermaProvi 5mg 100 tabs directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order FermaProvi 5mg 100 tabs directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4765,7 +4765,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for FermaProvi 5mg 100 tabs?",
-          "answer": "FermaProvi 5mg 100 tabs orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "FermaProvi 5mg 100 tabs orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -4780,7 +4780,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order FermaProvi 5mg 100 tabs online in the USA?",
-          "answer": "You can order FermaProvi 5mg 100 tabs directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order FermaProvi 5mg 100 tabs directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -4827,7 +4827,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order FermaWin 2.5mg 100 tabs online in the USA?",
-          "answer": "You can order FermaWin 2.5mg 100 tabs directly online from pharmaqolabss.com at $40.51 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $38.48; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order FermaWin 2.5mg 100 tabs directly online from pharmaqolabss.com at $40.51 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $38.48), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -4989,7 +4989,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Halotestin – Pharmaqo Labs [10mg/60tabs] online in the USA?",
-          "answer": "You can order Halotestin – Pharmaqo Labs [10mg/60tabs] directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Halotestin – Pharmaqo Labs [10mg/60tabs] directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5064,7 +5064,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Halotestin – Pharmaqo Labs [10mg/60tabs] online in the USA?",
-          "answer": "You can order Halotestin – Pharmaqo Labs [10mg/60tabs] directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Halotestin – Pharmaqo Labs [10mg/60tabs] directly online from pharmaqolabss.com at $76.07 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $72.27), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -5085,7 +5085,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Drostanolone-P 100 online in the USA?",
-          "answer": "Drostanolone-P 100 is available to order online directly through pharmaqolabss.com for $50.67 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Drostanolone-P 100 is available to order online directly through pharmaqolabss.com for $50.67 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5150,7 +5150,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Drostanolone-P 100 online in the USA?",
-          "answer": "Drostanolone-P 100 is available to order online directly through pharmaqolabss.com for $50.67 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Drostanolone-P 100 is available to order online directly through pharmaqolabss.com for $50.67 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -5223,7 +5223,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills)?",
-          "answer": "Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -5259,7 +5259,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Cutting Stack (Injectable + Tablets) online in the USA?",
-          "answer": "Cutting Stack (Injectable + Tablets) is available to order online directly through pharmaqolabss.com for $298.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $283.87; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Cutting Stack (Injectable + Tablets) is available to order online directly through pharmaqolabss.com for $298.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $283.87), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5289,7 +5289,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Cutting Stack (Injectable + Tablets)?",
-          "answer": "Cutting Stack (Injectable + Tablets) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Cutting Stack (Injectable + Tablets) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -5334,7 +5334,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Cutting Stack (Injectable + Tablets) online in the USA?",
-          "answer": "Cutting Stack (Injectable + Tablets) is available to order online directly through pharmaqolabss.com for $298.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $283.87; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Cutting Stack (Injectable + Tablets) is available to order online directly through pharmaqolabss.com for $298.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $283.87), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -5407,7 +5407,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Beginners Bulking Stack (Injectable + Tablets)?",
-          "answer": "Beginners Bulking Stack (Injectable + Tablets) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Beginners Bulking Stack (Injectable + Tablets) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -5495,7 +5495,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Weight Loss Tablets Stack?",
-          "answer": "Weight Loss Tablets Stack orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Weight Loss Tablets Stack orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -5531,7 +5531,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Bulking Stack Injectable & Tablets online in the USA?",
-          "answer": "Bulking Stack Injectable & Tablets is available to order online directly through pharmaqolabss.com for $315.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $300.02; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Bulking Stack Injectable & Tablets is available to order online directly through pharmaqolabss.com for $315.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $300.02), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5561,7 +5561,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Bulking Stack Injectable & Tablets?",
-          "answer": "Bulking Stack Injectable & Tablets orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Bulking Stack Injectable & Tablets orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -5606,7 +5606,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Bulking Stack Injectable & Tablets online in the USA?",
-          "answer": "Bulking Stack Injectable & Tablets is available to order online directly through pharmaqolabss.com for $315.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $300.02; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Bulking Stack Injectable & Tablets is available to order online directly through pharmaqolabss.com for $315.81 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $300.02), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -5713,7 +5713,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order YK11 5MG online in the USA?",
-          "answer": "YK11 5MG is available to order online directly through pharmaqolabss.com for $49.40 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "YK11 5MG is available to order online directly through pharmaqolabss.com for $49.40 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5799,7 +5799,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order SR-9009 online in the USA?",
-          "answer": "Ordering SR-9009 in the USA takes under two minutes on pharmaqolabss.com (retail price $97.79 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $92.90; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering SR-9009 in the USA takes under two minutes on pharmaqolabss.com (retail price $97.79 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $92.90), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5879,7 +5879,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order NPP online in the USA?",
-          "answer": "You can order NPP directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order NPP directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -5954,7 +5954,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order NPP online in the USA?",
-          "answer": "You can order NPP directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order NPP directly online from pharmaqolabss.com at $49.40 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -6001,7 +6001,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Beginners Cutting Stack (Injectable + Tablets)?",
-          "answer": "Beginners Cutting Stack (Injectable + Tablets) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Beginners Cutting Stack (Injectable + Tablets) orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -6014,7 +6014,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Beginners Cutting Stack (Injectable + Tablets) online in the USA?",
-          "answer": "Beginners Cutting Stack (Injectable + Tablets) is available to order online directly through pharmaqolabss.com for $244.18 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $231.97; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Beginners Cutting Stack (Injectable + Tablets) is available to order online directly through pharmaqolabss.com for $244.18 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $231.97), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6110,7 +6110,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Testosterone-AQ 50?",
-          "answer": "Testosterone-AQ 50 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Testosterone-AQ 50 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -6123,7 +6123,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Testosterone-AQ 50 online in the USA?",
-          "answer": "Ordering Testosterone-AQ 50 in the USA takes under two minutes on pharmaqolabss.com (retail price $51.94 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $49.34; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Testosterone-AQ 50 in the USA takes under two minutes on pharmaqolabss.com (retail price $51.94 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $49.34), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6189,7 +6189,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Caber Cabergoline – Pharmaqo Labs [10tab/1mg] online in the USA?",
-          "answer": "You can order Caber Cabergoline – Pharmaqo Labs [10tab/1mg] directly online from pharmaqolabss.com at $101.47 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $96.40; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Caber Cabergoline – Pharmaqo Labs [10tab/1mg] directly online from pharmaqolabss.com at $101.47 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $96.40), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6285,7 +6285,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for PharmaQo Labs Ultimate Pre-contest Hardness Stack?",
-          "answer": "PharmaQo Labs Ultimate Pre-contest Hardness Stack orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "PharmaQo Labs Ultimate Pre-contest Hardness Stack orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -6298,7 +6298,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order PharmaQo Labs Ultimate Pre-contest Hardness Stack online in the USA?",
-          "answer": "PharmaQo Labs Ultimate Pre-contest Hardness Stack is available to order online directly through pharmaqolabss.com for $317.50 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $301.63; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "PharmaQo Labs Ultimate Pre-contest Hardness Stack is available to order online directly through pharmaqolabss.com for $317.50 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $301.63), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6355,7 +6355,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Sarms Advanced Hardness Stack online in the USA?",
-          "answer": "Ordering Sarms Advanced Hardness Stack in the USA takes under two minutes on pharmaqolabss.com (retail price $165.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $156.85; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Sarms Advanced Hardness Stack in the USA takes under two minutes on pharmaqolabss.com (retail price $165.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $156.85), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6430,7 +6430,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Sarms Advanced Hardness Stack online in the USA?",
-          "answer": "Ordering Sarms Advanced Hardness Stack in the USA takes under two minutes on pharmaqolabss.com (retail price $165.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $156.85; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Sarms Advanced Hardness Stack in the USA takes under two minutes on pharmaqolabss.com (retail price $165.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $156.85), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -6533,7 +6533,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Fastrip150 online in the USA?",
-          "answer": "Fastrip150 is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Fastrip150 is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6608,7 +6608,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Fastrip150 online in the USA?",
-          "answer": "Fastrip150 is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Fastrip150 is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -6629,7 +6629,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Clomid 50mg online in the USA?",
-          "answer": "You can order Clomid 50mg directly online from pharmaqolabss.com at $51.94 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $49.34; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Clomid 50mg directly online from pharmaqolabss.com at $51.94 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $49.34), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6715,7 +6715,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order TRT Formula – PharmaQo Labs [200.5mg] online in the USA?",
-          "answer": "Ordering TRT Formula – PharmaQo Labs [200.5mg] in the USA takes under two minutes on pharmaqolabss.com (retail price $49.40 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering TRT Formula – PharmaQo Labs [200.5mg] in the USA takes under two minutes on pharmaqolabss.com (retail price $49.40 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -6790,7 +6790,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order TRT Formula – PharmaQo Labs [200.5mg] online in the USA?",
-          "answer": "Ordering TRT Formula – PharmaQo Labs [200.5mg] in the USA takes under two minutes on pharmaqolabss.com (retail price $49.40 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering TRT Formula – PharmaQo Labs [200.5mg] in the USA takes under two minutes on pharmaqolabss.com (retail price $49.40 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $46.93), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -6893,7 +6893,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order DHB 1-Testosterone Cypionate (Test Cyp – DHB) online in the USA?",
-          "answer": "DHB 1-Testosterone Cypionate (Test Cyp – DHB) is available to order online directly through pharmaqolabss.com for $62.23 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.12; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "DHB 1-Testosterone Cypionate (Test Cyp – DHB) is available to order online directly through pharmaqolabss.com for $62.23 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.12), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7075,7 +7075,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Primobol 5mg online in the USA?",
-          "answer": "Primobol 5mg is available to order online directly through pharmaqolabss.com for $54.48 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $51.76; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Primobol 5mg is available to order online directly through pharmaqolabss.com for $54.48 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $51.76), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7125,7 +7125,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Primobol 5mg?",
-          "answer": "Primobol 5mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Primobol 5mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -7161,7 +7161,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $63.50 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.33; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $63.50 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.33), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7290,7 +7290,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for MT-2 MELANOTAN 10mg?",
-          "answer": "MT-2 MELANOTAN 10mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "MT-2 MELANOTAN 10mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -7303,7 +7303,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order MT-2 MELANOTAN 10mg online in the USA?",
-          "answer": "Ordering MT-2 MELANOTAN 10mg in the USA takes under two minutes on pharmaqolabss.com (retail price $45.59 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $43.31; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering MT-2 MELANOTAN 10mg in the USA takes under two minutes on pharmaqolabss.com (retail price $45.59 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $43.31), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7343,7 +7343,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Drostanolone E 200mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Drostanolone E 200mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $53.21 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Drostanolone E 200mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $53.21 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7386,7 +7386,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Drostanolone E 200mg – PharmaQo Labs [Amps]?",
-          "answer": "Drostanolone E 200mg – PharmaQo Labs [Amps] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Drostanolone E 200mg – PharmaQo Labs [Amps] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -7414,7 +7414,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Drostanolone E 200mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Drostanolone E 200mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $53.21 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Drostanolone E 200mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $53.21 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $50.55), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -7435,7 +7435,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order TestoProp 100 online in the USA?",
-          "answer": "You can order TestoProp 100 directly online from pharmaqolabss.com at $41.78 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order TestoProp 100 directly online from pharmaqolabss.com at $41.78 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7491,7 +7491,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for TestoProp 100?",
-          "answer": "TestoProp 100 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "TestoProp 100 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -7506,7 +7506,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order TestoProp 100 online in the USA?",
-          "answer": "You can order TestoProp 100 directly online from pharmaqolabss.com at $41.78 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order TestoProp 100 directly online from pharmaqolabss.com at $41.78 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -7609,7 +7609,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order MK677 25MG online in the USA?",
-          "answer": "Ordering MK677 25MG in the USA takes under two minutes on pharmaqolabss.com (retail price $96.39 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $91.57; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering MK677 25MG in the USA takes under two minutes on pharmaqolabss.com (retail price $96.39 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $91.57), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7689,7 +7689,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order XXX Tabs online in the USA?",
-          "answer": "XXX Tabs is available to order online directly through pharmaqolabss.com for $68.58 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $65.15; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "XXX Tabs is available to order online directly through pharmaqolabss.com for $68.58 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $65.15), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7719,7 +7719,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for XXX Tabs?",
-          "answer": "XXX Tabs orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "XXX Tabs orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -7764,7 +7764,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order XXX Tabs online in the USA?",
-          "answer": "XXX Tabs is available to order online directly through pharmaqolabss.com for $68.58 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $65.15; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "XXX Tabs is available to order online directly through pharmaqolabss.com for $68.58 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $65.15), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -7785,7 +7785,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order BPC-157 – PharmaQo Labs [5mg] online in the USA?",
-          "answer": "BPC-157 – PharmaQo Labs [5mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "BPC-157 – PharmaQo Labs [5mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7815,7 +7815,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for BPC-157 – PharmaQo Labs [5mg]?",
-          "answer": "BPC-157 – PharmaQo Labs [5mg] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "BPC-157 – PharmaQo Labs [5mg] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -7860,7 +7860,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order BPC-157 – PharmaQo Labs [5mg] online in the USA?",
-          "answer": "BPC-157 – PharmaQo Labs [5mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "BPC-157 – PharmaQo Labs [5mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -7881,7 +7881,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Drostanolone P 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Drostanolone P 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $63.50 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.33; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Drostanolone P 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $63.50 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.33), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -7946,7 +7946,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Drostanolone P 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Drostanolone P 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $63.50 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.33; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Drostanolone P 100mg – PharmaQo Labs [Amps] is available to order online directly through pharmaqolabss.com for $63.50 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.33), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -7993,7 +7993,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Super Lean Tab – Pharmaqo Labs [60tabs/100mg]?",
-          "answer": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -8006,7 +8006,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Super Lean Tab – Pharmaqo Labs [60tabs/100mg] online in the USA?",
-          "answer": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg] is available to order online directly through pharmaqolabss.com for $101.49 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $96.42; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg] is available to order online directly through pharmaqolabss.com for $101.49 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $96.42), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8063,7 +8063,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Masteron-P 100 online in the USA?",
-          "answer": "Ordering Masteron-P 100 in the USA takes under two minutes on pharmaqolabss.com (retail price $50.67 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Masteron-P 100 in the USA takes under two minutes on pharmaqolabss.com (retail price $50.67 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8106,7 +8106,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Masteron-P 100?",
-          "answer": "Masteron-P 100 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Masteron-P 100 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -8134,7 +8134,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Masteron-P 100 online in the USA?",
-          "answer": "Ordering Masteron-P 100 in the USA takes under two minutes on pharmaqolabss.com (retail price $50.67 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Masteron-P 100 in the USA takes under two minutes on pharmaqolabss.com (retail price $50.67 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $48.14), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -8181,7 +8181,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenbolone E 200mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "You can order Trenbolone E 200mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $83.71 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $79.52; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Trenbolone E 200mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $83.71 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $79.52), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8251,7 +8251,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Nandrolone D 300mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "You can order Nandrolone D 300mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $62.10 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Nandrolone D 300mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $62.10 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8307,7 +8307,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Nandrolone D 300mg – PharmaQo Labs [Amps]?",
-          "answer": "Nandrolone D 300mg – PharmaQo Labs [Amps] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Nandrolone D 300mg – PharmaQo Labs [Amps] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -8322,7 +8322,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Nandrolone D 300mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "You can order Nandrolone D 300mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $62.10 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Nandrolone D 300mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $62.10 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -8343,7 +8343,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order OSTARINE MK2866 online in the USA?",
-          "answer": "Ordering OSTARINE MK2866 in the USA takes under two minutes on pharmaqolabss.com (retail price $62.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering OSTARINE MK2866 in the USA takes under two minutes on pharmaqolabss.com (retail price $62.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8554,7 +8554,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Testosterone C 200mg – PharmaQo Labs [Amps]?",
-          "answer": "Testosterone C 200mg – PharmaQo Labs [Amps] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Testosterone C 200mg – PharmaQo Labs [Amps] orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -8567,7 +8567,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Testosterone C 200mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Testosterone C 200mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $62.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Testosterone C 200mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $62.10 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8689,7 +8689,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Testosterone P 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Testosterone P 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $41.78 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Testosterone P 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $41.78 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8758,7 +8758,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Testosterone P 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Testosterone P 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $41.78 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Testosterone P 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $41.78 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $39.69), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -8779,7 +8779,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Tadalafil – Pharmaqo Labs [50tab/20mg] online in the USA?",
-          "answer": "You can order Tadalafil – Pharmaqo Labs [50tab/20mg] directly online from pharmaqolabss.com at $63.37 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.20; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Tadalafil – Pharmaqo Labs [50tab/20mg] directly online from pharmaqolabss.com at $63.37 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.20), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -8854,7 +8854,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Tadalafil – Pharmaqo Labs [50tab/20mg] online in the USA?",
-          "answer": "You can order Tadalafil – Pharmaqo Labs [50tab/20mg] directly online from pharmaqolabss.com at $63.37 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.20; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Tadalafil – Pharmaqo Labs [50tab/20mg] directly online from pharmaqolabss.com at $63.37 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $60.20), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -8987,7 +8987,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order ETT-500 online in the USA?",
-          "answer": "You can order ETT-500 directly online from pharmaqolabss.com at $74.80 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $71.06; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order ETT-500 directly online from pharmaqolabss.com at $74.80 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $71.06), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9057,7 +9057,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order GW 501516 Cardarine 20mg online in the USA?",
-          "answer": "You can order GW 501516 Cardarine 20mg directly online from pharmaqolabss.com at $78.61 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $74.68; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order GW 501516 Cardarine 20mg directly online from pharmaqolabss.com at $78.61 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $74.68), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9113,7 +9113,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for GW 501516 Cardarine 20mg?",
-          "answer": "GW 501516 Cardarine 20mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "GW 501516 Cardarine 20mg orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -9128,7 +9128,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order GW 501516 Cardarine 20mg online in the USA?",
-          "answer": "You can order GW 501516 Cardarine 20mg directly online from pharmaqolabss.com at $78.61 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $74.68; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order GW 501516 Cardarine 20mg directly online from pharmaqolabss.com at $78.61 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $74.68), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -9149,7 +9149,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Trenbolone Acetate 100mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Trenbolone Acetate 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $60.83 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $57.79; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Trenbolone Acetate 100mg – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $60.83 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $57.79), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9239,7 +9239,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] online in the USA?",
-          "answer": "Ordering Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] in the USA takes under two minutes on pharmaqolabss.com (retail price $88.79 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $84.35; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] in the USA takes under two minutes on pharmaqolabss.com (retail price $88.79 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $84.35), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9308,7 +9308,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] online in the USA?",
-          "answer": "Ordering Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] in the USA takes under two minutes on pharmaqolabss.com (retail price $88.79 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $84.35; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS] in the USA takes under two minutes on pharmaqolabss.com (retail price $88.79 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $84.35), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -9355,7 +9355,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Testosterone E 300mg – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "You can order Testosterone E 300mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $74.93 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $71.18; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "You can order Testosterone E 300mg – PharmaQo Labs [Amps] directly online from pharmaqolabss.com at $74.93 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $71.18), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9425,7 +9425,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Qomatropin 12mg 36iu Cartridge online in the USA?",
-          "answer": "Ordering Qomatropin 12mg 36iu Cartridge in the USA takes under two minutes on pharmaqolabss.com (retail price $125.74 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $119.45; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Qomatropin 12mg 36iu Cartridge in the USA takes under two minutes on pharmaqolabss.com (retail price $125.74 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $119.45), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9494,7 +9494,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Qomatropin 12mg 36iu Cartridge online in the USA?",
-          "answer": "Ordering Qomatropin 12mg 36iu Cartridge in the USA takes under two minutes on pharmaqolabss.com (retail price $125.74 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $119.45; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Qomatropin 12mg 36iu Cartridge in the USA takes under two minutes on pharmaqolabss.com (retail price $125.74 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $119.45), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -9515,7 +9515,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order TB-500 – PharmaQo Labs [10mg] online in the USA?",
-          "answer": "TB-500 – PharmaQo Labs [10mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "TB-500 – PharmaQo Labs [10mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9580,7 +9580,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order TB-500 – PharmaQo Labs [10mg] online in the USA?",
-          "answer": "TB-500 – PharmaQo Labs [10mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "TB-500 – PharmaQo Labs [10mg] is available to order online directly through pharmaqolabss.com for $62.10 per unit with no trade account required. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $59.00), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -9601,7 +9601,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Sustanon 250 – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Sustanon 250 – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $57.02 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $54.17; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Sustanon 250 – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $57.02 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $54.17), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9676,7 +9676,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Sustanon 250 – PharmaQo Labs [Amps] online in the USA?",
-          "answer": "Ordering Sustanon 250 – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $57.02 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $54.17; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Sustanon 250 – PharmaQo Labs [Amps] in the USA takes under two minutes on pharmaqolabss.com (retail price $57.02 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $54.17), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -9697,7 +9697,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Primobolan Depot 175 online in the USA?",
-          "answer": "Ordering Primobolan Depot 175 in the USA takes under two minutes on pharmaqolabss.com (retail price $111.63 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $106.05; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Primobolan Depot 175 in the USA takes under two minutes on pharmaqolabss.com (retail price $111.63 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $106.05), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -9740,7 +9740,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Primobolan Depot 175?",
-          "answer": "Primobolan Depot 175 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Primobolan Depot 175 orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -9768,7 +9768,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Primobolan Depot 175 online in the USA?",
-          "answer": "Ordering Primobolan Depot 175 in the USA takes under two minutes on pharmaqolabss.com (retail price $111.63 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $106.05; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Primobolan Depot 175 in the USA takes under two minutes on pharmaqolabss.com (retail price $111.63 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $106.05), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product"
         },
         {
@@ -9835,7 +9835,7 @@
           "id": "q-0015",
           "type": "which",
           "question": "Which payment methods are accepted for Old School Cut Cycle?",
-          "answer": "Old School Cut Cycle orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Orders under $100.00 are payable by Cryptocurrency only.",
+          "answer": "Old School Cut Cycle orders of $100.00 or more can be paid via Chime, Bank Transfer, Zelle, Gift Card, or Cryptocurrency (BTC, USDT, or USDC with an automatic 5% checkout discount). Minimum order subtotal is $100.00 across all payment methods.",
           "answerSource": "facts.payments",
           "links": [
             {
@@ -9957,7 +9957,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Beginner Bulk Cycle online in the USA?",
-          "answer": "Ordering Beginner Bulk Cycle in the USA takes under two minutes on pharmaqolabss.com (retail price $231.14 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $219.58; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Beginner Bulk Cycle in the USA takes under two minutes on pharmaqolabss.com (retail price $231.14 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $219.58), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {
@@ -10125,7 +10125,7 @@
           "id": "q-0001",
           "type": "how",
           "question": "How do I order Advanced Bulk Cycle online in the USA?",
-          "answer": "Ordering Advanced Bulk Cycle in the USA takes under two minutes on pharmaqolabss.com (retail price $447.04 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $424.69; required for orders under $100.00), or Chime, Bank Transfer, Zelle, or Gift Card on orders of $100.00 or more.",
+          "answer": "Ordering Advanced Bulk Cycle in the USA takes under two minutes on pharmaqolabss.com (retail price $447.04 per unit). Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $424.69), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
           "answerSource": "facts.shipping + facts.payments + catalog.product",
           "links": [
             {

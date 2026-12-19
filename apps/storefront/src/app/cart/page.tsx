@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { useCart } from '@/context/cart-context'
 import { TubGraphic } from '@pharmaqo/ui'
 import { formatWholesalePrice } from '@/lib/wholesale'
+import { MIN_ORDER_SUBTOTAL_MINOR } from '@/lib/payment-methods'
 import { getProductByHandle, products } from '@/lib/data'
 import WholesaleInvoiceActions from '@/components/wholesale-invoice-actions'
 
@@ -29,6 +30,8 @@ export default function CartPage() {
   const isFreeDelivery = freeDeliveryThreshold > 0 && differencePence <= 0
   const deliveryPence = isFreeDelivery ? 0 : 1500
   const totalPence = subtotal + deliveryPence
+  const meetsMinimumOrder = subtotal >= MIN_ORDER_SUBTOTAL_MINOR
+  const minOrderShortfall = Math.max(0, MIN_ORDER_SUBTOTAL_MINOR - subtotal)
 
   return (
     <div className="w-full bg-[#F6F5F1] py-10 sm:py-14 min-h-screen">
@@ -334,12 +337,32 @@ export default function CartPage() {
                 config={wholesaleConfig}
               />
 
-              <Link
-                href="/checkout"
-                className="w-full min-h-[48px] bg-accent text-white font-display font-bold text-sm uppercase tracking-wider rounded-md hover:bg-accent-hover flex items-center justify-center transition-colors shadow-md"
-              >
-                Proceed to Checkout
-              </Link>
+              {!meetsMinimumOrder && (
+                <div
+                  role="status"
+                  className="rounded-lg border border-[#5D0261]/30 bg-[#F5EAF8] p-3.5 text-xs text-[#0E1116]"
+                >
+                  Minimum order is <strong>$100.00</strong>. Add{' '}
+                  <strong>{formatWholesalePrice(minOrderShortfall, wholesaleConfig)}</strong> more
+                  to proceed to checkout.
+                </div>
+              )}
+
+              {meetsMinimumOrder ? (
+                <Link
+                  href="/checkout"
+                  className="w-full min-h-[48px] bg-accent text-white font-display font-bold text-sm uppercase tracking-wider rounded-md hover:bg-accent-hover flex items-center justify-center transition-colors shadow-md"
+                >
+                  Proceed to Checkout
+                </Link>
+              ) : (
+                <Link
+                  href="/shop"
+                  className="w-full min-h-[48px] bg-[#0E1116] text-white font-display font-bold text-sm uppercase tracking-wider rounded-md hover:bg-black flex items-center justify-center transition-colors"
+                >
+                  Add Items ($100.00 Min) →
+                </Link>
+              )}
             </div>
           </div>
         )}

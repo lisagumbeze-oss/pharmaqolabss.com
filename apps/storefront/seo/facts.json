@@ -70,32 +70,32 @@
   "payments": {
     "methods": [
       {
-        "name": "Gift Card",
-        "discount": null,
-        "notes": "Available for orders of $100.00 or more; payment details shared via WhatsApp or email after checkout."
-      },
-      {
-        "name": "Zelle",
-        "discount": null,
-        "notes": "Available for orders of $100.00 or more; recipient details shared via WhatsApp or email after checkout."
+        "name": "Cryptocurrency (BTC, USDT, USDC)",
+        "discount": "Automatic 5% checkout discount",
+        "notes": "Instant 5% savings applied at checkout ($100.00 minimum order subtotal applies to all orders)."
       },
       {
         "name": "Chime",
         "discount": null,
-        "notes": "Available for orders of $100.00 or more; payment details shared via WhatsApp or email after checkout."
+        "notes": "Available for all orders ($100.00 minimum order subtotal); payment details shared via WhatsApp or email after checkout."
       },
       {
         "name": "Bank Transfer",
         "discount": null,
-        "notes": "Available for orders of $100.00 or more; contact support via WhatsApp for bank transfer details after checkout."
+        "notes": "Available for all orders ($100.00 minimum order subtotal); contact support via WhatsApp for bank transfer details after checkout."
       },
       {
-        "name": "Cryptocurrency (BTC, USDT, USDC)",
-        "discount": "Automatic 5% checkout discount",
-        "notes": "Instant 5% savings applied at checkout; required payment method for orders under $100.00."
+        "name": "Zelle",
+        "discount": null,
+        "notes": "Available for all orders ($100.00 minimum order subtotal); recipient details shared via WhatsApp or email after checkout."
+      },
+      {
+        "name": "Gift Card",
+        "discount": null,
+        "notes": "Available for all orders ($100.00 minimum order subtotal); redemption details shared via WhatsApp or email after checkout."
       }
     ],
-    "summary": "Chime, Bank Transfer, Zelle, and Gift Card for orders of $100.00 or more, plus Cryptocurrency (BTC, USDT, USDC with an automatic 5% checkout discount, required for orders under $100.00)."
+    "summary": "Minimum order subtotal is $100.00. Accepted payment methods: Cryptocurrency (BTC, USDT, USDC with an automatic 5% checkout discount), Chime, Bank Transfer, Zelle, and Gift Card."
   },
   "returns": {
     "window": "30 days from receipt",

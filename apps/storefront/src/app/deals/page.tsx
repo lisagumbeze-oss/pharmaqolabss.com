@@ -74,7 +74,7 @@ export default function DealsPage() {
     {
       question: 'Does the 5% Cryptocurrency discount apply on top?',
       answer:
-        'Yes. Paying with Cryptocurrency (BTC, USDT, or USDC) at checkout deducts an additional 5% from your basket subtotal, and is the required payment method for orders under $100.00.',
+        'Yes. Paying with Cryptocurrency (BTC, USDT, or USDC) at checkout deducts an additional 5% from your basket subtotal (minimum order subtotal is $100.00).',
     },
     {
       question: 'Which shipping methods qualify for Free USA Delivery at $175+?',
@@ -255,7 +255,7 @@ export default function DealsPage() {
               </li>
               <li>
                 <strong>Returns &amp; Payments:</strong> Unopened sealed items qualify for 30-day
-                returns. Orders under $100.00 require Cryptocurrency (5% off).
+                returns. Minimum order subtotal is $100.00.
               </li>
             </ul>
           </div>

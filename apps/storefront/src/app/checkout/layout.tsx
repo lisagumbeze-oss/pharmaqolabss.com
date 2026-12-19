@@ -4,7 +4,7 @@ import { buildPageMetadata } from '@/lib/seo'
 export const metadata = buildPageMetadata({
   title: 'Checkout',
   description:
-    'Complete your Pharmaqo order with Cryptocurrency (5% off), Chime, Bank Transfer, Zelle, or Gift Card. Orders under $100 are payable by Cryptocurrency only.',
+    'Complete your Pharmaqo order ($100.00 minimum) with Cryptocurrency (5% off), Chime, Bank Transfer, Zelle, or Gift Card.',
   path: '/checkout',
   noIndex: true,
 })

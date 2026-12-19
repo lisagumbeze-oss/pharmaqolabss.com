@@ -21,7 +21,7 @@ import {
 } from './wholesale'
 import {
   getPaymentMethodShortLabel,
-  NON_CRYPTO_MIN_SUBTOTAL_MINOR,
+  MIN_ORDER_SUBTOTAL_MINOR,
   normalizePaymentMethod,
   type PaymentMethod,
 } from './payment-methods'
@@ -1065,14 +1065,13 @@ export async function createValidatedWholesaleOrderServer(input: CreateServerOrd
     baseDeliveryCostMinor: shippingDetails.methods[deliveryMethod].priceMinor,
   })
   const effectiveSubtotalMinor = promoResult.effectiveSubtotalMinor
-  const paymentMethod = normalizePaymentMethod(input.paymentMethod, 'bank_transfer')
-  if (paymentMethod !== 'crypto' && effectiveSubtotalMinor < NON_CRYPTO_MIN_SUBTOTAL_MINOR) {
+  if (effectiveSubtotalMinor < MIN_ORDER_SUBTOTAL_MINOR) {
     return {
       ok: false,
-      error:
-        'Orders under $100.00 are payable by Cryptocurrency only. Chime, Bank Transfer, Zelle, and Gift Card become available on orders of $100.00 or more.',
+      error: 'Minimum order subtotal is $100.00. Please add more items to proceed.',
     }
   }
+  const paymentMethod = normalizePaymentMethod(input.paymentMethod, 'crypto')
   const cryptoDiscountMinor =
     paymentMethod === 'crypto' ? Math.round(effectiveSubtotalMinor * 0.05) : 0
   const discountedSubtotalMinor = effectiveSubtotalMinor - cryptoDiscountMinor

@@ -1,6 +1,7 @@
 export type PaymentMethod = 'crypto' | 'chime' | 'bank_transfer' | 'zelle' | 'gift_card'
 
-export const NON_CRYPTO_MIN_SUBTOTAL_MINOR = 10000 // $100.00
+export const MIN_ORDER_SUBTOTAL_MINOR = 10000 // $100.00
+export const NON_CRYPTO_MIN_SUBTOTAL_MINOR = MIN_ORDER_SUBTOTAL_MINOR
 
 export interface PaymentMethodOption {
   id: PaymentMethod

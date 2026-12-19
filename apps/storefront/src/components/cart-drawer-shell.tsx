@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { useCart } from '@/context/cart-context'
 import { TubGraphic } from '@pharmaqo/ui'
 import { formatWholesalePrice } from '@/lib/wholesale'
+import { MIN_ORDER_SUBTOTAL_MINOR } from '@/lib/payment-methods'
 import { products } from '@/lib/data'
 
 export default function CartDrawerShell() {
@@ -306,13 +307,26 @@ export default function CartDrawerShell() {
           </p>
 
           <div className="mt-4 flex flex-col gap-2">
-            <Link
-              href="/checkout"
-              onClick={closeCart}
-              className="flex h-12 w-full items-center justify-center rounded-md bg-accent font-display text-sm font-bold uppercase tracking-wider text-white transition-all hover:bg-accent-hover hover:shadow-md"
-            >
-              Checkout
-            </Link>
+            {subtotal >= MIN_ORDER_SUBTOTAL_MINOR ? (
+              <Link
+                href="/checkout"
+                onClick={closeCart}
+                className="flex h-12 w-full items-center justify-center rounded-md bg-accent font-display text-sm font-bold uppercase tracking-wider text-white transition-all hover:bg-accent-hover hover:shadow-md"
+              >
+                Checkout
+              </Link>
+            ) : (
+              <div className="rounded-lg border border-[#5D0261]/30 bg-[#F5EAF8] p-3 text-center text-xs text-[#0E1116]">
+                Minimum order is <strong>$100.00</strong>. Add{' '}
+                <strong>
+                  {formatWholesalePrice(
+                    Math.max(0, MIN_ORDER_SUBTOTAL_MINOR - subtotal),
+                    wholesaleConfig,
+                  )}
+                </strong>{' '}
+                more to checkout.
+              </div>
+            )}
             <div className="flex items-center justify-between gap-2">
               <Link
                 href="/cart"

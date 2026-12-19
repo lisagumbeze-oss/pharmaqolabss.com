@@ -11,7 +11,7 @@ import { CHECKOUT_COUNTRIES, getShippingDetails } from '@/lib/countries'
 import {
   getPaymentMethodInstruction,
   getPaymentMethodLabel,
-  NON_CRYPTO_MIN_SUBTOTAL_MINOR,
+  MIN_ORDER_SUBTOTAL_MINOR,
   PAYMENT_METHOD_OPTIONS,
   type PaymentMethod,
 } from '@/lib/payment-methods'
@@ -51,14 +51,9 @@ export default function CheckoutPage() {
     }
   }, [confirmedOrder])
 
-  const isNonCryptoEligible = subtotal >= NON_CRYPTO_MIN_SUBTOTAL_MINOR
-  const effectivePaymentMethod: PaymentMethod = isNonCryptoEligible ? paymentMethod : 'crypto'
-
-  useEffect(() => {
-    if (!isNonCryptoEligible && paymentMethod !== 'crypto') {
-      setPaymentMethod('crypto')
-    }
-  }, [isNonCryptoEligible, paymentMethod])
+  const meetsMinimumOrder = subtotal >= MIN_ORDER_SUBTOTAL_MINOR
+  const minOrderShortfall = Math.max(0, MIN_ORDER_SUBTOTAL_MINOR - subtotal)
+  const effectivePaymentMethod: PaymentMethod = paymentMethod
 
   const shippingDetails = getShippingDetails(country)
   const selectedDelivery = shippingDetails.methods[deliveryMethod]
@@ -539,9 +534,7 @@ export default function CheckoutPage() {
                   4. Payment options
                 </h2>
                 <div className="border border-[#E3E1DA] rounded-lg overflow-hidden divide-y divide-[#E3E1DA]">
-                  {PAYMENT_METHOD_OPTIONS.filter(
-                    (opt) => opt.id === 'crypto' || isNonCryptoEligible,
-                  ).map((opt) => {
+                  {PAYMENT_METHOD_OPTIONS.map((opt) => {
                     const isSelected = effectivePaymentMethod === opt.id
                     return (
                       <label
@@ -586,11 +579,20 @@ export default function CheckoutPage() {
                     )
                   })}
                 </div>
-                {!isNonCryptoEligible && (
-                  <p className="mt-3 text-xs text-[#5B6470]">
-                    Orders under $100.00 are payable by Cryptocurrency only. Chime, Bank Transfer,
-                    Zelle, and Gift Card become available on orders of $100.00 or more.
-                  </p>
+                {!meetsMinimumOrder && (
+                  <div
+                    role="alert"
+                    className="mt-3 rounded-lg border border-[#5D0261]/30 bg-[#F5EAF8] p-3.5 text-xs text-[#0E1116] flex flex-wrap items-center justify-between gap-2"
+                  >
+                    <span>
+                      Minimum order subtotal is <strong>$100.00</strong>. Please add{' '}
+                      <strong>{formatWholesalePrice(minOrderShortfall, wholesaleConfig)}</strong>{' '}
+                      more to place your order.
+                    </span>
+                    <Link href="/shop" className="font-bold text-[#5D0261] underline">
+                      Add Products →
+                    </Link>
+                  </div>
                 )}
               </div>
 
@@ -618,7 +620,7 @@ export default function CheckoutPage() {
 
               <button
                 type="submit"
-                disabled={submitting || pricedCart.stockErrors.length > 0}
+                disabled={submitting || !meetsMinimumOrder || pricedCart.stockErrors.length > 0}
                 className="w-full h-14 bg-accent text-white font-display font-bold text-base uppercase tracking-wider rounded-md hover:bg-accent-hover transition-all shadow-md disabled:opacity-50"
               >
                 {submitting
