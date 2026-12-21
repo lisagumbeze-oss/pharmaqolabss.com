@@ -28,6 +28,8 @@ export interface WholesaleProductOverride {
   tiers?: WholesaleTierRule[]
 }
 
+export type TierCountingMode = 'perProduct' | 'perCategory' | 'wholeCart'
+
 export interface WholesalePricingConfig {
   enabled: boolean
   moq: number
@@ -36,6 +38,7 @@ export interface WholesalePricingConfig {
   stackWithSale: boolean
   stackWithCoupon: boolean
   countAcrossVariants: boolean
+  tierCountingMode?: TierCountingMode
   tiers: WholesaleTierRule[]
   categoryRules?: Record<string, WholesaleCategoryRule>
   productOverrides?: Record<string, WholesaleProductOverride>
@@ -550,11 +553,22 @@ export function priceCart(
   config: WholesalePricingConfig = DEFAULT_WHOLESALE_CONFIG,
 ): PricedCartResult {
   const productQuantities = new Map<string, number>()
+  const categoryQuantities = new Map<string, number>()
+  let wholeCartEligibleQty = 0
+  const countingMode: TierCountingMode = config.tierCountingMode ?? 'wholeCart'
 
   for (const line of lines) {
     if (line.quantity <= 0) continue
+    const qty = Math.floor(line.quantity)
     const prev = productQuantities.get(line.productId) ?? 0
-    productQuantities.set(line.productId, prev + Math.floor(line.quantity))
+    productQuantities.set(line.productId, prev + qty)
+
+    const prod = resolveProduct(line.productId)
+    if (prod && isProductWholesaleEligible(prod, config)) {
+      wholeCartEligibleQty += qty
+      const catKey = (prod.categorySlug || 'uncategorized').toLowerCase()
+      categoryQuantities.set(catKey, (categoryQuantities.get(catKey) ?? 0) + qty)
+    }
   }
 
   const pricedLines: PricedCartLine[] = []
@@ -582,9 +596,20 @@ export function priceCart(
         ? { ...baseProduct, price: Math.max(0, Math.round(line.variantPriceMinor)) }
         : baseProduct
 
-    const aggregateQty = config.countAcrossVariants
-      ? (productQuantities.get(line.productId) ?? qty)
-      : qty
+    const isEligible = isProductWholesaleEligible(productForPricing, config)
+    let aggregateQty = qty
+    if (isEligible) {
+      if (countingMode === 'wholeCart') {
+        aggregateQty = wholeCartEligibleQty
+      } else if (countingMode === 'perCategory') {
+        const catKey = (baseProduct.categorySlug || 'uncategorized').toLowerCase()
+        aggregateQty = categoryQuantities.get(catKey) ?? qty
+      } else {
+        aggregateQty = config.countAcrossVariants
+          ? (productQuantities.get(line.productId) ?? qty)
+          : qty
+      }
+    }
 
     const lineResult = getLineTotal(productForPricing, qty, config, aggregateQty)
     const nextTier = getNextTier(productForPricing, qty, config, aggregateQty)

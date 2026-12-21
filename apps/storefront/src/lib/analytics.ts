@@ -6,6 +6,12 @@ export type WholesaleAnalyticsEvent =
   | 'bulk_add_to_cart'
   | 'wholesale_inquiry_submit'
   | 'wholesale_nav_click'
+  | 'invoice_download_click'
+  | 'invoice_generated'
+  | 'invoice_email_submit'
+  | 'invoice_email_sent'
+  | 'invoice_resume'
+  | 'invoice_to_checkout'
 
 export function trackWholesaleEvent(
   event: WholesaleAnalyticsEvent,

@@ -11,6 +11,8 @@ import {
 } from '@pharmaqo/config'
 import type { OrderLineTierSnapshot, WholesalePricingConfig } from '@pharmaqo/calculators'
 import { products, getProductByHandle } from './data'
+import { brand } from './brand'
+import { signInvoiceToken } from './invoice-token'
 import { getShippingDetails } from './countries'
 import { calculateSeasonalCartPromo } from './promo'
 import {
@@ -1386,6 +1388,7 @@ export interface SendWholesaleInvoiceEmailInput {
   customerName?: string
   companyName?: string
   notes?: string
+  copyToStore?: boolean
   items: { productId: string; variant?: string; quantity: number }[]
 }
 
@@ -1432,10 +1435,19 @@ export async function sendWholesaleInvoiceEmailServer(
   const cleanNotes = sanitizePlainText(input.notes || '', 600)
 
   const reference = `PQ-INV-${crypto.randomInt(10000, 99999)}`
+  const token = signInvoiceToken(
+    resolvedItems.map((it) => ({
+      productId: it.product.id,
+      variant: it.variant,
+      quantity: it.quantity,
+    })),
+  )
+  const resumeUrl = `${brand.url}/wholesale?invoice=${encodeURIComponent(token)}`
   const invoice = buildWholesaleInvoiceData({
     items: resolvedItems,
     config: pricingConfig,
     reference,
+    resumeUrl,
     customerName: cleanName || undefined,
     companyName: cleanCompany || undefined,
     customerEmail: cleanEmail,
@@ -1444,11 +1456,13 @@ export async function sendWholesaleInvoiceEmailServer(
 
   const pdfBytes = buildWholesaleInvoicePdfBytes(invoice)
   const pdfBase64 = Buffer.from(pdfBytes).toString('base64')
-  const filename = `Pharmaqo-Wholesale-Invoice-${invoice.reference}.pdf`
+  const filename = `Invoice-${brand.name}-${invoice.reference}-${invoice.issuedAtIso.slice(0, 10)}.pdf`
 
   const adminEmail = getAdminNotificationEmail(settings.notificationEmail)
   const customerTemplate = buildWholesaleInvoiceCustomerEmail(invoice, settings)
   const adminTemplate = buildWholesaleInvoiceAdminEmail(invoice)
+
+  const copyToStore = Boolean(input.copyToStore)
 
   const delivery = await sendDualNotifications({
     customer: {
@@ -1460,30 +1474,36 @@ export async function sendWholesaleInvoiceEmailServer(
       attachments: [{ filename, content: pdfBase64 }],
       tags: [{ name: 'category', value: 'wholesale_invoice_customer' }],
     },
-    admin: {
-      to: adminEmail,
-      replyTo: cleanEmail,
-      subject: adminTemplate.subject,
-      html: adminTemplate.html,
-      text: adminTemplate.text,
-      attachments: [{ filename, content: pdfBase64 }],
-      tags: [{ name: 'category', value: 'wholesale_invoice_admin' }],
-    },
-    webhookEvent: {
-      type: 'wholesale_inquiry',
-      data: { notifyEmail: adminEmail, invoice },
-    },
+    ...(copyToStore
+      ? {
+          admin: {
+            to: adminEmail,
+            replyTo: cleanEmail,
+            subject: adminTemplate.subject,
+            html: adminTemplate.html,
+            text: adminTemplate.text,
+            attachments: [{ filename, content: pdfBase64 }],
+            tags: [{ name: 'category', value: 'wholesale_invoice_admin' }],
+          },
+          webhookEvent: {
+            type: 'wholesale_inquiry' as const,
+            data: { notifyEmail: adminEmail, invoice },
+          },
+        }
+      : {}),
   })
 
-  const totalFormatted = formatInvoiceCurrency(invoice.totalWithVatMinor, invoice)
-  await createAdminNotificationServer({
-    type: 'inquiry',
-    title: `Wholesale Invoice ${invoice.reference} · ${totalFormatted}`,
-    summary: `${cleanCompany || cleanName || cleanEmail} (${cleanEmail}) · ${invoice.skuCount} SKUs / ${invoice.totalUnits} units`,
-    reference: invoice.reference,
-    targetTab: 'inquiries',
-    emailDelivery: summarizeEmailDelivery(delivery),
-  })
+  if (copyToStore) {
+    const totalFormatted = formatInvoiceCurrency(invoice.totalWithVatMinor, invoice)
+    await createAdminNotificationServer({
+      type: 'inquiry',
+      title: `Wholesale Invoice ${invoice.reference} · ${totalFormatted}`,
+      summary: `${cleanCompany || cleanName || cleanEmail} (${cleanEmail}) · ${invoice.skuCount} SKUs / ${invoice.totalUnits} units`,
+      reference: invoice.reference,
+      targetTab: 'inquiries',
+      emailDelivery: summarizeEmailDelivery(delivery),
+    })
+  }
 
   return { ok: true, invoice, delivery }
 }

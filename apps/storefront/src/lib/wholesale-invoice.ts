@@ -2,7 +2,7 @@ import { formatMinorCurrency } from '@pharmaqo/calculators'
 import { brand } from './brand'
 import type { Product } from './data'
 import {
-  getProductLineTotal,
+  priceStorefrontCart,
   resolveVariantBasePriceMinor,
   type WholesalePricingConfig,
 } from './wholesale'
@@ -29,6 +29,8 @@ export interface WholesaleInvoiceLine {
 export interface WholesaleInvoiceData {
   reference: string
   issuedAtIso: string
+  validUntilIso: string
+  resumeUrl?: string
   currency: string
   locale: string
   customerName?: string
@@ -68,36 +70,42 @@ export function buildWholesaleInvoiceData(params: {
   items: InvoiceLineInput[]
   config: WholesalePricingConfig
   reference?: string
+  resumeUrl?: string
   customerName?: string
   companyName?: string
   customerEmail?: string
   notes?: string
 }): WholesaleInvoiceData {
   const { config } = params
+  const validEntries = params.items
+    .map((entry) => ({
+      product: entry.product,
+      variant: (entry.variant || 'Standard').trim() || 'Standard',
+      quantity: Math.max(0, Math.floor(entry.quantity || 0)),
+    }))
+    .filter((e) => e.quantity > 0)
+
+  const priced = priceStorefrontCart(
+    validEntries.map((e) => ({
+      productId: e.product.id,
+      variantKey: e.variant,
+      quantity: e.quantity,
+      variantPriceMinor: resolveVariantBasePriceMinor(e.product, e.variant),
+    })),
+    config,
+  )
+
   const lines: WholesaleInvoiceLine[] = []
-  let totalUnits = 0
-  let retailTotalMinor = 0
-  let subtotalMinor = 0
-
-  for (const entry of params.items) {
-    const qty = Math.max(0, Math.floor(entry.quantity || 0))
-    if (qty <= 0) continue
-
-    const variant = (entry.variant || 'Standard').trim() || 'Standard'
-    const baseMinor = resolveVariantBasePriceMinor(entry.product, variant)
-    const pricedProduct: Product = { ...entry.product, price: baseMinor }
-    const lineResult = getProductLineTotal(pricedProduct, qty, config)
-
-    totalUnits += qty
-    retailTotalMinor += lineResult.retailTotalMinor
-    subtotalMinor += lineResult.lineTotalMinor
-
+  for (let i = 0; i < validEntries.length; i += 1) {
+    const entry = validEntries[i]!
+    const lineResult = priced.lines[i]
+    if (!lineResult) continue
     lines.push({
       productId: entry.product.id,
       handle: entry.product.handle,
       productName: entry.product.name,
       category: entry.product.category,
-      variant,
+      variant: entry.variant,
       servingSize: entry.product.servingSize || 'Standard',
       ingredients: entry.product.ingredients || [],
       description: (entry.product.description || '').replace(/\s+/g, ' ').trim(),
@@ -108,7 +116,7 @@ export function buildWholesaleInvoiceData(params: {
           key: s.key.trim(),
           value: s.value.replace(/\s+/g, ' ').trim(),
         })),
-      quantity: qty,
+      quantity: entry.quantity,
       retailUnitPriceMinor: lineResult.unitResult.effectiveRetailUnitPriceMinor,
       unitPriceMinor: lineResult.unitPriceMinor,
       discountPercent: lineResult.unitResult.effectiveDiscountPercent,
@@ -118,17 +126,24 @@ export function buildWholesaleInvoiceData(params: {
     })
   }
 
-  const savingsMinor = Math.max(0, retailTotalMinor - subtotalMinor)
+  const totalUnits = priced.totalUnits
+  const retailTotalMinor = priced.retailSubtotalMinor
+  const subtotalMinor = priced.subtotalMinor
+  const savingsMinor = priced.totalSavingsMinor
   const vatMinor = 0
   const totalWithVatMinor = subtotalMinor
   const cryptoDiscountMinor = Math.round(subtotalMinor * 0.05)
   const cryptoSubtotalMinor = subtotalMinor - cryptoDiscountMinor
   const cryptoVatMinor = 0
   const cryptoTotalWithVatMinor = cryptoSubtotalMinor
+  const issuedAt = new Date()
+  const validUntil = new Date(issuedAt.getTime() + 7 * 24 * 60 * 60 * 1000)
 
   return {
     reference: params.reference || generateWholesaleInvoiceReference(),
-    issuedAtIso: new Date().toISOString(),
+    issuedAtIso: issuedAt.toISOString(),
+    validUntilIso: validUntil.toISOString(),
+    ...(params.resumeUrl ? { resumeUrl: params.resumeUrl } : {}),
     currency: config.currency || brand.currency,
     locale: config.locale || brand.locale,
     ...(params.customerName ? { customerName: params.customerName.trim() } : {}),
@@ -340,7 +355,7 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
 
       cmds.push(
         pdfText(
-          'WHOLESALE PRO-FORMA INVOICE',
+          'PROFORMA INVOICE',
           MARGIN_X + 260,
           PAGE_H - 30,
           13,
@@ -603,6 +618,8 @@ export function buildWholesaleInvoicePdfBytes(invoice: WholesaleInvoiceData): Ui
     '• Accepted payments: Crypto (5% off), Chime, Bank Transfer, Zelle, Gift Card',
     '• Crypto (BTC/USDT/USDC): Extra 5% off subtotal at checkout',
     `  Est. Total w/ 5% Crypto Discount: ${formatInvoiceCurrency(invoice.cryptoTotalWithVatMinor, invoice)}`,
+    '• Valid for 7 days · Note: This is a proforma quote, not a receipt.',
+    ...(invoice.resumeUrl ? [`• Resume order: ${invoice.resumeUrl}`] : []),
     `• Support: ${brand.support.email} | WhatsApp chat on ${brand.url}/contact`,
   ]
   let infoY = y - 34

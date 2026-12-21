@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
@@ -12,9 +12,11 @@ import {
   getProductLineTotal,
   getProductNextTier,
   isWholesaleProduct,
+  priceStorefrontCart,
   resolveVariantBasePriceMinor,
   STOREFRONT_SIZES,
 } from '@/lib/wholesale'
+import { trackWholesaleEvent } from '@/lib/analytics'
 import { TubGraphic } from '@pharmaqo/ui'
 import WholesaleInvoiceActions from './wholesale-invoice-actions'
 
@@ -29,6 +31,49 @@ export default function BulkOrderBuilder() {
   const [csvInput, setCsvInput] = useState('')
   const [csvMessage, setCsvMessage] = useState<string | null>(null)
   const [addedFeedback, setAddedFeedback] = useState<string | null>(null)
+  const [resumeNotice, setResumeNotice] = useState<string | null>(null)
+
+  useEffect(() => {
+    const token = new URLSearchParams(window.location.search).get('invoice')
+    if (!token) return
+    let cancelled = false
+    fetch(`/api/wholesale/invoice?token=${encodeURIComponent(token)}`)
+      .then((r) => r.json())
+      .then(
+        (data: {
+          ok?: boolean
+          error?: string
+          warnings?: string[]
+          items?: { productId: string; variant?: string; quantity: number }[]
+        }) => {
+          if (cancelled) return
+          if (!data.ok || !Array.isArray(data.items)) {
+            setResumeNotice(data.error || 'Could not restore proforma invoice selection.')
+            return
+          }
+          const nextQty: Record<string, number> = {}
+          const nextVar: Record<string, string> = {}
+          for (const it of data.items) {
+            nextQty[it.productId] = (nextQty[it.productId] || 0) + it.quantity
+            if (it.variant) nextVar[it.productId] = it.variant
+          }
+          setQuantities(nextQty)
+          setVariants((prev) => ({ ...prev, ...nextVar }))
+          const warnText =
+            data.warnings && data.warnings.length > 0 ? ` (${data.warnings.join(' ')})` : ''
+          setResumeNotice(
+            `Restored ${data.items.length} line item(s) from your proforma invoice at live storefront prices.${warnText}`,
+          )
+          trackWholesaleEvent('invoice_resume', { lineCount: data.items.length })
+        },
+      )
+      .catch(() => {
+        if (!cancelled) setResumeNotice('Could not restore proforma invoice selection.')
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   const eligibleProducts = useMemo(
     () => products.filter((p) => isWholesaleProduct(p, wholesaleConfig)),
@@ -71,15 +116,11 @@ export default function BulkOrderBuilder() {
   }
 
   const summary = useMemo(() => {
-    let totalUnits = 0
-    let retailTotalMinor = 0
-    let discountedTotalMinor = 0
-    const selectedLines: {
+    const selectedRaw: {
       product: (typeof products)[number]
       variant: string
       quantity: number
       baseMinor: number
-      line: ReturnType<typeof getProductLineTotal>
     }[] = []
 
     for (const product of products) {
@@ -87,25 +128,43 @@ export default function BulkOrderBuilder() {
       if (qty <= 0) continue
       const variant = variants[product.id] || 'Standard'
       const baseMinor = resolveVariantBasePriceMinor(product, variant)
-      const pricedProd = { ...product, price: baseMinor }
-      const line = getProductLineTotal(pricedProd, qty, wholesaleConfig)
-      totalUnits += qty
-      retailTotalMinor += line.retailTotalMinor
-      discountedTotalMinor += line.lineTotalMinor
-      selectedLines.push({ product, variant, quantity: qty, baseMinor, line })
+      selectedRaw.push({ product, variant, quantity: qty, baseMinor })
     }
 
-    const vatMinor = Math.round(discountedTotalMinor * 0.2)
-    const totalWithVatMinor = discountedTotalMinor + vatMinor
+    const priced = priceStorefrontCart(
+      selectedRaw.map((e) => ({
+        productId: e.product.id,
+        variantKey: e.variant,
+        quantity: e.quantity,
+        variantPriceMinor: e.baseMinor,
+      })),
+      wholesaleConfig,
+    )
+
+    const selectedLines = selectedRaw.map((entry, idx) => {
+      const pricedLine = priced.lines[idx]
+      const fallbackLine = getProductLineTotal(
+        { ...entry.product, price: entry.baseMinor },
+        entry.quantity,
+        wholesaleConfig,
+      )
+      return {
+        ...entry,
+        line: pricedLine || fallbackLine,
+      }
+    })
+
+    const vatMinor = 0
+    const totalWithVatMinor = priced.subtotalMinor
 
     return {
-      totalUnits,
+      totalUnits: priced.totalUnits,
       skuCount: selectedLines.length,
-      retailTotalMinor,
-      discountedTotalMinor,
+      retailTotalMinor: priced.retailSubtotalMinor,
+      discountedTotalMinor: priced.subtotalMinor,
       vatMinor,
       totalWithVatMinor,
-      savingsMinor: Math.max(0, retailTotalMinor - discountedTotalMinor),
+      savingsMinor: priced.totalSavingsMinor,
       selectedLines,
     }
   }, [quantities, variants, wholesaleConfig])
@@ -201,6 +260,14 @@ export default function BulkOrderBuilder() {
 
   return (
     <div id="bulk-order-builder" className="scroll-mt-24 flex flex-col gap-6">
+      {resumeNotice && (
+        <div
+          role="status"
+          className="rounded-xl border border-[#5D0261]/30 bg-[#F5EAF8] px-5 py-3.5 text-xs font-semibold text-[#0E1116]"
+        >
+          ✓ {resumeNotice}
+        </div>
+      )}
       {/* Toolbar */}
       <div className="bg-white border border-[#E3E1DA] rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col gap-4">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
@@ -654,16 +721,23 @@ export default function BulkOrderBuilder() {
             </span>
           </div>
 
-          {/* Pre-checkout Actions: Add to Cart, Download your invoice, Email invoice, Checkout */}
+          {/* Pre-checkout Actions: Checkout (primary), Download your invoice, Send invoice by email, Add all to cart */}
           <div className="flex flex-col gap-2.5">
             <button
               type="button"
-              onClick={handleAddAllToCart}
-              disabled={summary.selectedLines.length === 0}
-              className="w-full min-h-[46px] px-4 rounded-md border border-[#0E1116] bg-white text-[#0E1116] font-display font-bold text-xs uppercase tracking-wider hover:bg-paper transition-colors disabled:opacity-45 flex items-center justify-center gap-2"
+              onClick={() => {
+                trackWholesaleEvent('invoice_to_checkout', {
+                  totalUnits: summary.totalUnits,
+                  skuCount: summary.skuCount,
+                })
+                handleProceedToCheckout()
+              }}
+              disabled={summary.selectedLines.length === 0 && itemCount === 0}
+              className="w-full min-h-[52px] px-4 rounded-md bg-accent text-white font-display font-bold text-sm uppercase tracking-wider hover:bg-accent-hover transition-colors shadow-sm disabled:opacity-45"
             >
-              <ShoppingBag size={15} aria-hidden="true" />
-              Add all to cart ({summary.totalUnits} units)
+              {summary.selectedLines.length > 0
+                ? `Checkout (${summary.totalUnits} units)`
+                : `Checkout (${itemCount} in cart)`}
             </button>
 
             <WholesaleInvoiceActions
@@ -677,13 +751,12 @@ export default function BulkOrderBuilder() {
 
             <button
               type="button"
-              onClick={handleProceedToCheckout}
-              disabled={summary.selectedLines.length === 0 && itemCount === 0}
-              className="w-full min-h-[52px] px-4 rounded-md bg-accent text-white font-display font-bold text-sm uppercase tracking-wider hover:bg-accent-hover transition-colors shadow-sm disabled:opacity-45"
+              onClick={handleAddAllToCart}
+              disabled={summary.selectedLines.length === 0}
+              className="w-full min-h-[46px] px-4 rounded-md border border-[#0E1116] bg-white text-[#0E1116] font-display font-bold text-xs uppercase tracking-wider hover:bg-paper transition-colors disabled:opacity-45 flex items-center justify-center gap-2"
             >
-              {summary.selectedLines.length > 0
-                ? `Checkout (${summary.totalUnits} units)`
-                : `Checkout (${itemCount} in cart)`}
+              <ShoppingBag size={15} aria-hidden="true" />
+              Add all to cart ({summary.totalUnits} units)
             </button>
           </div>
 

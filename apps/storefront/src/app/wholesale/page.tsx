@@ -63,6 +63,11 @@ export default async function WholesalePage({
         'Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, USDC — 5% off), Chime, Bank Transfer, Zelle, and Gift Card.',
     },
     {
+      question: 'Can I get an invoice before I pay?',
+      answer:
+        'Yes. After selecting your products and quantities in the Bulk Order Builder above, click "Download your invoice" for a Proforma PDF or "Send invoice by email" to receive a copy with a 7-day resume link.',
+    },
+    {
       question: 'What is the return policy on bulk and wholesale orders?',
       answer: `All unopened items in original sealed packaging are covered by our 30-day return guarantee. Contact ${brand.support.email} with your order reference for return authorisation.`,
     },

@@ -29,11 +29,15 @@ export interface WholesaleProductOverride {
   tiers?: WholesaleTierRule[]
 }
 
+export type TierCountingMode = 'perProduct' | 'perCategory' | 'wholeCart'
+
 export interface WholesaleConfig {
   /** Global master switch */
   enabled: boolean
   /** Default minimum order quantity for first bulk tier */
   moq: number
+  /** How quantities are counted toward bulk tiers */
+  tierCountingMode?: TierCountingMode
   /** Store currency (ISO 4217) */
   currency: string
   /** Formatting locale */
@@ -74,6 +78,11 @@ function parseIntEnv(value: string | undefined, fallback: number): number {
   return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback
 }
 
+function parseCountingMode(value: string | undefined): TierCountingMode {
+  if (value === 'perProduct' || value === 'perCategory' || value === 'wholeCart') return value
+  return 'wholeCart'
+}
+
 export function getDefaultWholesaleConfig(): WholesaleConfig {
   const proc = (globalThis as unknown as { process?: { env?: Record<string, string | undefined> } })
     .process
@@ -98,6 +107,7 @@ export function getDefaultWholesaleConfig(): WholesaleConfig {
     stackWithSale: parseBoolEnv(envObj.WHOLESALE_STACK_WITH_SALE, false),
     stackWithCoupon: parseBoolEnv(envObj.WHOLESALE_STACK_WITH_COUPON, false),
     countAcrossVariants: parseBoolEnv(envObj.WHOLESALE_COUNT_ACROSS_VARIANTS, true),
+    tierCountingMode: parseCountingMode(envObj.WHOLESALE_TIER_COUNTING_MODE),
     tiers,
     categoryRules: {},
     productOverrides: {},
