@@ -39,7 +39,10 @@ export default async function WholesalePage({
   const faqItems = [
     {
       question: `What is the minimum order quantity (MOQ) for ${brand.name} wholesale pricing?`,
-      answer: `Bulk tier discounts start automatically at ${config.moq} units per product. When cross-variant counting is active, mixing different pack options of the same SKU counts toward the same tier.`,
+      answer:
+        config.tierCountingMode === 'wholeCart'
+          ? `Bulk tier discounts start automatically at ${config.moq} units. With mix-and-match cart counting active, combining different wholesale-eligible products in your order counts toward the same tier.`
+          : `Bulk tier discounts start automatically at ${config.moq} units per product. When cross-variant counting is active, mixing different pack options of the same SKU counts toward the same tier.`,
     },
     {
       question: 'Do I need a trade account or manual approval to buy in bulk?',

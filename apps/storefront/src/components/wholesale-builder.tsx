@@ -721,6 +721,33 @@ export default function BulkOrderBuilder() {
             </span>
           </div>
 
+          {(() => {
+            const nextTier = wholesaleConfig.tiers
+              .slice()
+              .sort((a, b) => a.minQty - b.minQty)
+              .find((t) => summary.totalUnits < t.minQty)
+            if (nextTier) {
+              const needed = nextTier.minQty - summary.totalUnits
+              return (
+                <div className="rounded-lg border border-[#5D0261]/25 bg-[#F5EAF8] px-3 py-2 text-[11px] font-semibold text-[#5D0261]">
+                  {wholesaleConfig.tierCountingMode === 'wholeCart'
+                    ? 'Mix & match across products · '
+                    : ''}
+                  Add {needed} more unit{needed === 1 ? '' : 's'} to unlock{' '}
+                  {nextTier.discountPercent}% off ({nextTier.label}).
+                </div>
+              )
+            }
+            if (summary.totalUnits > 0) {
+              return (
+                <div className="rounded-lg border border-[#166534]/25 bg-[#DCFCE7] px-3 py-2 text-[11px] font-semibold text-[#166534]">
+                  Top wholesale tier unlocked — maximum bulk discount applied.
+                </div>
+              )
+            }
+            return null
+          })()}
+
           {/* Pre-checkout Actions: Checkout (primary), Download your invoice, Send invoice by email, Add all to cart */}
           <div className="flex flex-col gap-2.5">
             <button
