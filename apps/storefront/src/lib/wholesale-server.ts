@@ -193,14 +193,7 @@ function readFileStore(): WholesaleStoreData {
     if (fs.existsSync(filePath)) {
       const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Partial<WholesaleStoreData>
       return {
-        settings: {
-          ...defaultWholesaleConfig,
-          ...(parsed.settings || {}),
-          tiers:
-            parsed.settings?.tiers && parsed.settings.tiers.length > 0
-              ? parsed.settings.tiers
-              : defaultWholesaleConfig.tiers,
-        },
+        settings: normalizeSettings(parsed.settings),
         inquiries: Array.isArray(parsed.inquiries) ? parsed.inquiries : [],
         orders: Array.isArray(parsed.orders) ? parsed.orders : [],
         contactMessages: Array.isArray(parsed.contactMessages) ? parsed.contactMessages : [],
@@ -327,11 +320,27 @@ export async function loadAdminDashboardSnapshotServer(): Promise<AdminDashboard
   )
 }
 
+function isLegacyDefaultTiers(tiers?: WholesaleTierRule[] | null): boolean {
+  if (!Array.isArray(tiers) || tiers.length !== 4) return false
+  const expectedMin = [1, 10, 50, 100]
+  const expectedDiscount = [0, 5, 10, 15]
+  return tiers.every(
+    (t, idx) =>
+      t && t.minQty === expectedMin[idx] && Number(t.discountPercent) === expectedDiscount[idx],
+  )
+}
+
 function normalizeSettings(raw?: Partial<WholesaleConfig> | null): WholesaleConfig {
+  const upgradeLegacy = isLegacyDefaultTiers(raw?.tiers)
   return {
     ...defaultWholesaleConfig,
     ...(raw || {}),
-    tiers: raw?.tiers && raw.tiers.length > 0 ? raw.tiers : defaultWholesaleConfig.tiers,
+    moq: upgradeLegacy ? defaultWholesaleConfig.moq : (raw?.moq ?? defaultWholesaleConfig.moq),
+    tierCountingMode: raw?.tierCountingMode ?? defaultWholesaleConfig.tierCountingMode,
+    tiers:
+      raw?.tiers && raw.tiers.length > 0 && !upgradeLegacy
+        ? raw.tiers
+        : defaultWholesaleConfig.tiers,
     categoryRules: raw?.categoryRules ?? defaultWholesaleConfig.categoryRules,
     productOverrides: raw?.productOverrides ?? defaultWholesaleConfig.productOverrides,
   }

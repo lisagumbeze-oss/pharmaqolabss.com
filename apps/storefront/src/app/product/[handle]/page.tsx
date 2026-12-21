@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     title: seoOverride?.title || `${product.name} — Retail & Wholesale Bulk`,
     description:
       seoOverride?.description ||
-      `${product.description} Order single units or save up to 15% with wholesale bulk tier pricing.`,
+      `${product.description} Order single units or save up to 30% with wholesale bulk tier pricing.`,
     path: `/product/${product.handle}`,
     image: product.image || undefined,
     imageAlt: product.name,

@@ -35,7 +35,7 @@ const faqSchema = buildFaqSchema([
   {
     question: 'What payment methods and bulk discounts do you offer?',
     answer:
-      'Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount), Chime, Bank Transfer, Zelle, and Gift Card. Orders of 10+ units also qualify automatically for wholesale tier savings: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.',
+      'Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, USDC — with an automatic 5% checkout discount), Chime, Bank Transfer, Zelle, and Gift Card. Orders of 6+ units (mix & match across eligible products) also qualify automatically for wholesale tier savings: 10% off at 6+, 15% at 12+, 20% at 25+, 25% at 50+, and 30% at 100+ units.',
   },
   {
     question: 'What is your 30-day guarantee?',

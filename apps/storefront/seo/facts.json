@@ -118,12 +118,14 @@
   "wholesale": {
     "enabled": true,
     "publicPricing": "No trade login or manual approval required; bulk tier pricing applies automatically on product pages, in the shop, and in the Bulk Order Builder (/wholesale).",
-    "minOrder": "10 units per product for the first automatic bulk tier",
+    "minOrder": "6 units (mix-and-match across eligible products) for the first automatic bulk tier",
     "tiers": [
-      { "label": "Retail", "range": "1–9 units", "discountPercent": 0 },
-      { "label": "Bulk 1", "range": "10–49 units", "discountPercent": 5 },
-      { "label": "Bulk 2", "range": "50–99 units", "discountPercent": 10 },
-      { "label": "Bulk 3", "range": "100+ units", "discountPercent": 15 }
+      { "label": "Retail", "range": "1–5 units", "discountPercent": 0 },
+      { "label": "Bulk 1", "range": "6–11 units", "discountPercent": 10 },
+      { "label": "Bulk 2", "range": "12–24 units", "discountPercent": 15 },
+      { "label": "Bulk 3", "range": "25–49 units", "discountPercent": 20 },
+      { "label": "Bulk 4", "range": "50–99 units", "discountPercent": 25 },
+      { "label": "Bulk 5", "range": "100+ units", "discountPercent": 30 }
     ],
     "saleStacking": "Bulk tier discounts do not stack on top of sale prices by default; the pricing engine automatically applies whichever unit price is lower.",
     "customQuoteThreshold": "500+ units or pallet loads via the wholesale inquiry form on /wholesale",

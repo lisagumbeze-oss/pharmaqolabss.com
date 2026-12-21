@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
   if (!active) {
     return buildPageMetadata({
       title: 'Seasonal Deals & Storefront Offers',
-      description: `Check current and upcoming seasonal offers, automatic 5–15% bulk tier discounts, and 5% cryptocurrency checkout savings on ${brand.domain}.`,
+      description: `Check current and upcoming seasonal offers, automatic 10–30% bulk tier discounts, and 5% cryptocurrency checkout savings on ${brand.domain}.`,
       path: '/deals',
     })
   }
@@ -64,12 +64,12 @@ export default function DealsPage() {
       question: `How does the ${cfg.occasionName} offer at ${brand.name} work?`,
       answer: active
         ? `Orders of $150.00+ automatically receive 10% off in your basket (no coupon code required), and USA standard USPS Priority shipping ($15.00) becomes free on orders of $175.00+.`
-        : `Our ${cfg.occasionName} campaign has ended, but you can still save 5–15% automatically on 10+ unit bulk orders and 5% at checkout with Cryptocurrency.`,
+        : `Our ${cfg.occasionName} campaign has ended, but you can still save 10–30% automatically on 6+ unit bulk orders and 5% at checkout with Cryptocurrency.`,
     },
     {
       question: 'Can I combine the seasonal 10% offer with wholesale bulk tiers?',
       answer:
-        'To protect consistent pricing, seasonal spend discounts and wholesale bulk tiers (5% at 10+, 10% at 50+, 15% at 100+ units) use a best-of rule — your basket automatically applies whichever discount is larger, never double-stacked.',
+        'To protect consistent pricing, seasonal spend discounts and wholesale bulk tiers (10% at 6+, 15% at 12+, 20% at 25+, 25% at 50+, 30% at 100+ units) use a best-of rule — your basket automatically applies whichever discount is larger, never double-stacked.',
     },
     {
       question: 'Does the 5% Cryptocurrency discount apply on top?',
@@ -127,7 +127,7 @@ export default function DealsPage() {
                   href="/wholesale"
                   className="inline-flex items-center justify-center min-h-[48px] px-7 border border-[#F6F5F1] text-[#F6F5F1] font-display font-bold text-xs uppercase tracking-wider rounded-md hover:bg-white/10 transition-colors"
                 >
-                  Bulk Order Builder (Up to 15% Off)
+                  Bulk Order Builder (Up to 30% Off)
                 </Link>
               </div>
             </div>
@@ -150,7 +150,7 @@ export default function DealsPage() {
                 <div className="border-t border-[#2B3440] pt-3 space-y-2.5 text-[#C9CDD2]">
                   <p>
                     <strong className="text-white">1. Build $150+ Basket:</strong> 10% seasonal
-                    savings apply automatically (or higher 10+/50+/100+ bulk tier).
+                    savings apply automatically (or higher 6+/12+/25+/50+/100+ bulk tier).
                   </p>
                   <p>
                     <strong className="text-white">2. Reach $175+ (USA):</strong> USPS Priority
@@ -174,7 +174,7 @@ export default function DealsPage() {
             </h1>
             <p className="text-sm sm:text-base text-[#C9CDD2] max-w-2xl leading-relaxed">
               Next scheduled event: <strong className="text-white">{cfg.nextCampaignTeaser}</strong>
-              . Everyday savings remain active: automatic 5–15% wholesale bulk tiers (10+ units) and
+              . Everyday savings remain active: automatic 10–30% wholesale bulk tiers (6+ units) and
               5% off Cryptocurrency checkout.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
@@ -201,8 +201,8 @@ export default function DealsPage() {
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-[#3D4650] leading-relaxed">
             {active
-              ? `During the ${active.occasionName} window (Dec 14, 2026 – Jan 15, 2027 EST), orders of $150.00 or more automatically receive 10% off (using a best-of rule alongside 5–15% bulk tiers), and USA orders of $175.00 or more qualify for Free USPS Priority Tracked Shipping ($15.00 waived). All totals are re-verified on the server at checkout.`
-              : `Everyday storefront savings on ${brand.domain} include automatic 5% (10–49 units), 10% (50–99 units), and 15% (100+ units) bulk tier discounts plus 5% off Cryptocurrency checkout.`}
+              ? `During the ${active.occasionName} window (Dec 14, 2026 – Jan 15, 2027 EST), orders of $150.00 or more automatically receive 10% off (using a best-of rule alongside 10–30% bulk tiers), and USA orders of $175.00 or more qualify for Free USPS Priority Tracked Shipping ($15.00 waived). All totals are re-verified on the server at checkout.`
+              : `Everyday storefront savings on ${brand.domain} include automatic 10% (6–11 units), 15% (12–24), 20% (25–49), 25% (50–99), and 30% (100+ units) bulk tier discounts plus 5% off Cryptocurrency checkout.`}
           </p>
         </section>
 
@@ -245,7 +245,7 @@ export default function DealsPage() {
               </li>
               <li>
                 <strong>Best-of Stacking:</strong> Spend $150+ (10% off) does not double-stack with
-                wholesale bulk tiers (5–15% off) or sale prices; your cart automatically applies
+                wholesale bulk tiers (10–30% off) or sale prices; your cart automatically applies
                 whichever unit subtotal is lower.
               </li>
               <li>

@@ -606,7 +606,7 @@ export default function BulkOrderBuilder() {
                         }
                         className="w-20 h-11 rounded border border-[#CFCDC5] bg-white px-2 text-center text-sm font-bold text-[#0E1116]"
                       />
-                      {[10, 50].map((preset) => (
+                      {[6, 12, 25, 50].map((preset) => (
                         <button
                           key={preset}
                           type="button"

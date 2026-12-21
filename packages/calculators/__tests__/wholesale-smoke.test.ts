@@ -27,28 +27,29 @@ describe('Wholesale End-to-End Smoke Suite', () => {
   it('prices a multi-SKU wholesale bulk order accurately and produces audit snapshots', () => {
     const result = priceCart(
       [
-        { productId: 'testosterone-e-300-test-e-pharmaqo-labs', quantity: 10 }, // 5% off -> 3989
-        { productId: 'anavar-10mg-pharmaqo-labs', quantity: 50 }, // 10% off -> 4229
+        { productId: 'testosterone-e-300-test-e-pharmaqo-labs', quantity: 10 },
+        { productId: 'anavar-10mg-pharmaqo-labs', quantity: 50 },
       ],
       (id) => catalog[id],
       DEFAULT_WHOLESALE_CONFIG,
     )
 
+    // wholeCart mix-and-match: 10 + 50 = 60 units -> Bulk 4 (25% off)
     expect(result.totalUnits).toBe(60)
     expect(result.hasBulkDiscount).toBe(true)
     expect(result.lines).toHaveLength(2)
 
-    expect(result.lines[0]?.snapshot.tierId).toBe('bulk-1')
-    expect(result.lines[0]?.unitPriceMinor).toBe(3989)
-    expect(result.lines[0]?.lineTotalMinor).toBe(39890)
+    expect(result.lines[0]?.snapshot.tierId).toBe('bulk-4')
+    expect(result.lines[0]?.unitPriceMinor).toBe(3149)
+    expect(result.lines[0]?.lineTotalMinor).toBe(31490)
 
-    expect(result.lines[1]?.snapshot.tierId).toBe('bulk-2')
-    expect(result.lines[1]?.unitPriceMinor).toBe(4229)
-    expect(result.lines[1]?.lineTotalMinor).toBe(211450)
+    expect(result.lines[1]?.snapshot.tierId).toBe('bulk-4')
+    expect(result.lines[1]?.unitPriceMinor).toBe(3524)
+    expect(result.lines[1]?.lineTotalMinor).toBe(176200)
 
-    expect(result.subtotalMinor).toBe(39890 + 211450)
-    expect(result.totalSavingsMinor).toBe(41990 - 39890 + (234950 - 211450))
-    expect(formatMinorCurrency(result.subtotalMinor)).toBe('$2,513.40')
+    expect(result.subtotalMinor).toBe(31490 + 176200)
+    expect(result.totalSavingsMinor).toBe(41990 - 31490 + (234950 - 176200))
+    expect(formatMinorCurrency(result.subtotalMinor)).toBe('$2,076.90')
   })
 
   it('computes variant basis-point scaling without float drift and respects disabled config', () => {

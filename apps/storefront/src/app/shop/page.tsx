@@ -9,7 +9,7 @@ import InternalLinkHub from '@/components/internal-link-hub'
 import JsonLd from '@/components/json-ld'
 
 const SHOP_TITLE = `Shop Pharmaqo Labs Online USA — ${products.length} Products`
-const SHOP_DESC = `Browse all ${products.length} authentic Pharmaqo Labs formulations across ${categories.length} categories including PHARMAGRADE cycle stacks, with public lab verification, bulk tier savings up to 15%, and tracked USA & worldwide shipping.`
+const SHOP_DESC = `Browse all ${products.length} authentic Pharmaqo Labs formulations across ${categories.length} categories including PHARMAGRADE cycle stacks, with public lab verification, bulk tier savings up to 30%, and tracked USA & worldwide shipping.`
 
 export const metadata: Metadata = buildPageMetadata({
   title: SHOP_TITLE,

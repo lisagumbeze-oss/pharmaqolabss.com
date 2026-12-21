@@ -17,8 +17,8 @@ import { getPageQuickAnswer } from '@/lib/quick-answer'
 const ogImageUrl = products.find((p) => Boolean(p.image))?.image
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Wholesale & Bulk Orders — Save Up to 15%',
-  description: `Order Pharmaqo Labs wholesale and bulk USA stock directly across ${products.length} products. Save 5% at 10+, 10% at 50+, and 15% at 100+ units with tracked shipping.`,
+  title: 'Wholesale & Bulk Orders — Save Up to 30%',
+  description: `Order Pharmaqo Labs wholesale and bulk USA stock directly across ${products.length} products. Save 10% at 6+, 15% at 12+, 20% at 25+, 25% at 50+, and 30% at 100+ units with mix & match counting.`,
   path: '/wholesale',
   image: ogImageUrl,
   imageAlt: `${brand.name} Wholesale Catalog`,
@@ -187,45 +187,93 @@ export default async function WholesalePage({
           )}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {config.tiers.map((tier) => {
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {config.tiers.map((tier, idx) => {
             const exampleUnitMinor = sampleProduct
               ? Math.round((sampleProduct.price * (10000 - tier.discountPercent * 100)) / 10000)
               : 0
+            const exampleOrderSavingsMinor = sampleProduct
+              ? (sampleProduct.price - exampleUnitMinor) * tier.minQty
+              : 0
+            const isPopular = tier.id === 'bulk-3'
+            const isBestValue = idx === config.tiers.length - 1 && tier.discountPercent > 0
             return (
               <div
                 key={tier.id}
-                className={`rounded-2xl border p-6 flex flex-col gap-3 shadow-sm ${
-                  tier.discountPercent > 0
-                    ? 'bg-white border-[#E3E1DA] hover:border-accent'
-                    : 'bg-paper/70 border-[#E3E1DA]'
+                className={`relative rounded-2xl border p-6 flex flex-col gap-3 shadow-sm ${
+                  isBestValue
+                    ? 'bg-[#0E1116] text-[#F6F5F1] border-[#0E1116]'
+                    : isPopular
+                      ? 'bg-white border-[#5D0261] ring-1 ring-[#5D0261]/20'
+                      : tier.discountPercent > 0
+                        ? 'bg-white border-[#E3E1DA] hover:border-accent'
+                        : 'bg-paper/70 border-[#E3E1DA]'
                 }`}
               >
+                {(isPopular || isBestValue) && (
+                  <span
+                    className={`absolute -top-3 left-5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider ${
+                      isBestValue ? 'bg-accent text-white' : 'bg-[#5D0261] text-white'
+                    }`}
+                  >
+                    {isBestValue ? 'Best value' : 'Most popular'}
+                  </span>
+                )}
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-display font-bold text-2xl uppercase text-[#0E1116]">
+                  <span
+                    className={`font-display font-bold text-2xl uppercase ${
+                      isBestValue ? 'text-white' : 'text-[#0E1116]'
+                    }`}
+                  >
                     {tier.label}
                   </span>
                   <span
                     className={`px-3 py-1 rounded-full text-xs font-bold ${
-                      tier.discountPercent > 0
-                        ? 'bg-[#F5EAF8] text-[#5D0261]'
-                        : 'bg-[#E3E1DA] text-[#5B6470]'
+                      isBestValue
+                        ? 'bg-accent text-white'
+                        : tier.discountPercent > 0
+                          ? 'bg-[#F5EAF8] text-[#5D0261]'
+                          : 'bg-[#E3E1DA] text-[#5B6470]'
                     }`}
                   >
                     {tier.discountPercent > 0 ? `Save ${tier.discountPercent}%` : 'Base Price'}
                   </span>
                 </div>
-                <div className="text-sm font-semibold text-[#3D4650]">
+                <div
+                  className={`text-sm font-semibold ${
+                    isBestValue ? 'text-[#C9CDD2]' : 'text-[#3D4650]'
+                  }`}
+                >
                   {tier.maxQty === null
-                    ? `${tier.minQty}+ units per SKU`
-                    : `${tier.minQty} to ${tier.maxQty} units per SKU`}
+                    ? `${tier.minQty}+ units ${config.tierCountingMode === 'wholeCart' ? '(mix & match)' : 'per SKU'}`
+                    : `${tier.minQty} to ${tier.maxQty} units ${config.tierCountingMode === 'wholeCart' ? '(mix & match)' : 'per SKU'}`}
                 </div>
                 {sampleProduct && (
-                  <div className="mt-auto pt-3 border-t border-[#E3E1DA] text-xs text-[#5B6470]">
-                    Example unit:{' '}
-                    <strong className="text-[#0E1116]">
-                      {formatWholesalePrice(exampleUnitMinor, config)}
-                    </strong>
+                  <div
+                    className={`mt-auto pt-3 border-t text-xs flex flex-col gap-1 ${
+                      isBestValue
+                        ? 'border-[#2B3440] text-[#C9CDD2]'
+                        : 'border-[#E3E1DA] text-[#5B6470]'
+                    }`}
+                  >
+                    <div>
+                      Example unit:{' '}
+                      <strong className={isBestValue ? 'text-white' : 'text-[#0E1116]'}>
+                        {formatWholesalePrice(exampleUnitMinor, config)}
+                      </strong>
+                    </div>
+                    {exampleOrderSavingsMinor > 0 && (
+                      <div
+                        className={
+                          isBestValue
+                            ? 'text-accent-on-dark font-semibold'
+                            : 'text-[#5D0261] font-semibold'
+                        }
+                      >
+                        Save {formatWholesalePrice(exampleOrderSavingsMinor, config)} on{' '}
+                        {tier.minQty} units
+                      </div>
+                    )}
                   </div>
                 )}
               </div>

@@ -32,7 +32,7 @@ const barlowCondensed = Barlow_Condensed({
 
 const DEFAULT_TITLE = 'Pharmaqo Labs USA — Official Storefront, Lab Tests & Bulk'
 const DEFAULT_DESCRIPTION =
-  'Official Pharmaqo Labs USA storefront: browse 101 lab-tested formulations with public batch verification, 5–15% wholesale tier discounts, and tracked USA & worldwide delivery.'
+  'Official Pharmaqo Labs USA storefront: browse 101 lab-tested formulations with public batch verification, 10–30% wholesale tier discounts, and tracked USA & worldwide delivery.'
 
 const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim()
 const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim()

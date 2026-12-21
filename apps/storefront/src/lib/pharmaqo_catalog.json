@@ -67,8 +67,8 @@
       "slug": "testosterone-e-300-test-e-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/testosterone-e-300-test-e-pharmaqo-labs",
       "title": "Testosterone-E 300 – Test E – Pharmaqo Labs",
-      "price_gbp": 5333,
-      "price_raw": "$53.33",
+      "price_gbp": 4693,
+      "price_raw": "$46.93",
       "thumbnail": "/images/products/testosterone-e-300-test-e-pharmaqo-labs.jpg",
       "images": ["/images/products/testosterone-e-300-test-e-pharmaqo-labs.jpg"],
       "source_id": "847",
@@ -117,14 +117,16 @@
         "trenabolone-ace-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:03.957Z",
-      "price_usd": 5333
+      "price_usd": 4693,
+      "original_price_usd": 5333,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "anavar-10mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/anavar-10mg-pharmaqo-labs",
       "title": "Anavar 10mg – Pharmaqo Labs",
-      "price_gbp": 5968,
-      "price_raw": "$59.68",
+      "price_gbp": 5222,
+      "price_raw": "$52.22",
       "thumbnail": "/images/products/anavar-10mg-pharmaqo-labs.jpg",
       "images": ["/images/products/anavar-10mg-pharmaqo-labs.jpg"],
       "source_id": "849",
@@ -180,14 +182,16 @@
         "dianabol-10mg-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:03.918Z",
-      "price_usd": 5968
+      "price_usd": 5222,
+      "original_price_usd": 5968,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "anavar-50mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/anavar-50mg-pharmaqo-labs",
       "title": "Anavar 50mg – Pharmaqo Labs",
-      "price_gbp": 10401,
-      "price_raw": "$104.01",
+      "price_gbp": 9101,
+      "price_raw": "$91.01",
       "thumbnail": "/images/products/anavar-50mg-pharmaqo-labs.jpg",
       "images": ["/images/products/anavar-50mg-pharmaqo-labs.jpg"],
       "source_id": "853",
@@ -206,14 +210,16 @@
         "dianabol-10mg-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:04.778Z",
-      "price_usd": 10401
+      "price_usd": 9101,
+      "original_price_usd": 10401,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "tri-ester-test-400-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/tri-ester-test-400-pharmaqo-labs",
       "title": "Tri Ester Test 400 – Pharmaqo Labs",
-      "price_gbp": 5587,
-      "price_raw": "$55.87",
+      "price_gbp": 4861,
+      "price_raw": "$48.61",
       "thumbnail": "/images/products/tri-ester-test-400-pharmaqo-labs.jpg",
       "images": ["/images/products/tri-ester-test-400-pharmaqo-labs.jpg"],
       "source_id": "854",
@@ -265,14 +271,16 @@
         "trenabolone-ace-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:03.670Z",
-      "price_usd": 5587
+      "price_usd": 4861,
+      "original_price_usd": 5587,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "supersus-400-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/supersus-400-pharmaqo-labs",
       "title": "Supersus 400 – Pharmaqo Labs",
-      "price_gbp": 5575,
-      "price_raw": "$55.75",
+      "price_gbp": 4767,
+      "price_raw": "$47.67",
       "thumbnail": "/images/products/supersus-400-pharmaqo-labs.jpg",
       "images": ["/images/products/supersus-400-pharmaqo-labs.jpg"],
       "source_id": "870",
@@ -344,14 +352,16 @@
         "testex-c-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:04.815Z",
-      "price_usd": 5575
+      "price_usd": 4767,
+      "original_price_usd": 5575,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "masteron-e-200-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/masteron-e-200-pharmaqo-labs",
       "title": "Masteron-E 200 – Pharmaqo Labs",
-      "price_gbp": 7607,
-      "price_raw": "$76.07",
+      "price_gbp": 6618,
+      "price_raw": "$66.18",
       "thumbnail": "/images/products/masteron-e-200-pharmaqo-labs.webp",
       "images": ["/images/products/masteron-e-200-pharmaqo-labs.webp"],
       "source_id": "875",
@@ -370,14 +380,16 @@
         "trenabolone-ace-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:06.643Z",
-      "price_usd": 7607
+      "price_usd": 6618,
+      "original_price_usd": 7607,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "clenbuterol-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/clenbuterol-pharmaqo-labs",
       "title": "Clenbuterol (Clen) 40mg – Pharmaqo Labs",
-      "price_gbp": 4126,
-      "price_raw": "$41.26",
+      "price_gbp": 3652,
+      "price_raw": "$36.52",
       "thumbnail": "/images/products/clenbuterol-pharmaqo-labs.webp",
       "images": ["/images/products/clenbuterol-pharmaqo-labs.webp"],
       "source_id": "851",
@@ -429,14 +441,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:48:06.663Z",
-      "price_usd": 4126
+      "price_usd": 3652,
+      "original_price_usd": 4126,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenabolone-ace-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/trenabolone-ace-pharmaqo-labs",
       "title": "Trenabolone Ace. – Pharmaqo Labs",
-      "price_gbp": 5575,
-      "price_raw": "$55.75",
+      "price_gbp": 4906,
+      "price_raw": "$49.06",
       "thumbnail": "/images/products/trenabolone-ace-pharmaqo-labs.webp",
       "images": ["/images/products/trenabolone-ace-pharmaqo-labs.webp"],
       "source_id": "948",
@@ -460,14 +474,16 @@
         "sustanon-250-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:06.702Z",
-      "price_usd": 5575
+      "price_usd": 4906,
+      "original_price_usd": 5575,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "dianabol-10mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/dianabol-10mg-pharmaqo-labs",
       "title": "Dianabol 10mg – Pharmaqo Labs",
-      "price_gbp": 4190,
-      "price_raw": "$41.90",
+      "price_gbp": 3666,
+      "price_raw": "$36.66",
       "thumbnail": "/images/products/dianabol-10mg-pharmaqo-labs.jpg",
       "images": ["/images/products/dianabol-10mg-pharmaqo-labs.jpg"],
       "source_id": "850",
@@ -521,14 +537,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:06.738Z",
-      "price_usd": 4190
+      "price_usd": 3666,
+      "original_price_usd": 4190,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "testex-c-200-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/testex-c-200-pharmaqo-labs",
       "title": "Testex-C 200 – Pharmaqo Labs",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4397,
+      "price_raw": "$43.97",
       "thumbnail": "/images/products/testex-c-200-pharmaqo-labs.webp",
       "images": ["/images/products/testex-c-200-pharmaqo-labs.webp"],
       "source_id": "881",
@@ -547,14 +565,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:06.685Z",
-      "price_usd": 4940
+      "price_usd": 4397,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "tamoxifen-nolvadex-20mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/tamoxifen-nolvadex-20mg-pharmaqo-labs",
       "title": "Tamoxifen / Nolvadex 20mg – Pharmaqo Labs",
-      "price_gbp": 4432,
-      "price_raw": "$44.32",
+      "price_gbp": 3856,
+      "price_raw": "$38.56",
       "thumbnail": "/images/products/tamoxifen-nolvadex-20mg-pharmaqo-labs.jpg",
       "images": ["/images/products/tamoxifen-nolvadex-20mg-pharmaqo-labs.jpg"],
       "source_id": "859",
@@ -573,14 +593,16 @@
         "clenbuterol-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:08.156Z",
-      "price_usd": 4432
+      "price_usd": 3856,
+      "original_price_usd": 4432,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "sustanon-250-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/sustanon-250-pharmaqo-labs",
       "title": "Sustanon 250 – Pharmaqo Labs",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4347,
+      "price_raw": "$43.47",
       "thumbnail": "/images/products/sustanon-250-pharmaqo-labs.jpg",
       "images": ["/images/products/sustanon-250-pharmaqo-labs.jpg"],
       "source_id": "864",
@@ -621,14 +643,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:12.208Z",
-      "price_usd": 4940
+      "price_usd": 4347,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "superbolan-400-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/superbolan-400-pharmaqo-labs",
       "title": "Superbolan 400 – Pharmaqo Labs",
-      "price_gbp": 7607,
-      "price_raw": "$76.07",
+      "price_gbp": 6808,
+      "price_raw": "$68.08",
       "thumbnail": "/images/products/superbolan-400-pharmaqo-labs.webp",
       "images": ["/images/products/superbolan-400-pharmaqo-labs.webp"],
       "source_id": "900",
@@ -688,14 +712,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:08.173Z",
-      "price_usd": 7607
+      "price_usd": 6808,
+      "original_price_usd": 7607,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "pct-tabs-pharmaqo-labs-60tab100mg",
       "url": "https://supremesteroids.co.uk/product/pct-tabs-pharmaqo-labs-60tab100mg",
       "title": "PCT Tabs – Pharmaqo Labs [60tab/100mg]",
-      "price_gbp": 6718,
-      "price_raw": "$67.18",
+      "price_gbp": 5811,
+      "price_raw": "$58.11",
       "thumbnail": "/images/products/pct-tabs-pharmaqo-labs-60tab100mg.webp",
       "images": ["/images/products/pct-tabs-pharmaqo-labs-60tab100mg.webp"],
       "source_id": "954",
@@ -731,14 +757,16 @@
         "intex-pharma-t3-100-tabs"
       ],
       "scraped_at": "2026-10-30T23:48:08.493Z",
-      "price_usd": 6718
+      "price_usd": 5811,
+      "original_price_usd": 6718,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenbolone-e-200-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/trenbolone-e-200-pharmaqo-labs",
       "title": "Trenbolone-E 200 – Pharmaqo Labs",
-      "price_gbp": 7099,
-      "price_raw": "$70.99",
+      "price_gbp": 6141,
+      "price_raw": "$61.41",
       "thumbnail": "/images/products/trenbolone-e-200-pharmaqo-labs.jpg",
       "images": ["/images/products/trenbolone-e-200-pharmaqo-labs.jpg"],
       "source_id": "858",
@@ -790,14 +818,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:08.348Z",
-      "price_usd": 7099
+      "price_usd": 6141,
+      "original_price_usd": 7099,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "boldenone-300-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/boldenone-300-pharmaqo-labs",
       "title": "Boldenone 300 – Pharmaqo Labs",
-      "price_gbp": 5321,
-      "price_raw": "$53.21",
+      "price_gbp": 4603,
+      "price_raw": "$46.03",
       "thumbnail": "/images/products/boldenone-300-pharmaqo-labs.webp",
       "images": ["/images/products/boldenone-300-pharmaqo-labs.webp"],
       "source_id": "896",
@@ -816,14 +846,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:15.412Z",
-      "price_usd": 5321
+      "price_usd": 4603,
+      "original_price_usd": 5321,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "winstrol-50mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/winstrol-50mg-pharmaqo-labs",
       "title": "Winstrol 50mg – Pharmaqo Labs",
-      "price_gbp": 7620,
-      "price_raw": "$76.20",
+      "price_gbp": 6782,
+      "price_raw": "$67.82",
       "thumbnail": "/images/products/winstrol-50mg-pharmaqo-labs.jpg",
       "images": ["/images/products/winstrol-50mg-pharmaqo-labs.jpg"],
       "source_id": "872",
@@ -875,14 +907,16 @@
         "clenbuterol-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:14.211Z",
-      "price_usd": 7620
+      "price_usd": 6782,
+      "original_price_usd": 7620,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "arimidex-1mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/arimidex-1mg-pharmaqo-labs",
       "title": "Arimidex 1mg – Pharmaqo Labs",
-      "price_gbp": 5573,
-      "price_raw": "$55.73",
+      "price_gbp": 4988,
+      "price_raw": "$49.88",
       "thumbnail": "/images/products/arimidex-1mg-pharmaqo-labs.jpg",
       "images": ["/images/products/arimidex-1mg-pharmaqo-labs.jpg"],
       "source_id": "892",
@@ -901,14 +935,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:48:19.285Z",
-      "price_usd": 5573
+      "price_usd": 4988,
+      "original_price_usd": 5573,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "nandrodec-300-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/nandrodec-300-pharmaqo-labs",
       "title": "Nandrodec 300 – Pharmaqo Labs",
-      "price_gbp": 5575,
-      "price_raw": "$55.75",
+      "price_gbp": 4934,
+      "price_raw": "$49.34",
       "thumbnail": "/images/products/nandrodec-300-pharmaqo-labs.png",
       "images": ["/images/products/nandrodec-300-pharmaqo-labs.png"],
       "source_id": "956",
@@ -927,14 +963,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:15.310Z",
-      "price_usd": 5575
+      "price_usd": 4934,
+      "original_price_usd": 5575,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "hcg-5000iu-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/hcg-5000iu-pharmaqo-labs",
       "title": "HCG 5000IU – PHARMAQO LABS",
-      "price_gbp": 5575,
-      "price_raw": "$55.75",
+      "price_gbp": 4822,
+      "price_raw": "$48.22",
       "thumbnail": "/images/products/hcg-5000iu-pharmaqo-labs.webp",
       "images": ["/images/products/hcg-5000iu-pharmaqo-labs.webp"],
       "source_id": "862",
@@ -978,14 +1016,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:15.682Z",
-      "price_usd": 5575
+      "price_usd": 4822,
+      "original_price_usd": 5575,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "winstrol-10mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/winstrol-10mg-pharmaqo-labs",
       "title": "Winstrol 10mg – Pharmaqo Labs",
-      "price_gbp": 4305,
-      "price_raw": "$43.05",
+      "price_gbp": 3831,
+      "price_raw": "$38.31",
       "thumbnail": "/images/products/winstrol-10mg-pharmaqo-labs.jpg",
       "images": ["/images/products/winstrol-10mg-pharmaqo-labs.jpg"],
       "source_id": "877",
@@ -1037,14 +1077,16 @@
         "clenbuterol-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:21.209Z",
-      "price_usd": 4305
+      "price_usd": 3831,
+      "original_price_usd": 4305,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "qomatropin-hgh-100iu-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/qomatropin-hgh-100iu-pharmaqo-labs",
       "title": "QOMATROPIN HGH 100IU – PHARMAQO LABS",
-      "price_gbp": 24765,
-      "price_raw": "$247.65",
+      "price_gbp": 22288,
+      "price_raw": "$222.88",
       "thumbnail": "/images/products/qomatropin-hgh-100iu-pharmaqo-labs.webp",
       "images": ["/images/products/qomatropin-hgh-100iu-pharmaqo-labs.webp"],
       "source_id": "848",
@@ -1088,14 +1130,16 @@
         "igf1-lr3-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:22.765Z",
-      "price_usd": 24765
+      "price_usd": 22288,
+      "original_price_usd": 24765,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "anadrol-50mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/anadrol-50mg-pharmaqo-labs",
       "title": "Anadrol 50mg – Pharmaqo Labs",
-      "price_gbp": 6604,
-      "price_raw": "$66.04",
+      "price_gbp": 5943,
+      "price_raw": "$59.43",
       "thumbnail": "/images/products/anadrol-50mg-pharmaqo-labs.jpg",
       "images": ["/images/products/anadrol-50mg-pharmaqo-labs.jpg"],
       "source_id": "857",
@@ -1147,14 +1191,16 @@
         "clenbuterol-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:21.600Z",
-      "price_usd": 6604
+      "price_usd": 5943,
+      "original_price_usd": 6604,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenbolone-hexy-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/trenbolone-hexy-pharmaqo-labs",
       "title": "Trenbolone Hexy – Pharmaqo Labs",
-      "price_gbp": 7607,
-      "price_raw": "$76.07",
+      "price_gbp": 6770,
+      "price_raw": "$67.70",
       "thumbnail": "/images/products/trenbolone-hexy-pharmaqo-labs.jpg",
       "images": ["/images/products/trenbolone-hexy-pharmaqo-labs.jpg"],
       "source_id": "899",
@@ -1190,14 +1236,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:27.259Z",
-      "price_usd": 7607
+      "price_usd": 6770,
+      "original_price_usd": 7607,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "rad-140-20mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/rad-140-20mg-pharmaqo-labs",
       "title": "RAD 140 20mg – PHARMAQO LABS",
-      "price_gbp": 11163,
-      "price_raw": "$111.63",
+      "price_gbp": 9935,
+      "price_raw": "$99.35",
       "thumbnail": "/images/products/rad-140-20mg-pharmaqo-labs.webp",
       "images": ["/images/products/rad-140-20mg-pharmaqo-labs.webp"],
       "source_id": "943",
@@ -1241,14 +1289,16 @@
         "sr-9009-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:22.523Z",
-      "price_usd": 11163
+      "price_usd": 9935,
+      "original_price_usd": 11163,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "superdrol-25-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/superdrol-25-pharmaqo-labs",
       "title": "Superdrol 25 – Pharmaqo Labs",
-      "price_gbp": 9002,
-      "price_raw": "$90.02",
+      "price_gbp": 7877,
+      "price_raw": "$78.77",
       "thumbnail": "/images/products/superdrol-25-pharmaqo-labs.webp",
       "images": ["/images/products/superdrol-25-pharmaqo-labs.webp"],
       "source_id": "961",
@@ -1267,14 +1317,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:31.212Z",
-      "price_usd": 9002
+      "price_usd": 7877,
+      "original_price_usd": 9002,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "turinabol-10mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/turinabol-10mg-pharmaqo-labs",
       "title": "Turinabol 10mg – Pharmaqo Labs",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5465,
+      "price_raw": "$54.65",
       "thumbnail": "/images/products/turinabol-10mg-pharmaqo-labs.jpg",
       "images": ["/images/products/turinabol-10mg-pharmaqo-labs.jpg"],
       "source_id": "889",
@@ -1302,14 +1354,16 @@
         "clenbuterol-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:46.201Z",
-      "price_usd": 6210
+      "price_usd": 5465,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "tri-tren-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/tri-tren-pharmaqo-labs",
       "title": "Tri-Tren – Pharmaqo Labs",
-      "price_gbp": 7607,
-      "price_raw": "$76.07",
+      "price_gbp": 6808,
+      "price_raw": "$68.08",
       "thumbnail": "/images/products/tri-tren-pharmaqo-labs.webp",
       "images": ["/images/products/tri-tren-pharmaqo-labs.webp"],
       "source_id": "976",
@@ -1341,14 +1395,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:33.262Z",
-      "price_usd": 7607
+      "price_usd": 6808,
+      "original_price_usd": 7607,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "proviron-pharmaqo-labs-50tab-25mg",
       "url": "https://supremesteroids.co.uk/product/proviron-pharmaqo-labs-50tab-25mg",
       "title": "Proviron – Pharmaqo Labs [50tab/25mg]",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4273,
+      "price_raw": "$42.73",
       "thumbnail": "/images/products/proviron-pharmaqo-labs-50tab-25mg.webp",
       "images": ["/images/products/proviron-pharmaqo-labs-50tab-25mg.webp"],
       "source_id": "969",
@@ -1367,14 +1423,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:48:30.436Z",
-      "price_usd": 4940
+      "price_usd": 4273,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "igf1-des-1-3-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/igf1-des-1-3-pharmaqo-labs",
       "title": "IGF1-DES 1-3 – Pharmaqo Labs",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4248,
+      "price_raw": "$42.48",
       "thumbnail": "/images/products/igf1-des-1-3-pharmaqo-labs.webp",
       "images": ["/images/products/igf1-des-1-3-pharmaqo-labs.webp"],
       "source_id": "975",
@@ -1410,14 +1468,16 @@
         "viogentropin-hgh-pen-viogen-pharmaceuticals"
       ],
       "scraped_at": "2026-10-30T23:48:35.369Z",
-      "price_usd": 4940
+      "price_usd": 4248,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "semaglutide-5mg-pharmaqo",
       "url": "https://supremesteroids.co.uk/product/semaglutide-5mg-pharmaqo",
       "title": "Semaglutide 5MG – PharmaQo",
-      "price_gbp": 10911,
-      "price_raw": "$109.11",
+      "price_gbp": 9819,
+      "price_raw": "$98.19",
       "thumbnail": "/images/products/semaglutide-5mg-pharmaqo.webp",
       "images": ["/images/products/semaglutide-5mg-pharmaqo.webp"],
       "source_id": "971",
@@ -1436,14 +1496,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:48:51.146Z",
-      "price_usd": 10911
+      "price_usd": 9819,
+      "original_price_usd": 10911,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "igf1-lr3-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/igf1-lr3-pharmaqo-labs",
       "title": "IGF1-LR3 – PHARMAQO LABS",
-      "price_gbp": 24765,
-      "price_raw": "$247.65",
+      "price_gbp": 21298,
+      "price_raw": "$212.98",
       "thumbnail": "/images/products/igf1-lr3-pharmaqo-labs.webp",
       "images": ["/images/products/igf1-lr3-pharmaqo-labs.webp"],
       "source_id": "983",
@@ -1483,14 +1545,16 @@
         "intex-pharma-semaglutide-5mg"
       ],
       "scraped_at": "2026-10-30T23:48:48.258Z",
-      "price_usd": 24765
+      "price_usd": 21298,
+      "original_price_usd": 24765,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "oxydrol-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/oxydrol-pharmaqo-labs",
       "title": "Oxydrol – Pharmaqo Labs",
-      "price_gbp": 5575,
-      "price_raw": "$55.75",
+      "price_gbp": 4822,
+      "price_raw": "$48.22",
       "thumbnail": "/images/products/oxydrol-pharmaqo-labs.webp",
       "images": ["/images/products/oxydrol-pharmaqo-labs.webp"],
       "source_id": "982",
@@ -1509,14 +1573,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:48:51.681Z",
-      "price_usd": 5575
+      "price_usd": 4822,
+      "original_price_usd": 5575,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "buy-t3-pharmaqo-online-uk",
       "url": "https://supremesteroids.co.uk/product/buy-t3-pharmaqo-online-uk",
       "title": "T3 – PharmaQo 25mcg",
-      "price_gbp": 5080,
-      "price_raw": "$50.80",
+      "price_gbp": 4369,
+      "price_raw": "$43.69",
       "thumbnail": "/images/products/buy-t3-pharmaqo-online-uk.webp",
       "images": ["/images/products/buy-t3-pharmaqo-online-uk.webp"],
       "source_id": "894",
@@ -1552,14 +1618,16 @@
         "trenabolone-ace-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:49:57.431Z",
-      "price_usd": 5080
+      "price_usd": 4369,
+      "original_price_usd": 5080,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "bulking-tablets-stack-oral-only-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/bulking-tablets-stack-oral-only-pharmaqo-labs",
       "title": "Bulking Tablets Stack (Oral only) – Pharmaqo Labs",
-      "price_gbp": 14336,
-      "price_raw": "$143.36",
+      "price_gbp": 12616,
+      "price_raw": "$126.16",
       "thumbnail": "/images/products/bulking-tablets-stack-oral-only-pharmaqo-labs.webp",
       "images": ["/images/products/bulking-tablets-stack-oral-only-pharmaqo-labs.webp"],
       "source_id": "1035",
@@ -1580,14 +1648,16 @@
         "hard-big-muscle-stack-2"
       ],
       "scraped_at": "2026-10-30T23:48:54.384Z",
-      "price_usd": 14336
+      "price_usd": 12616,
+      "original_price_usd": 14336,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "ment-50-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/ment-50-pharmaqo-labs",
       "title": "Ment 50 – Pharmaqo Labs",
-      "price_gbp": 9638,
-      "price_raw": "$96.38",
+      "price_gbp": 8626,
+      "price_raw": "$86.26",
       "thumbnail": "/images/products/ment-50-pharmaqo-labs.webp",
       "images": ["/images/products/ment-50-pharmaqo-labs.webp"],
       "source_id": "968",
@@ -1606,14 +1676,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:49:58.712Z",
-      "price_usd": 9638
+      "price_usd": 8626,
+      "original_price_usd": 9638,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "androbolan-400-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/androbolan-400-pharmaqo-labs",
       "title": "Androbolan 400 – Pharmaqo Labs",
-      "price_gbp": 9639,
-      "price_raw": "$96.39",
+      "price_gbp": 8579,
+      "price_raw": "$85.79",
       "thumbnail": "/images/products/androbolan-400-pharmaqo-labs.webp",
       "images": ["/images/products/androbolan-400-pharmaqo-labs.webp"],
       "source_id": "945",
@@ -1632,14 +1704,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:49:58.877Z",
-      "price_usd": 9639
+      "price_usd": 8579,
+      "original_price_usd": 9639,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "mgf-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/mgf-pharmaqo-labs",
       "title": "MGF – Pharmaqo Labs",
-      "price_gbp": 4953,
-      "price_raw": "$49.53",
+      "price_gbp": 4309,
+      "price_raw": "$43.09",
       "thumbnail": "/images/products/mgf-pharmaqo-labs.webp",
       "images": ["/images/products/mgf-pharmaqo-labs.webp"],
       "source_id": "963",
@@ -1695,14 +1769,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:49:58.768Z",
-      "price_usd": 4953
+      "price_usd": 4309,
+      "original_price_usd": 4953,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "lgd-403-12mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/lgd-403-12mg-pharmaqo-labs",
       "title": "LGD 4033 – PHARMAQO LABS",
-      "price_gbp": 6911,
-      "price_raw": "$69.11",
+      "price_gbp": 6013,
+      "price_raw": "$60.13",
       "thumbnail": "/images/products/lgd-403-12mg-pharmaqo-labs.webp",
       "images": ["/images/products/lgd-403-12mg-pharmaqo-labs.webp"],
       "source_id": "960",
@@ -1746,14 +1822,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:49:58.648Z",
-      "price_usd": 6911
+      "price_usd": 6013,
+      "original_price_usd": 6911,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenbolone-hex-100mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/trenbolone-hex-100mg-pharmaqo-labs-amps",
       "title": "Trenbolone Hex 100mg – PharmaQo Labs [Amps]",
-      "price_gbp": 8752,
-      "price_raw": "$87.52",
+      "price_gbp": 7789,
+      "price_raw": "$77.89",
       "thumbnail": "/images/products/trenbolone-hex-100mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/trenbolone-hex-100mg-pharmaqo-labs-amps.webp"],
       "source_id": "942",
@@ -1772,14 +1850,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:49:58.933Z",
-      "price_usd": 8752
+      "price_usd": 7789,
+      "original_price_usd": 8752,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "fermaprovi-5mg-100-tabs-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/fermaprovi-5mg-100-tabs-pharmaqo-labs",
       "title": "FermaProvi 5mg 100 tabs – PharmaQo Labs",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4298,
+      "price_raw": "$42.98",
       "thumbnail": "/images/products/fermaprovi-5mg-100-tabs-pharmaqo-labs.webp",
       "images": ["/images/products/fermaprovi-5mg-100-tabs-pharmaqo-labs.webp"],
       "source_id": "941",
@@ -1798,14 +1878,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:00.187Z",
-      "price_usd": 4940
+      "price_usd": 4298,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "fermawin-2-5mg-100-tabs-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/fermawin-2-5mg-100-tabs-pharmaqo-labs",
       "title": "FermaWin 2.5mg 100 tabs – PharmaQo Labs",
-      "price_gbp": 4051,
-      "price_raw": "$40.51",
+      "price_gbp": 3545,
+      "price_raw": "$35.45",
       "thumbnail": "/images/products/fermawin-2-5mg-100-tabs-pharmaqo-labs.webp",
       "images": ["/images/products/fermawin-2-5mg-100-tabs-pharmaqo-labs.webp"],
       "source_id": "940",
@@ -1824,14 +1906,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:00.331Z",
-      "price_usd": 4051
+      "price_usd": 3545,
+      "original_price_usd": 4051,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "methyltrienolone-1mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/methyltrienolone-1mg-pharmaqo-labs",
       "title": "Methyltrienolone 1mg – PharmaQo Labs",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5341,
+      "price_raw": "$53.41",
       "thumbnail": "/images/products/methyltrienolone-1mg-pharmaqo-labs.webp",
       "images": ["/images/products/methyltrienolone-1mg-pharmaqo-labs.webp"],
       "source_id": "939",
@@ -1850,14 +1934,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:00.452Z",
-      "price_usd": 6210
+      "price_usd": 5341,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "halotestin-pharmaqo-labs-10mg-60tabs",
       "url": "https://supremesteroids.co.uk/product/halotestin-pharmaqo-labs-10mg-60tabs",
       "title": "Halotestin – Pharmaqo Labs [10mg/60tabs]",
-      "price_gbp": 7607,
-      "price_raw": "$76.07",
+      "price_gbp": 6542,
+      "price_raw": "$65.42",
       "thumbnail": "/images/products/halotestin-pharmaqo-labs-10mg-60tabs.webp",
       "images": ["/images/products/halotestin-pharmaqo-labs-10mg-60tabs.webp"],
       "source_id": "978",
@@ -1876,14 +1962,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:00.358Z",
-      "price_usd": 7607
+      "price_usd": 6542,
+      "original_price_usd": 7607,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "masteron-p-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/masteron-p-pharmaqo-labs",
       "title": "Drostanolone-P 100 – Pharmaqo Labs",
-      "price_gbp": 5067,
-      "price_raw": "$50.67",
+      "price_gbp": 4358,
+      "price_raw": "$43.58",
       "thumbnail": "/images/products/masteron-p-pharmaqo-labs.webp",
       "images": ["/images/products/masteron-p-pharmaqo-labs.webp"],
       "source_id": "1105",
@@ -1907,14 +1995,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:00.470Z",
-      "price_usd": 5067
+      "price_usd": 4358,
+      "original_price_usd": 5067,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills",
       "url": "https://supremesteroids.co.uk/product/dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills",
       "title": "Dapoxetine 60mg – PharmaQo Labs (60mg x 50 pills)",
-      "price_gbp": 6972,
-      "price_raw": "$69.72",
+      "price_gbp": 5961,
+      "price_raw": "$59.61",
       "thumbnail": "/images/products/dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills.webp",
       "images": ["/images/products/dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills.webp"],
       "source_id": "973",
@@ -1933,14 +2023,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:01.837Z",
-      "price_usd": 6972
+      "price_usd": 5961,
+      "original_price_usd": 6972,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "cutting-stack-injectable-tablets-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/cutting-stack-injectable-tablets-pharmaqo-labs",
       "title": "Cutting Stack (Injectable + Tablets) – Pharmaqo Labs",
-      "price_gbp": 29881,
-      "price_raw": "$298.81",
+      "price_gbp": 25996,
+      "price_raw": "$259.96",
       "thumbnail": "/images/products/cutting-stack-injectable-tablets-pharmaqo-labs.webp",
       "images": ["/images/products/cutting-stack-injectable-tablets-pharmaqo-labs.webp"],
       "source_id": "1080",
@@ -1961,14 +2053,16 @@
         "weight-loss-tablets-stack-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:50:01.828Z",
-      "price_usd": 29881
+      "price_usd": 25996,
+      "original_price_usd": 29881,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "beginners-bulking-stack-injectable-tablets-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/beginners-bulking-stack-injectable-tablets-pharmaqo-labs",
       "title": "Beginners Bulking Stack (Injectable + Tablets) – Pharmaqo Labs",
-      "price_gbp": 28026,
-      "price_raw": "$280.26",
+      "price_gbp": 24523,
+      "price_raw": "$245.23",
       "thumbnail": "/images/products/beginners-bulking-stack-injectable-tablets-pharmaqo-labs.webp",
       "images": ["/images/products/beginners-bulking-stack-injectable-tablets-pharmaqo-labs.webp"],
       "source_id": "1092",
@@ -1989,14 +2083,16 @@
         "bulking-stack-injectable-tablets-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:50:01.741Z",
-      "price_usd": 28026
+      "price_usd": 24523,
+      "original_price_usd": 28026,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "weight-loss-tablets-stack-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/weight-loss-tablets-stack-pharmaqo-labs",
       "title": "Weight Loss Tablets Stack – Pharmaqo Labs",
-      "price_gbp": 19214,
-      "price_raw": "$192.14",
+      "price_gbp": 17100,
+      "price_raw": "$171.00",
       "thumbnail": "/images/products/weight-loss-tablets-stack-pharmaqo-labs.webp",
       "images": ["/images/products/weight-loss-tablets-stack-pharmaqo-labs.webp"],
       "source_id": "1036",
@@ -2017,14 +2113,16 @@
         "sarms-bulking-stack"
       ],
       "scraped_at": "2026-10-30T23:50:02.084Z",
-      "price_usd": 19214
+      "price_usd": 17100,
+      "original_price_usd": 19214,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "bulking-stack-injectable-tablets-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/bulking-stack-injectable-tablets-pharmaqo-labs",
       "title": "Bulking Stack Injectable & Tablets – PharmaQo Labs",
-      "price_gbp": 31581,
-      "price_raw": "$315.81",
+      "price_gbp": 27160,
+      "price_raw": "$271.60",
       "thumbnail": "/images/products/bulking-stack-injectable-tablets-pharmaqo-labs.webp",
       "images": ["/images/products/bulking-stack-injectable-tablets-pharmaqo-labs.webp"],
       "source_id": "1047",
@@ -2045,14 +2143,16 @@
         "beginners-bulking-cycle-injectable"
       ],
       "scraped_at": "2026-10-30T23:50:02.101Z",
-      "price_usd": 31581
+      "price_usd": 27160,
+      "original_price_usd": 31581,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "cutting-tablets-stack-oral-only-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/cutting-tablets-stack-oral-only-pharmaqo-labs",
       "title": "Cutting Tablets Stack (Oral only) – Pharmaqo Labs",
-      "price_gbp": 23682,
-      "price_raw": "$236.82",
+      "price_gbp": 21195,
+      "price_raw": "$211.95",
       "thumbnail": "/images/products/cutting-tablets-stack-oral-only-pharmaqo-labs.webp",
       "images": ["/images/products/cutting-tablets-stack-oral-only-pharmaqo-labs.webp"],
       "source_id": "1088",
@@ -2073,14 +2173,16 @@
         "sarms-bulking-stack"
       ],
       "scraped_at": "2026-10-30T23:50:03.728Z",
-      "price_usd": 23682
+      "price_usd": 21195,
+      "original_price_usd": 23682,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "yk11-5mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/yk11-5mg-pharmaqo-labs",
       "title": "YK11 5MG – PHARMAQO LABS",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4224,
+      "price_raw": "$42.24",
       "thumbnail": "/images/products/yk11-5mg-pharmaqo-labs.jpg",
       "images": ["/images/products/yk11-5mg-pharmaqo-labs.jpg"],
       "source_id": "977",
@@ -2128,14 +2230,16 @@
         "stenabolic-sr-9009-10mg"
       ],
       "scraped_at": "2026-10-30T23:50:03.843Z",
-      "price_usd": 4940
+      "price_usd": 4224,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "sr-9009-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/sr-9009-pharmaqo-labs",
       "title": "SR-9009 – PHARMAQO LABS",
-      "price_gbp": 9779,
-      "price_raw": "$97.79",
+      "price_gbp": 8459,
+      "price_raw": "$84.59",
       "thumbnail": "/images/products/sr-9009-pharmaqo-labs.webp",
       "images": ["/images/products/sr-9009-pharmaqo-labs.webp"],
       "source_id": "950",
@@ -2191,14 +2295,16 @@
         "stenabolic-sr-9009-10mg"
       ],
       "scraped_at": "2026-10-30T23:50:04.233Z",
-      "price_usd": 9779
+      "price_usd": 8459,
+      "original_price_usd": 9779,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "npp-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/npp-pharmaqo-labs",
       "title": "NPP – Pharmaqo Labs",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4446,
+      "price_raw": "$44.46",
       "thumbnail": "/images/products/npp-pharmaqo-labs.jpg",
       "images": ["/images/products/npp-pharmaqo-labs.jpg"],
       "source_id": "964",
@@ -2217,14 +2323,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:03.856Z",
-      "price_usd": 4940
+      "price_usd": 4446,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
       "title": "Beginners Cutting Stack (Injectable + Tablets) – Pharmaqo Labs",
-      "price_gbp": 24418,
-      "price_raw": "$244.18",
+      "price_gbp": 21122,
+      "price_raw": "$211.22",
       "thumbnail": "/images/products/beginners-cutting-stack-injectable-tablets-pharmaqo-labs.webp",
       "images": ["/images/products/beginners-cutting-stack-injectable-tablets-pharmaqo-labs.webp"],
       "source_id": "1083",
@@ -2245,14 +2353,16 @@
         "sarms-bulking-stack"
       ],
       "scraped_at": "2026-10-30T23:50:04.196Z",
-      "price_usd": 24418
+      "price_usd": 21122,
+      "original_price_usd": 24418,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "testosterone-aq-50-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/testosterone-aq-50-pharmaqo-labs",
       "title": "Testosterone-AQ 50 – PharmaQo Labs",
-      "price_gbp": 5194,
-      "price_raw": "$51.94",
+      "price_gbp": 4649,
+      "price_raw": "$46.49",
       "thumbnail": "/images/products/testosterone-aq-50-pharmaqo-labs.webp",
       "images": ["/images/products/testosterone-aq-50-pharmaqo-labs.webp"],
       "source_id": "952",
@@ -2271,14 +2381,16 @@
         "testosterone-gel-5g-x14"
       ],
       "scraped_at": "2026-10-30T23:50:05.831Z",
-      "price_usd": 5194
+      "price_usd": 4649,
+      "original_price_usd": 5194,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "caber-cabergoline-pharmaqo-labs-10tab1mg",
       "url": "https://supremesteroids.co.uk/product/caber-cabergoline-pharmaqo-labs-10tab1mg",
       "title": "Caber Cabergoline – Pharmaqo Labs [10tab/1mg]",
-      "price_gbp": 10147,
-      "price_raw": "$101.47",
+      "price_gbp": 8929,
+      "price_raw": "$89.29",
       "thumbnail": "/images/products/caber-cabergoline-pharmaqo-labs-10tab1mg.jpg",
       "images": ["/images/products/caber-cabergoline-pharmaqo-labs-10tab1mg.jpg"],
       "source_id": "1121",
@@ -2297,14 +2409,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:05.783Z",
-      "price_usd": 10147
+      "price_usd": 8929,
+      "original_price_usd": 10147,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "pharmaqo-labs-ultimate-precontest-stack",
       "url": "https://supremesteroids.co.uk/product/pharmaqo-labs-ultimate-precontest-stack",
       "title": "PharmaQo Labs Ultimate Pre-contest Hardness Stack",
-      "price_gbp": 31750,
-      "price_raw": "$317.50",
+      "price_gbp": 28416,
+      "price_raw": "$284.16",
       "thumbnail": "/images/products/pharmaqo-labs-ultimate-precontest-stack.png",
       "images": ["/images/products/pharmaqo-labs-ultimate-precontest-stack.png"],
       "source_id": "3157",
@@ -2323,14 +2437,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:05.843Z",
-      "price_usd": 31750
+      "price_usd": 28416,
+      "original_price_usd": 31750,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "sarms-advanced-hardness-stack",
       "url": "https://supremesteroids.co.uk/product/sarms-advanced-hardness-stack",
       "title": "Sarms Advanced Hardness Stack",
-      "price_gbp": 16510,
-      "price_raw": "$165.10",
+      "price_gbp": 14694,
+      "price_raw": "$146.94",
       "thumbnail": "/images/products/sarms-advanced-hardness-stack.png",
       "images": ["/images/products/sarms-advanced-hardness-stack.png"],
       "source_id": "3162",
@@ -2349,14 +2465,16 @@
         "bulking-stack-1-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:05.817Z",
-      "price_usd": 16510
+      "price_usd": 14694,
+      "original_price_usd": 16510,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "primobolan-depot-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/primobolan-depot-pharmaqo-labs",
       "title": "Primobolan Depot 100 – Pharmaqo Labs",
-      "price_gbp": 6985,
-      "price_raw": "$69.85",
+      "price_gbp": 6077,
+      "price_raw": "$60.77",
       "thumbnail": "/images/products/primobolan-depot-pharmaqo-labs.webp",
       "images": ["/images/products/primobolan-depot-pharmaqo-labs.webp"],
       "source_id": "867",
@@ -2412,14 +2530,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:05.801Z",
-      "price_usd": 6985
+      "price_usd": 6077,
+      "original_price_usd": 6985,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "fastrip150-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/fastrip150-pharmaqo-labs",
       "title": "Fastrip150 – Pharmaqo labs",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5372,
+      "price_raw": "$53.72",
       "thumbnail": "/images/products/fastrip150-pharmaqo-labs.webp",
       "images": ["/images/products/fastrip150-pharmaqo-labs.webp"],
       "source_id": "887",
@@ -2438,14 +2558,16 @@
         "testosterone-gel-5g-x14"
       ],
       "scraped_at": "2026-10-30T23:50:07.098Z",
-      "price_usd": 6210
+      "price_usd": 5372,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "clomid-50mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/clomid-50mg-pharmaqo-labs",
       "title": "Clomid 50mg – Pharmaqo Labs",
-      "price_gbp": 5194,
-      "price_raw": "$51.94",
+      "price_gbp": 4597,
+      "price_raw": "$45.97",
       "thumbnail": "/images/products/clomid-50mg-pharmaqo-labs.jpg",
       "images": ["/images/products/clomid-50mg-pharmaqo-labs.jpg"],
       "source_id": "874",
@@ -2481,14 +2603,16 @@
         "pct-tabs-pharmaqo-labs-60tab100mg"
       ],
       "scraped_at": "2026-10-30T23:50:07.190Z",
-      "price_usd": 5194
+      "price_usd": 4597,
+      "original_price_usd": 5194,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trt-formula-pharmaqo-labs-200-5mg",
       "url": "https://supremesteroids.co.uk/product/trt-formula-pharmaqo-labs-200-5mg",
       "title": "TRT Formula – PharmaQo Labs [200.5mg]",
-      "price_gbp": 4940,
-      "price_raw": "$49.40",
+      "price_gbp": 4224,
+      "price_raw": "$42.24",
       "thumbnail": "/images/products/trt-formula-pharmaqo-labs-200-5mg.webp",
       "images": ["/images/products/trt-formula-pharmaqo-labs-200-5mg.webp"],
       "source_id": "951",
@@ -2507,14 +2631,16 @@
         "testosterone-gel-5g-x14"
       ],
       "scraped_at": "2026-10-30T23:50:07.170Z",
-      "price_usd": 4940
+      "price_usd": 4224,
+      "original_price_usd": 4940,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenbolone-aq-50-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/trenbolone-aq-50-pharmaqo-labs",
       "title": "TRENBOLONE-AQ 50 PharmaQo Labs",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5527,
+      "price_raw": "$55.27",
       "thumbnail": "/images/products/trenbolone-aq-50-pharmaqo-labs.webp",
       "images": ["/images/products/trenbolone-aq-50-pharmaqo-labs.webp"],
       "source_id": "984",
@@ -2533,14 +2659,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:07.281Z",
-      "price_usd": 6210
+      "price_usd": 5527,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
       "title": "DHB 1-Testosterone Cypionate (Test Cyp – DHB) – PharmaQo Labs",
-      "price_gbp": 6223,
-      "price_raw": "$62.23",
+      "price_gbp": 5414,
+      "price_raw": "$54.14",
       "thumbnail": "/images/products/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs.webp",
       "images": ["/images/products/dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs.webp"],
       "source_id": "868",
@@ -2576,14 +2704,16 @@
         "testosterone-gel-5g-x14"
       ],
       "scraped_at": "2026-10-30T23:50:07.345Z",
-      "price_usd": 6223
+      "price_usd": 5414,
+      "original_price_usd": 6223,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "superdrol-10mg-100-tabs-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/superdrol-10mg-100-tabs-pharmaqo-labs",
       "title": "Superdrol 10mg / 100 tabs – PharmaQo Labs",
-      "price_gbp": 6845,
-      "price_raw": "$68.45",
+      "price_gbp": 5989,
+      "price_raw": "$59.89",
       "thumbnail": "/images/products/superdrol-10mg-100-tabs-pharmaqo-labs.webp",
       "images": ["/images/products/superdrol-10mg-100-tabs-pharmaqo-labs.webp"],
       "source_id": "962",
@@ -2602,14 +2732,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:08.541Z",
-      "price_usd": 6845
+      "price_usd": 5989,
+      "original_price_usd": 6845,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "primobol-5mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/primobol-5mg-pharmaqo-labs",
       "title": "Primobol 5mg – PharmaQo Labs",
-      "price_gbp": 5448,
-      "price_raw": "$54.48",
+      "price_gbp": 4821,
+      "price_raw": "$48.21",
       "thumbnail": "/images/products/primobol-5mg-pharmaqo-labs.webp",
       "images": ["/images/products/primobol-5mg-pharmaqo-labs.webp"],
       "source_id": "907",
@@ -2661,14 +2793,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:08.801Z",
-      "price_usd": 5448
+      "price_usd": 4821,
+      "original_price_usd": 5448,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
       "title": "Masteron – Drostanolone Propionate 100mg – PharmaQo Labs [Amps]",
-      "price_gbp": 6350,
-      "price_raw": "$63.50",
+      "price_gbp": 5588,
+      "price_raw": "$55.88",
       "thumbnail": "/images/products/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps.webp"],
       "source_id": "972",
@@ -2732,14 +2866,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:08.810Z",
-      "price_usd": 6350
+      "price_usd": 5588,
+      "original_price_usd": 6350,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "mt-2-melanotan-10mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/mt-2-melanotan-10mg-pharmaqo-labs",
       "title": "MT-2 MELANOTAN 10mg – PharmaQo Labs",
-      "price_gbp": 4559,
-      "price_raw": "$45.59",
+      "price_gbp": 4012,
+      "price_raw": "$40.12",
       "thumbnail": "/images/products/mt-2-melanotan-10mg-pharmaqo-labs.webp",
       "images": ["/images/products/mt-2-melanotan-10mg-pharmaqo-labs.webp"],
       "source_id": "947",
@@ -2758,14 +2894,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:08.675Z",
-      "price_usd": 4559
+      "price_usd": 4012,
+      "original_price_usd": 4559,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "drostanolone-e-200mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/drostanolone-e-200mg-pharmaqo-labs-amps",
       "title": "Drostanolone E 200mg – PharmaQo Labs [Amps]",
-      "price_gbp": 5321,
-      "price_raw": "$53.21",
+      "price_gbp": 4656,
+      "price_raw": "$46.56",
       "thumbnail": "/images/products/drostanolone-e-200mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/drostanolone-e-200mg-pharmaqo-labs-amps.webp"],
       "source_id": "974",
@@ -2784,14 +2922,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:08.653Z",
-      "price_usd": 5321
+      "price_usd": 4656,
+      "original_price_usd": 5321,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "testoprop-100-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/testoprop-100-pharmaqo-labs",
       "title": "TestoProp 100 – Pharmaqo Labs",
-      "price_gbp": 4178,
-      "price_raw": "$41.78",
+      "price_gbp": 3739,
+      "price_raw": "$37.39",
       "thumbnail": "/images/products/testoprop-100-pharmaqo-labs.webp",
       "images": ["/images/products/testoprop-100-pharmaqo-labs.webp"],
       "source_id": "905",
@@ -2810,14 +2950,16 @@
         "masteron-e-200-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:50:10.027Z",
-      "price_usd": 4178
+      "price_usd": 3739,
+      "original_price_usd": 4178,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "eq-tren-400mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/eq-tren-400mg-pharmaqo-labs",
       "title": "EQ-TREN 400mg PharmaQo Labs",
-      "price_gbp": 7620,
-      "price_raw": "$76.20",
+      "price_gbp": 6706,
+      "price_raw": "$67.06",
       "thumbnail": "/images/products/eq-tren-400mg-pharmaqo-labs.webp",
       "images": ["/images/products/eq-tren-400mg-pharmaqo-labs.webp"],
       "source_id": "965",
@@ -2865,14 +3007,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:10.165Z",
-      "price_usd": 7620
+      "price_usd": 6706,
+      "original_price_usd": 7620,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "mk677-25mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/mk677-25mg-pharmaqo-labs",
       "title": "MK677 25MG – PHARMAQO LABS",
-      "price_gbp": 9639,
-      "price_raw": "$96.39",
+      "price_gbp": 8434,
+      "price_raw": "$84.34",
       "thumbnail": "/images/products/mk677-25mg-pharmaqo-labs.webp",
       "images": ["/images/products/mk677-25mg-pharmaqo-labs.webp"],
       "source_id": "885",
@@ -2916,14 +3060,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:10.263Z",
-      "price_usd": 9639
+      "price_usd": 8434,
+      "original_price_usd": 9639,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "xxx-tabs-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/xxx-tabs-pharmaqo-labs",
       "title": "XXX Tabs – PharmaQo Labs",
-      "price_gbp": 6858,
-      "price_raw": "$68.58",
+      "price_gbp": 6069,
+      "price_raw": "$60.69",
       "thumbnail": "/images/products/xxx-tabs-pharmaqo-labs.webp",
       "images": ["/images/products/xxx-tabs-pharmaqo-labs.webp"],
       "source_id": "980",
@@ -2942,14 +3088,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:10.170Z",
-      "price_usd": 6858
+      "price_usd": 6069,
+      "original_price_usd": 6858,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "bpc-157-pharmaqo-labs-5mg",
       "url": "https://supremesteroids.co.uk/product/bpc-157-pharmaqo-labs-5mg",
       "title": "BPC-157 – PharmaQo Labs [5mg]",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5527,
+      "price_raw": "$55.27",
       "thumbnail": "/images/products/bpc-157-pharmaqo-labs-5mg.webp",
       "images": ["/images/products/bpc-157-pharmaqo-labs-5mg.webp"],
       "source_id": "949",
@@ -2968,14 +3116,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:10.292Z",
-      "price_usd": 6210
+      "price_usd": 5527,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "drostanolone-e-100mg-pharmaqo",
       "url": "https://supremesteroids.co.uk/product/drostanolone-e-100mg-pharmaqo",
       "title": "Drostanolone P 100mg – PharmaQo Labs [Amps]",
-      "price_gbp": 6350,
-      "price_raw": "$63.50",
+      "price_gbp": 5556,
+      "price_raw": "$55.56",
       "thumbnail": "/images/products/drostanolone-e-100mg-pharmaqo.webp",
       "images": ["/images/products/drostanolone-e-100mg-pharmaqo.webp"],
       "source_id": "1106",
@@ -2994,14 +3144,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:11.608Z",
-      "price_usd": 6350
+      "price_usd": 5556,
+      "original_price_usd": 6350,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "super-lean-tab-pharmaqo-labs-60tabs-100mg",
       "url": "https://supremesteroids.co.uk/product/super-lean-tab-pharmaqo-labs-60tabs-100mg",
       "title": "Super Lean Tab – Pharmaqo Labs [60tabs/100mg]",
-      "price_gbp": 10149,
-      "price_raw": "$101.49",
+      "price_gbp": 9134,
+      "price_raw": "$91.34",
       "thumbnail": "/images/products/super-lean-tab-pharmaqo-labs-60tabs-100mg.webp",
       "images": ["/images/products/super-lean-tab-pharmaqo-labs-60tabs-100mg.webp"],
       "source_id": "946",
@@ -3020,14 +3172,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:11.770Z",
-      "price_usd": 10149
+      "price_usd": 9134,
+      "original_price_usd": 10149,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "masteron-p-100-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/masteron-p-100-pharmaqo-labs",
       "title": "Masteron-P 100 – Pharmaqo Labs",
-      "price_gbp": 5067,
-      "price_raw": "$50.67",
+      "price_gbp": 4358,
+      "price_raw": "$43.58",
       "thumbnail": "/images/products/masteron-p-100-pharmaqo-labs.webp",
       "images": ["/images/products/masteron-p-100-pharmaqo-labs.webp"],
       "source_id": "986",
@@ -3046,14 +3200,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:11.623Z",
-      "price_usd": 5067
+      "price_usd": 4358,
+      "original_price_usd": 5067,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenbolone-e-200mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/trenbolone-e-200mg-pharmaqo-labs-amps",
       "title": "Trenbolone E 200mg – PharmaQo Labs [Amps]",
-      "price_gbp": 8371,
-      "price_raw": "$83.71",
+      "price_gbp": 7241,
+      "price_raw": "$72.41",
       "thumbnail": "/images/products/trenbolone-e-200mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/trenbolone-e-200mg-pharmaqo-labs-amps.webp"],
       "source_id": "958",
@@ -3072,14 +3228,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:11.784Z",
-      "price_usd": 8371
+      "price_usd": 7241,
+      "original_price_usd": 8371,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "nandrolone-d-300mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/nandrolone-d-300mg-pharmaqo-labs-amps",
       "title": "Nandrolone D 300mg – PharmaQo Labs [Amps]",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5465,
+      "price_raw": "$54.65",
       "thumbnail": "/images/products/nandrolone-d-300mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/nandrolone-d-300mg-pharmaqo-labs-amps.webp"],
       "source_id": "985",
@@ -3098,14 +3256,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:11.506Z",
-      "price_usd": 6210
+      "price_usd": 5465,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "ostarine-mk2866-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/ostarine-mk2866-pharmaqo-labs",
       "title": "OSTARINE MK2866 – PHARMAQO LABS",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5310,
+      "price_raw": "$53.10",
       "thumbnail": "/images/products/ostarine-mk2866-pharmaqo-labs.webp",
       "images": ["/images/products/ostarine-mk2866-pharmaqo-labs.webp"],
       "source_id": "938",
@@ -3161,14 +3321,16 @@
         "sr-9009-pharmaqo-labs"
       ],
       "scraped_at": "2026-10-30T23:50:13.094Z",
-      "price_usd": 6210
+      "price_usd": 5310,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "winstrol-100-inject-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/winstrol-100-inject-pharmaqo-labs",
       "title": "Winstrol 100 (Inject.) – Pharmaqo Labs",
-      "price_gbp": 5448,
-      "price_raw": "$54.48",
+      "price_gbp": 4849,
+      "price_raw": "$48.49",
       "thumbnail": "/images/products/winstrol-100-inject-pharmaqo-labs.webp",
       "images": ["/images/products/winstrol-100-inject-pharmaqo-labs.webp"],
       "source_id": "955",
@@ -3187,14 +3349,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:13.220Z",
-      "price_usd": 5448
+      "price_usd": 4849,
+      "original_price_usd": 5448,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "testosterone-c-200mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/testosterone-c-200mg-pharmaqo-labs-amps",
       "title": "Testosterone C 200mg – PharmaQo Labs [Amps]",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5372,
+      "price_raw": "$53.72",
       "thumbnail": "/images/products/testosterone-c-200mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/testosterone-c-200mg-pharmaqo-labs-amps.webp"],
       "source_id": "957",
@@ -3213,14 +3377,16 @@
         "testosterone-propionate-100-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:13.137Z",
-      "price_usd": 6210
+      "price_usd": 5372,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "eq-test-500mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/eq-test-500mg-pharmaqo-labs",
       "title": "EQ-Test 500mg – PharmaQo Labs",
-      "price_gbp": 9652,
-      "price_raw": "$96.52",
+      "price_gbp": 8397,
+      "price_raw": "$83.97",
       "thumbnail": "/images/products/eq-test-500mg-pharmaqo-labs.webp",
       "images": ["/images/products/eq-test-500mg-pharmaqo-labs.webp"],
       "source_id": "981",
@@ -3272,14 +3438,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:12.993Z",
-      "price_usd": 9652
+      "price_usd": 8397,
+      "original_price_usd": 9652,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "testosterone-p-100mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/testosterone-p-100mg-pharmaqo-labs-amps",
       "title": "Testosterone P 100mg – PharmaQo Labs [Amps]",
-      "price_gbp": 4178,
-      "price_raw": "$41.78",
+      "price_gbp": 3656,
+      "price_raw": "$36.56",
       "thumbnail": "/images/products/testosterone-p-100mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/testosterone-p-100mg-pharmaqo-labs-amps.webp"],
       "source_id": "967",
@@ -3298,14 +3466,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:13.247Z",
-      "price_usd": 4178
+      "price_usd": 3656,
+      "original_price_usd": 4178,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "tadalafil-pharmaqo-labs-50tab20mg",
       "url": "https://supremesteroids.co.uk/product/tadalafil-pharmaqo-labs-50tab20mg",
       "title": "Tadalafil – Pharmaqo Labs [50tab/20mg]",
-      "price_gbp": 6337,
-      "price_raw": "$63.37",
+      "price_gbp": 5672,
+      "price_raw": "$56.72",
       "thumbnail": "/images/products/tadalafil-pharmaqo-labs-50tab20mg.jpg",
       "images": ["/images/products/tadalafil-pharmaqo-labs-50tab20mg.jpg"],
       "source_id": "1782",
@@ -3324,14 +3494,16 @@
         "intex-pharma-viagra-50mg-x-25-tabs"
       ],
       "scraped_at": "2026-10-30T23:50:14.677Z",
-      "price_usd": 6337
+      "price_usd": 5672,
+      "original_price_usd": 6337,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "dianabolan-50-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/dianabolan-50-pharmaqo-labs",
       "title": "Dianabolan 50 – Pharmaqo Labs",
-      "price_gbp": 5321,
-      "price_raw": "$53.21",
+      "price_gbp": 4523,
+      "price_raw": "$45.23",
       "thumbnail": "/images/products/dianabolan-50-pharmaqo-labs.webp",
       "images": ["/images/products/dianabolan-50-pharmaqo-labs.webp"],
       "source_id": "925",
@@ -3383,14 +3555,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:14.446Z",
-      "price_usd": 5321
+      "price_usd": 4523,
+      "original_price_usd": 5321,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "ett-500-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/ett-500-pharmaqo-labs",
       "title": "ETT-500 – PharmaQo Labs",
-      "price_gbp": 7480,
-      "price_raw": "$74.80",
+      "price_gbp": 6395,
+      "price_raw": "$63.95",
       "thumbnail": "/images/products/ett-500-pharmaqo-labs.webp",
       "images": ["/images/products/ett-500-pharmaqo-labs.webp"],
       "source_id": "966",
@@ -3409,14 +3583,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:14.578Z",
-      "price_usd": 7480
+      "price_usd": 6395,
+      "original_price_usd": 7480,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "gw-501516-cardarine-20mg-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/gw-501516-cardarine-20mg-pharmaqo-labs",
       "title": "GW 501516 Cardarine 20mg | Pharmaqo Labs",
-      "price_gbp": 7861,
-      "price_raw": "$78.61",
+      "price_gbp": 6760,
+      "price_raw": "$67.60",
       "thumbnail": "/images/products/gw-501516-cardarine-20mg-pharmaqo-labs.webp",
       "images": ["/images/products/gw-501516-cardarine-20mg-pharmaqo-labs.webp"],
       "source_id": "979",
@@ -3435,14 +3611,16 @@
         "hemi-pharma-clenbuterol"
       ],
       "scraped_at": "2026-10-30T23:50:14.594Z",
-      "price_usd": 7861
+      "price_usd": 6760,
+      "original_price_usd": 7861,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "trenbolone-acetate-100mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/trenbolone-acetate-100mg-pharmaqo-labs-amps",
       "title": "Trenbolone Acetate 100mg – PharmaQo Labs [Amps]",
-      "price_gbp": 6083,
-      "price_raw": "$60.83",
+      "price_gbp": 5353,
+      "price_raw": "$53.53",
       "thumbnail": "/images/products/trenbolone-acetate-100mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/trenbolone-acetate-100mg-pharmaqo-labs-amps.webp"],
       "source_id": "932",
@@ -3498,14 +3676,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:14.700Z",
-      "price_usd": 6083
+      "price_usd": 5353,
+      "original_price_usd": 6083,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
       "title": "Primobolan Methenolone E 100mg Pharmaqo Labs [AMPS]",
-      "price_gbp": 8879,
-      "price_raw": "$88.79",
+      "price_gbp": 7814,
+      "price_raw": "$78.14",
       "thumbnail": "/images/products/primobolan-methenolone-e-100mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/primobolan-methenolone-e-100mg-pharmaqo-labs-amps.webp"],
       "source_id": "970",
@@ -3524,14 +3704,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:16.045Z",
-      "price_usd": 8879
+      "price_usd": 7814,
+      "original_price_usd": 8879,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "testosterone-e-300mg-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/testosterone-e-300mg-pharmaqo-labs-amps",
       "title": "Testosterone E 300mg – PharmaQo Labs [Amps]",
-      "price_gbp": 7493,
-      "price_raw": "$74.93",
+      "price_gbp": 6594,
+      "price_raw": "$65.94",
       "thumbnail": "/images/products/testosterone-e-300mg-pharmaqo-labs-amps.webp",
       "images": ["/images/products/testosterone-e-300mg-pharmaqo-labs-amps.webp"],
       "source_id": "935",
@@ -3550,14 +3732,16 @@
         "testosterone-gel-5g-x14"
       ],
       "scraped_at": "2026-10-30T23:50:16.032Z",
-      "price_usd": 7493
+      "price_usd": 6594,
+      "original_price_usd": 7493,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "qomatropin-12mg-36iu-cartridge-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/qomatropin-12mg-36iu-cartridge-pharmaqo-labs",
       "title": "Qomatropin 12mg 36iu Cartridge – Pharmaqo Labs",
-      "price_gbp": 12574,
-      "price_raw": "$125.74",
+      "price_gbp": 11316,
+      "price_raw": "$113.16",
       "thumbnail": "/images/products/qomatropin-12mg-36iu-cartridge-pharmaqo-labs.webp",
       "images": ["/images/products/qomatropin-12mg-36iu-cartridge-pharmaqo-labs.webp"],
       "source_id": "944",
@@ -3576,14 +3760,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:16.221Z",
-      "price_usd": 12574
+      "price_usd": 11316,
+      "original_price_usd": 12574,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "tb-500-pharmaqo-labs-10mg",
       "url": "https://supremesteroids.co.uk/product/tb-500-pharmaqo-labs-10mg",
       "title": "TB-500 – PharmaQo Labs [10mg]",
-      "price_gbp": 6210,
-      "price_raw": "$62.10",
+      "price_gbp": 5434,
+      "price_raw": "$54.34",
       "thumbnail": "/images/products/tb-500-pharmaqo-labs-10mg.png",
       "images": ["/images/products/tb-500-pharmaqo-labs-10mg.png"],
       "source_id": "953",
@@ -3602,14 +3788,16 @@
         "intex-pharma-bacteriostatic-water-10ml"
       ],
       "scraped_at": "2026-10-30T23:50:15.919Z",
-      "price_usd": 6210
+      "price_usd": 5434,
+      "original_price_usd": 6210,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "sustanon-250-pharmaqo-labs-amps",
       "url": "https://supremesteroids.co.uk/product/sustanon-250-pharmaqo-labs-amps",
       "title": "Sustanon 250 – PharmaQo Labs [Amps]",
-      "price_gbp": 5702,
-      "price_raw": "$57.02",
+      "price_gbp": 5018,
+      "price_raw": "$50.18",
       "thumbnail": "/images/products/sustanon-250-pharmaqo-labs-amps.webp",
       "images": ["/images/products/sustanon-250-pharmaqo-labs-amps.webp"],
       "source_id": "996",
@@ -3628,14 +3816,16 @@
         "3ml-syringes-pack-of-10"
       ],
       "scraped_at": "2026-10-30T23:50:16.184Z",
-      "price_usd": 5702
+      "price_usd": 5018,
+      "original_price_usd": 5702,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "primobolan175-pharmaqo-labs",
       "url": "https://supremesteroids.co.uk/product/primobolan175-pharmaqo-labs",
       "title": "Primobolan Depot 175 – Pharmaqo Labs",
-      "price_gbp": 11163,
-      "price_raw": "$111.63",
+      "price_gbp": 9489,
+      "price_raw": "$94.89",
       "thumbnail": "/images/products/primobolan175-pharmaqo-labs.webp",
       "images": ["/images/products/primobolan175-pharmaqo-labs.webp"],
       "source_id": "1145",
@@ -3659,14 +3849,16 @@
         "nandrolone-decanoate-300-proper-labs"
       ],
       "scraped_at": "2026-10-30T23:50:17.402Z",
-      "price_usd": 11163
+      "price_usd": 9489,
+      "original_price_usd": 11163,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "old-scool-cut-cycle",
       "url": "https://pharmaqo-labs.us/product/old-scool-cut-cycle/",
       "title": "Old School Cut Cycle – Pharmaqo Labs",
-      "price_gbp": 78486,
-      "price_raw": "$784.86",
+      "price_gbp": 69460,
+      "price_raw": "$694.60",
       "thumbnail": "/images/pharmagrade/old-scool-cut-cycle.webp",
       "images": ["/images/pharmagrade/old-scool-cut-cycle.webp"],
       "source_id": "534",
@@ -3705,14 +3897,16 @@
       ],
       "related_product_slugs": [],
       "scraped_at": "2026-12-13T17:08:16.358Z",
-      "price_usd": 78486
+      "price_usd": 69460,
+      "original_price_usd": 78486,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "beginner-cut-cycle-pharmaqo-labs-transform-your-physique",
       "url": "https://pharmaqo-labs.us/product/beginner-cut-cycle-pharmaqo-labs-transform-your-physique/",
       "title": "Beginner Cut Cycle – Pharmaqo Labs",
-      "price_gbp": 33147,
-      "price_raw": "$331.47",
+      "price_gbp": 28672,
+      "price_raw": "$286.72",
       "thumbnail": "/images/pharmagrade/beginner-cut-cycle-pharmaqo-labs-transform-your-physique.webp",
       "images": [
         "/images/pharmagrade/beginner-cut-cycle-pharmaqo-labs-transform-your-physique.webp"
@@ -3753,14 +3947,16 @@
       ],
       "related_product_slugs": [],
       "scraped_at": "2026-12-13T17:08:16.358Z",
-      "price_usd": 33147
+      "price_usd": 28672,
+      "original_price_usd": 33147,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "beginner-bulk-cycle",
       "url": "https://pharmaqo-labs.us/product/beginner-bulk-cycle/",
       "title": "Beginner Bulk Cycle – Pharmaqo Labs",
-      "price_gbp": 23114,
-      "price_raw": "$231.14",
+      "price_gbp": 20456,
+      "price_raw": "$204.56",
       "thumbnail": "/images/pharmagrade/beginner-bulk-cycle.webp",
       "images": ["/images/pharmagrade/beginner-bulk-cycle.webp"],
       "source_id": "536",
@@ -3799,14 +3995,16 @@
       ],
       "related_product_slugs": [],
       "scraped_at": "2026-12-13T17:08:16.358Z",
-      "price_usd": 23114
+      "price_usd": 20456,
+      "original_price_usd": 23114,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "advanced-cut-cycle",
       "url": "https://pharmaqo-labs.us/product/advanced-cut-cycle/",
       "title": "Advanced Cut Cycle – Pharmaqo Labs",
-      "price_gbp": 76454,
-      "price_raw": "$764.54",
+      "price_gbp": 68044,
+      "price_raw": "$680.44",
       "thumbnail": "/images/pharmagrade/advanced-cut-cycle.webp",
       "images": ["/images/pharmagrade/advanced-cut-cycle.webp"],
       "source_id": "537",
@@ -3845,14 +4043,16 @@
       ],
       "related_product_slugs": [],
       "scraped_at": "2026-12-13T17:08:16.358Z",
-      "price_usd": 76454
+      "price_usd": 68044,
+      "original_price_usd": 76454,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     },
     {
       "slug": "advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast",
       "url": "https://pharmaqo-labs.us/product/advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast/",
       "title": "Advanced Bulk Cycle – Pharmaqo Labs",
-      "price_gbp": 44704,
-      "price_raw": "$447.04",
+      "price_gbp": 37999,
+      "price_raw": "$379.99",
       "thumbnail": "/images/pharmagrade/advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast.webp",
       "images": ["/images/pharmagrade/advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast.webp"],
       "source_id": "538",
@@ -3891,7 +4091,9 @@
       ],
       "related_product_slugs": [],
       "scraped_at": "2026-12-13T17:08:16.358Z",
-      "price_usd": 44704
+      "price_usd": 37999,
+      "original_price_usd": 44704,
+      "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
     }
   ]
 }

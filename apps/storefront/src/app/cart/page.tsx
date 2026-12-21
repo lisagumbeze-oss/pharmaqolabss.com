@@ -56,7 +56,7 @@ export default function CartPage() {
               Your basket is empty
             </h2>
             <p className="text-xs text-[#5B6470] mt-1">
-              Add retail tubs or build a wholesale order with 5–15% bulk tier discounts.
+              Add retail tubs or build a wholesale order with 10–30% bulk tier discounts.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Link
