@@ -1,0 +1,25 @@
+{
+  "mode": "permanent",
+  "minPercent": 10,
+  "maxPercent": 15,
+  "stepPercent": 0.5,
+  "distribution": "uniform",
+  "seed": "7f3c9a12e84b05d62a91c4f03e8b7d15",
+  "marginFloorPercent": 10,
+  "rounding": {
+    "strategy": "storeDefault",
+    "endings": [],
+    "increment": 0
+  },
+  "onSaleProducts": "adjustBoth",
+  "groupBy": "familyKey",
+  "excludeCategories": [],
+  "excludeProducts": [],
+  "minimumPrice": 0,
+  "showPriceDropBadge": false,
+  "showStrikethrough": false,
+  "scheduled": {
+    "start": null,
+    "end": null
+  }
+}

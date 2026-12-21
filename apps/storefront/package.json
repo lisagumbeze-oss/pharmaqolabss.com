@@ -19,7 +19,10 @@
     "blog:generate": "node scripts/blog-engine.mjs generate",
     "blog:publish": "node scripts/blog-engine.mjs publish",
     "blog:check": "node scripts/blog-engine.mjs check",
-    "blog:unpublish": "node scripts/blog-engine.mjs unpublish"
+    "blog:unpublish": "node scripts/blog-engine.mjs unpublish",
+    "prices:preview": "node scripts/price-cut.mjs preview",
+    "prices:apply": "node scripts/price-cut.mjs apply",
+    "prices:rollback": "node scripts/price-cut.mjs rollback"
   },
   "dependencies": {
     "@pharmaqo/calculators": "workspace:*",
