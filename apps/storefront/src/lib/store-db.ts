@@ -135,6 +135,31 @@ export async function ensureStoreTables(pool: Pool): Promise<void> {
         );
         CREATE INDEX IF NOT EXISTS idx_storefront_notifications_created_at
           ON storefront_admin_notifications (created_at DESC);
+
+        CREATE TABLE IF NOT EXISTS storefront_order_updates (
+          id TEXT PRIMARY KEY,
+          order_id TEXT NOT NULL,
+          type TEXT NOT NULL,
+          status TEXT NOT NULL,
+          resend_email_id TEXT,
+          created_at TIMESTAMPTZ NOT NULL,
+          payload JSONB NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS idx_storefront_order_updates_order_created
+          ON storefront_order_updates (order_id, created_at DESC);
+
+        CREATE TABLE IF NOT EXISTS storefront_email_log (
+          id TEXT PRIMARY KEY,
+          order_id TEXT,
+          event_key TEXT UNIQUE,
+          source TEXT NOT NULL,
+          status TEXT NOT NULL,
+          resend_email_id TEXT,
+          created_at TIMESTAMPTZ NOT NULL,
+          payload JSONB NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS idx_storefront_email_log_order_created
+          ON storefront_email_log (order_id, created_at DESC);
       `)
     })().catch((err) => {
       globalThis.__pharmaqoPgSchemaReady = undefined

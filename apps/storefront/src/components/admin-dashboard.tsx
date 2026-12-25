@@ -3,6 +3,8 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import AdminBlogPanel from '@/components/admin-blog-panel'
+import AdminOrderUpdateModal from '@/components/admin-order-update-modal'
+import type { OrderEmailLogRecord } from '@/lib/order-updates'
 import { useCart } from '@/context/cart-context'
 import type { WholesaleConfig, WholesaleTierRule } from '@pharmaqo/config'
 import { categories, products } from '@/lib/data'
@@ -112,6 +114,29 @@ export default function AdminDashboard({
   const [orderActionBusy, setOrderActionBusy] = useState<string | null>(null)
   const [orderActionError, setOrderActionError] = useState<string | null>(null)
   const [confirmDeleteOrderId, setConfirmDeleteOrderId] = useState<string | null>(null)
+  const [emailModalOrder, setEmailModalOrder] = useState<WholesaleOrderRecord | null>(null)
+  const [expandedTimelineOrderId, setExpandedTimelineOrderId] = useState<string | null>(null)
+  const [timelineByOrder, setTimelineByOrder] = useState<Record<string, OrderEmailLogRecord[]>>({})
+  const [timelineLoadingId, setTimelineLoadingId] = useState<string | null>(null)
+  const [viewingEmail, setViewingEmail] = useState<{ subject: string; html: string } | null>(null)
+
+  const loadOrderTimeline = useCallback(async (orderId: string) => {
+    setTimelineLoadingId(orderId)
+    try {
+      const res = await fetch(`/api/admin/orders/${encodeURIComponent(orderId)}/updates`)
+      if (res.ok) {
+        const data = (await res.json()) as { timeline?: OrderEmailLogRecord[] }
+        setTimelineByOrder((prev) => ({
+          ...prev,
+          [orderId]: Array.isArray(data.timeline) ? data.timeline : [],
+        }))
+      }
+    } catch {
+      // Ignore timeline fetch error
+    } finally {
+      setTimelineLoadingId(null)
+    }
+  }, [])
 
   // Wholesale settings editor helpers
   const [savingSettings, setSavingSettings] = useState(false)
@@ -977,6 +1002,31 @@ export default function AdminDashboard({
                           </select>
                           <button
                             type="button"
+                            onClick={() => setEmailModalOrder(ord)}
+                            className="h-9 px-3 rounded-md bg-[#5D0261] text-white text-xs font-bold hover:opacity-90 transition-opacity"
+                          >
+                            Send update to customer
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              if (expandedTimelineOrderId === ord.id) {
+                                setExpandedTimelineOrderId(null)
+                              } else {
+                                setExpandedTimelineOrderId(ord.id)
+                                void loadOrderTimeline(ord.id)
+                              }
+                            }}
+                            className={`h-9 px-3 rounded-md border text-xs font-bold transition-colors ${
+                              expandedTimelineOrderId === ord.id
+                                ? 'border-[#5D0261] bg-[#F5EAF8] text-[#5D0261]'
+                                : 'border-[#CFCDC5] bg-white text-[#0E1116] hover:border-[#5D0261]'
+                            }`}
+                          >
+                            Communications
+                          </button>
+                          <button
+                            type="button"
                             onClick={() =>
                               editingOrderId === ord.id ? cancelEditOrder() : startEditOrder(ord)
                             }
@@ -1023,6 +1073,90 @@ export default function AdminDashboard({
                           )}
                         </div>
                       </div>
+
+                      {ord.emailBounced && (
+                        <div
+                          role="alert"
+                          className="rounded-lg border border-error/40 bg-error/10 px-3.5 py-2 text-xs font-semibold text-error"
+                        >
+                          Hard bounce detected for {ord.customerEmail}. Contact the customer by
+                          phone or WhatsApp before emailing again.
+                        </div>
+                      )}
+
+                      {expandedTimelineOrderId === ord.id && (
+                        <div className="rounded-xl border border-[#E3E1DA] bg-paper/60 p-4 space-y-2.5">
+                          <div className="flex items-center justify-between">
+                            <h3 className="font-display text-xs font-bold uppercase tracking-wider text-[#0E1116]">
+                              Customer Communications Timeline · {ord.reference}
+                            </h3>
+                            <button
+                              type="button"
+                              onClick={() => void loadOrderTimeline(ord.id)}
+                              className="text-[11px] font-semibold text-[#5D0261] underline"
+                            >
+                              Refresh
+                            </button>
+                          </div>
+                          {timelineLoadingId === ord.id ? (
+                            <p className="text-xs text-[#5B6470]">Loading communications...</p>
+                          ) : (timelineByOrder[ord.id] || []).length === 0 ? (
+                            <p className="text-xs text-[#5B6470]">
+                              No emails recorded for this order yet.
+                            </p>
+                          ) : (
+                            <div className="divide-y divide-[#E3E1DA]">
+                              {(timelineByOrder[ord.id] || []).map((entry) => (
+                                <div
+                                  key={entry.id}
+                                  className="py-2 flex flex-wrap items-center justify-between gap-2 text-xs"
+                                >
+                                  <div className="min-w-0">
+                                    <div className="font-semibold text-[#0E1116] truncate">
+                                      {entry.subject}
+                                    </div>
+                                    <div className="text-[11px] text-[#5B6470]">
+                                      {entry.source} · {entry.type}
+                                      {entry.subtype ? `/${entry.subtype}` : ''} · by{' '}
+                                      {entry.actorEmail} ·{' '}
+                                      {new Date(entry.createdAt).toLocaleString('en-US')}
+                                    </div>
+                                  </div>
+                                  <div className="flex items-center gap-2 shrink-0">
+                                    <span
+                                      className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ${
+                                        entry.status === 'delivered' || entry.status === 'sent'
+                                          ? 'bg-[#DCFCE7] text-[#166534]'
+                                          : entry.status === 'bounced' ||
+                                              entry.status === 'failed' ||
+                                              entry.status === 'complained'
+                                            ? 'bg-error/15 text-error'
+                                            : 'bg-[#E3E1DA] text-[#5B6470]'
+                                      }`}
+                                    >
+                                      {entry.status}
+                                    </span>
+                                    {entry.renderedHtml && (
+                                      <button
+                                        type="button"
+                                        onClick={() =>
+                                          setViewingEmail({
+                                            subject: entry.subject,
+                                            html: entry.renderedHtml || '',
+                                          })
+                                        }
+                                        className="text-[11px] font-bold text-[#5D0261] underline"
+                                      >
+                                        View email
+                                      </button>
+                                    )}
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )}
 
                       {orderActionError &&
                         (editingOrderId === ord.id || confirmDeleteOrderId === ord.id) && (
@@ -1893,6 +2027,50 @@ export default function AdminDashboard({
         {/* ── TAB 5: AUTO BLOG & CONTENT CALENDAR ────────── */}
         {activeTab === 'blog' && <AdminBlogPanel />}
       </div>
+
+      {emailModalOrder && (
+        <AdminOrderUpdateModal
+          order={emailModalOrder}
+          wholesaleConfig={wholesaleConfig}
+          onClose={() => setEmailModalOrder(null)}
+          onSent={(updatedOrder) => {
+            if (updatedOrder) {
+              setOrders((prev) => prev.map((o) => (o.id === updatedOrder.id ? updatedOrder : o)))
+            }
+            void loadOrderTimeline(emailModalOrder.id)
+          }}
+        />
+      )}
+
+      {viewingEmail && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Sent email viewer"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4"
+        >
+          <div className="bg-white rounded-2xl border border-[#E3E1DA] shadow-2xl w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden">
+            <div className="flex items-center justify-between px-5 py-3 border-b border-[#E3E1DA] bg-[#F6F5F1]">
+              <h3 className="font-display font-bold text-sm uppercase text-[#0E1116] truncate">
+                {viewingEmail.subject}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setViewingEmail(null)}
+                className="px-3 py-1 rounded border border-[#CFCDC5] bg-white text-xs font-bold"
+              >
+                Close
+              </button>
+            </div>
+            <iframe
+              title="Sent email content"
+              sandbox=""
+              srcDoc={viewingEmail.html}
+              className="w-full h-[520px] bg-white border-0"
+            />
+          </div>
+        </div>
+      )}
     </div>
   )
 }

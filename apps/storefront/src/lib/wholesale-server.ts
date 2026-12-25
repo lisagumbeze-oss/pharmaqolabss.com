@@ -110,6 +110,28 @@ export interface WholesaleOrderRecord {
   totalMinor: number
   currency: string
   socialProofOptOut?: boolean
+  shipment?: {
+    carrier: string
+    trackingNumber: string
+    trackingUrl: string
+    shippedDate?: string
+    estimatedDelivery?: string
+    includedLineKeys?: string[]
+    pickupLocation?: string
+    delayReason?: string
+    updatedAt: string
+  }
+  paymentInstructionsSent?: {
+    method: string
+    bankName?: string
+    accountName?: string
+    accountNumberMasked?: string
+    paymentReference?: string
+    dueDate?: string
+    sentAt: string
+  }
+  awaitingCustomerConfirmation?: boolean
+  emailBounced?: boolean
   lines: WholesaleOrderLineRecord[]
   createdAt: string
 }
@@ -723,14 +745,91 @@ export async function notifyOrderParties(
   return delivery
 }
 
+export async function getOrderByIdServer(id: string): Promise<WholesaleOrderRecord | null> {
+  return withPg(
+    async (pool) => {
+      const res = await pool.query<{ payload: WholesaleOrderRecord }>(
+        `SELECT payload FROM storefront_orders WHERE id = $1 LIMIT 1`,
+        [id],
+      )
+      return res.rows[0]?.payload || null
+    },
+    () => readFileStore().orders.find((o) => o.id === id) || null,
+  )
+}
+
+export async function patchOrderMetadataServer(
+  id: string,
+  patch: Partial<
+    Pick<
+      WholesaleOrderRecord,
+      'shipment' | 'paymentInstructionsSent' | 'awaitingCustomerConfirmation' | 'emailBounced'
+    >
+  >,
+): Promise<WholesaleOrderRecord | null> {
+  const existing = await getOrderByIdServer(id)
+  if (!existing) return null
+  const updated: WholesaleOrderRecord = {
+    ...existing,
+    ...(patch.shipment !== undefined ? { shipment: patch.shipment } : {}),
+    ...(patch.paymentInstructionsSent !== undefined
+      ? { paymentInstructionsSent: patch.paymentInstructionsSent }
+      : {}),
+    ...(patch.awaitingCustomerConfirmation !== undefined
+      ? { awaitingCustomerConfirmation: patch.awaitingCustomerConfirmation }
+      : {}),
+    ...(patch.emailBounced !== undefined ? { emailBounced: patch.emailBounced } : {}),
+  }
+  await withPg(
+    async (pool) => {
+      await pool.query(`UPDATE storefront_orders SET payload = $2::jsonb WHERE id = $1`, [
+        id,
+        JSON.stringify(updated),
+      ])
+    },
+    () => {
+      const store = readFileStore()
+      const idx = store.orders.findIndex((o) => o.id === id)
+      if (idx >= 0) {
+        const nextOrders = [...store.orders]
+        nextOrders[idx] = updated
+        writeFileStore({ ...store, orders: nextOrders })
+      }
+    },
+  )
+  return updated
+}
+
 export async function notifyOrderStatusCustomer(
   order: WholesaleOrderRecord,
+  options?: { suppressIfEventKeyExists?: boolean },
 ): Promise<EmailDeliveryResult> {
+  const statusKey = `${order.id}:${order.status || 'pending_payment'}:customer`
+  if (options?.suppressIfEventKeyExists !== false) {
+    const existingLog = await withPg(
+      async (pool) => {
+        const res = await pool.query<{ id: string }>(
+          `SELECT id FROM storefront_email_log WHERE event_key = $1 LIMIT 1`,
+          [statusKey],
+        )
+        return res.rows[0]?.id || null
+      },
+      () => null,
+    )
+    if (existingLog) {
+      return {
+        sent: false,
+        channel: 'skipped',
+        error: `Suppressed duplicate status email for ${statusKey}.`,
+      }
+    }
+  }
+
   const settings = await getWholesaleSettingsServer()
   const adminEmail = getAdminNotificationEmail(settings.notificationEmail)
   const template = buildOrderStatusCustomerEmail(order, settings)
 
-  return sendResendEmail({
+  const result = await sendResendEmail({
     to: order.customerEmail,
     replyTo: adminEmail,
     subject: template.subject,
@@ -738,6 +837,49 @@ export async function notifyOrderStatusCustomer(
     text: template.text,
     tags: [{ name: 'category', value: 'order_status_update' }],
   })
+
+  const logId = `elog_${crypto.randomBytes(8).toString('hex')}`
+  const now = new Date().toISOString()
+  const logPayload = {
+    id: logId,
+    orderId: order.id,
+    eventKey: statusKey,
+    source: 'automatic' as const,
+    type: 'status',
+    subtype: order.status || 'pending_payment',
+    subject: template.subject,
+    recipient: order.customerEmail,
+    actorEmail: 'system',
+    status: result.sent ? 'sent' : result.channel === 'skipped' ? 'skipped' : 'failed',
+    resendEmailId: result.id || null,
+    error: result.error || null,
+    renderedHtml: template.html,
+    createdAt: now,
+  }
+  await withPg(
+    async (pool) => {
+      await pool.query(
+        `INSERT INTO storefront_email_log (id, order_id, event_key, source, status, resend_email_id, created_at, payload)
+         VALUES ($1, $2, $3, $4, $5, $6, $7::timestamptz, $8::jsonb)
+         ON CONFLICT (event_key) DO NOTHING`,
+        [
+          logId,
+          order.id,
+          statusKey,
+          'automatic',
+          logPayload.status,
+          logPayload.resendEmailId,
+          now,
+          JSON.stringify(logPayload),
+        ],
+      )
+    },
+    () => {
+      // File fallback handled in order-updates.ts for manual updates
+    },
+  )
+
+  return result
 }
 
 export async function listContactMessagesServer(): Promise<ContactMessageRecord[]> {

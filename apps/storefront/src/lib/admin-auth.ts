@@ -5,9 +5,30 @@ import { brand } from '@/lib/brand'
 export const ADMIN_COOKIE_NAME = 'pharmaqo_admin_session'
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 7 // 7 days
 
-interface AdminTokenPayload {
+export type AdminRole = 'owner' | 'manager' | 'support' | 'viewer'
+export type AdminPermission =
+  'orders:email_customer' | 'orders:confirm_payment' | 'orders:change_recipient'
+
+const ROLE_PERMISSIONS: Record<AdminRole, AdminPermission[]> = {
+  owner: ['orders:email_customer', 'orders:confirm_payment', 'orders:change_recipient'],
+  manager: ['orders:email_customer', 'orders:confirm_payment', 'orders:change_recipient'],
+  support: ['orders:email_customer'],
+  viewer: [],
+}
+
+export interface AdminTokenPayload {
   email: string
+  role?: AdminRole
   exp: number
+}
+
+export function hasAdminPermission(
+  session: AdminTokenPayload | null,
+  permission: AdminPermission,
+): boolean {
+  if (!session) return false
+  const role: AdminRole = session.role || 'owner'
+  return ROLE_PERMISSIONS[role]?.includes(permission) ?? false
 }
 
 function getConfiguredEmail(): string {
@@ -42,13 +63,14 @@ export function verifyAdminCredentials(email: string, password: string): boolean
   return safeEqual(normalizedInputEmail, configuredEmail) && safeEqual(password, configuredPassword)
 }
 
-export function createAdminSessionToken(email: string): string {
+export function createAdminSessionToken(email: string, role: AdminRole = 'owner'): string {
   const secret = getSessionSecret()
   if (!secret) {
     throw new Error('Admin session secret is not configured.')
   }
   const payload: AdminTokenPayload = {
     email: email.trim().toLowerCase(),
+    role,
     exp: Date.now() + SESSION_TTL_MS,
   }
   const payloadB64 = Buffer.from(JSON.stringify(payload), 'utf8').toString('base64url')

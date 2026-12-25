@@ -76,9 +76,24 @@ function sanitizeHeaderValue(value: string): string {
 
 export async function sendResendEmail(payload: EmailSendPayload): Promise<EmailDeliveryResult> {
   const resendKey = (process.env.RESEND_API_KEY || '').trim()
-  const recipients = (Array.isArray(payload.to) ? payload.to : [payload.to])
+  const rawRecipients = (Array.isArray(payload.to) ? payload.to : [payload.to])
     .map((addr) => sanitizeHeaderValue(addr))
     .filter((addr) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(addr))
+
+  let recipients = rawRecipients
+  let effectiveSubject = sanitizeHeaderValue(payload.subject)
+
+  // Staging safety: redirect all non-production emails when EMAIL_TEST_RECIPIENT is configured
+  const stagingRecipient = sanitizeHeaderValue(process.env.EMAIL_TEST_RECIPIENT || '')
+  if (
+    process.env.NODE_ENV !== 'production' &&
+    stagingRecipient &&
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(stagingRecipient)
+  ) {
+    const originalLabel = rawRecipients.join(', ') || 'unknown'
+    recipients = [stagingRecipient]
+    effectiveSubject = sanitizeHeaderValue(`[STAGING -> ${originalLabel}] ${effectiveSubject}`)
+  }
 
   if (!resendKey) {
     return {
@@ -112,7 +127,7 @@ export async function sendResendEmail(payload: EmailSendPayload): Promise<EmailD
           from: getResendFromAddress(),
           to: recipients,
           ...(effectiveReplyTo ? { reply_to: effectiveReplyTo } : {}),
-          subject: sanitizeHeaderValue(payload.subject),
+          subject: effectiveSubject,
           html: payload.html,
           text: payload.text,
           ...(payload.tags && payload.tags.length > 0 ? { tags: payload.tags } : {}),
