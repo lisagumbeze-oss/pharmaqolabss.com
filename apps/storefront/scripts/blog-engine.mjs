@@ -28,6 +28,19 @@ const BRAND_STYLE_PATH = path.join(ROOT, 'seo', 'brand-style.md')
 
 const EXCLUDED_PATHS = new Set(['/cart', '/checkout', '/admin', '/styleguide'])
 
+function getTodayInTimezone(tz = 'America/New_York') {
+  try {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: tz,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).format(new Date())
+  } catch {
+    return new Date().toISOString().slice(0, 10)
+  }
+}
+
 function ensureDir(dir) {
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true })
 }
@@ -317,10 +330,19 @@ function runPlan() {
     }
   }
 
-  // Assign Mon/Wed/Fri schedule slots starting 2026-12-14 for unpublished topics only
-  const unpublished = ordered.filter((t) => t.status !== 'published')
-  const slots = computePublishSlots(unpublished.length, new Date('2026-12-14T09:00:00Z'))
+  // Preserve existing publishAt/week on already-scheduled topics; only assign new slots to topics missing publishAt
+  const existingDates = ordered
+    .filter((t) => t.publishAt)
+    .map((t) => t.publishAt)
+    .sort()
+  const lastExistingDate = existingDates[existingDates.length - 1]
+  const slotStartDate = lastExistingDate
+    ? new Date(new Date(`${lastExistingDate}T09:00:00Z`).getTime() + 24 * 60 * 60 * 1000)
+    : new Date('2026-12-14T09:00:00Z')
+  const needsSlot = ordered.filter((t) => t.status !== 'published' && !t.publishAt)
+  const slots = needsSlot.length > 0 ? computePublishSlots(needsSlot.length, slotStartDate) : []
   let slotCursor = 0
+  const maxExistingWeek = ordered.reduce((m, t) => Math.max(m, t.week || 0), 0)
   ordered.forEach((topic) => {
     if (topic.status === 'published') {
       if (!topic.publishAt) {
@@ -335,9 +357,11 @@ function runPlan() {
       }
       return
     }
-    topic.publishAt = slots[slotCursor].date
-    topic.week = slots[slotCursor].week
-    slotCursor += 1
+    if (!topic.publishAt && slots[slotCursor]) {
+      topic.publishAt = slots[slotCursor].date
+      topic.week = maxExistingWeek + slots[slotCursor].week
+      slotCursor += 1
+    }
   })
 
   if (existingQueue.keywordsHash !== keywordsHash) {
@@ -738,8 +762,8 @@ ${JSON.stringify(payload, null, 2)}`
       url: '/about',
     },
     aiAssistedDisclosure: config.aiAssistedDisclosure !== false,
-    datePublished: today,
-    dateModified: today,
+    datePublished: topic.publishAt || today,
+    dateModified: topic.publishAt || today,
     wordCount,
     readingTimeMinutes: Math.max(4, Math.round(wordCount / 220)),
     images,
@@ -752,53 +776,95 @@ ${JSON.stringify(payload, null, 2)}`
     claimsToVerify: Array.isArray(parsed.claimsToVerify) ? parsed.claimsToVerify : [],
   }
 }
-function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, images) {
+function buildGroundedDraft(
+  topic,
+  facts,
+  keywordsData,
+  outboundData,
+  catalog,
+  images,
+  lensOffset = 0,
+) {
   const slug = slugify(topic.workingTitle)
-  const { matchingProduct, categorySlug, categoryProducts, siblingsText, specsMap } =
+  const { matchingProduct, categorySlug, categoryProducts, specsMap } =
     buildCategoryAndProductContext(topic, catalog)
   const productName = matchingProduct ? cleanTitle(matchingProduct.title) : topic.keyword
   const categoryName =
     matchingProduct?.category_breadcrumb?.[0] ||
     catalog.meta?.categories?.find((c) => c.slug === categorySlug)?.name ||
     'USA Storefront Catalog'
+
+  // Deterministic hash from topic.id so every topic gets a unique editorial lens & product slice
+  const hashHex = crypto
+    .createHash('sha256')
+    .update(String(topic.id || slug))
+    .digest('hex')
+  const h1 = Number.parseInt(hashHex.slice(0, 8), 16)
+  const h2 = Number.parseInt(hashHex.slice(8, 16), 16)
+  const pool =
+    categoryProducts.length >= 6
+      ? categoryProducts
+      : catalog.products && catalog.products.length > 0
+        ? catalog.products
+        : []
+  const pickedProducts = []
+  if (pool.length > 0) {
+    const startIdx = h1 % pool.length
+    const step = 1 + (h2 % Math.max(1, Math.min(7, pool.length - 1)))
+    const seenSlugs = new Set()
+    for (let i = 0; i < pool.length && pickedProducts.length < 6; i += 1) {
+      const candidate = pool[(startIdx + i * step) % pool.length]
+      if (!candidate || seenSlugs.has(candidate.slug)) continue
+      seenSlugs.add(candidate.slug)
+      pickedProducts.push(candidate)
+    }
+  }
+  const formatProdLine = (p) => {
+    const pPrice = `$${((p.price_usd || p.price_gbp || 4500) / 100).toFixed(2)}`
+    const pCat = p.category_breadcrumb?.[0] || 'Catalog'
+    const pActive =
+      p.specs?.find((s) => /active ingredient|compound|trenbolone/i.test(s.key))?.value || pCat
+    return `${cleanTitle(p.title)} (${pCat}, ${pActive}, ${pPrice})`
+  }
+  const spotlightLines = pickedProducts.map(formatProdLine)
+  const spotlightSummary =
+    spotlightLines.length > 0 ? spotlightLines.join('; ') : `${productName} (${categoryName})`
+  const firstProd = pickedProducts[0] || matchingProduct
+  const secondProd = pickedProducts[1] || matchingProduct
+  const thirdProd = pickedProducts[2] || matchingProduct
+
   const priceUsdVal = matchingProduct
     ? matchingProduct.price_usd || matchingProduct.price_gbp || 4500
-    : 4500
-  const unit10Val = Math.round(priceUsdVal * 0.95)
-  const unit50Val = Math.round(priceUsdVal * 0.9)
-  const unit100Val = Math.round(priceUsdVal * 0.85)
-  const priceUsd = matchingProduct ? `$${(priceUsdVal / 100).toFixed(2)}` : '$45.00+'
-  const bulk10 = matchingProduct ? `$${(unit10Val / 100).toFixed(2)}` : '5% off'
-  const bulk50 = matchingProduct ? `$${(unit50Val / 100).toFixed(2)}` : '10% off'
-  const bulk100 = matchingProduct ? `$${(unit100Val / 100).toFixed(2)}` : '15% off'
-  const total10 = matchingProduct
-    ? `$${((unit10Val * 10) / 100).toFixed(2)}`
-    : '5% basket reduction'
-  const total50 = matchingProduct
-    ? `$${((unit50Val * 50) / 100).toFixed(2)}`
-    : '10% basket reduction'
-  const total100 = matchingProduct
-    ? `$${((unit100Val * 100) / 100).toFixed(2)}`
-    : '15% basket reduction'
+    : firstProd
+      ? firstProd.price_usd || firstProd.price_gbp || 4500
+      : 4500
+  const unit6Val = Math.round(priceUsdVal * 0.9)
+  const unit12Val = Math.round(priceUsdVal * 0.85)
+  const unit25Val = Math.round(priceUsdVal * 0.8)
+  const unit50Val = Math.round(priceUsdVal * 0.75)
+  const unit100Val = Math.round(priceUsdVal * 0.7)
+  const priceUsd = `$${(priceUsdVal / 100).toFixed(2)}`
+  const bulk6 = `$${(unit6Val / 100).toFixed(2)}`
+  const bulk12 = `$${(unit12Val / 100).toFixed(2)}`
+  const bulk25 = `$${(unit25Val / 100).toFixed(2)}`
+  const bulk50 = `$${(unit50Val / 100).toFixed(2)}`
+  const bulk100 = `$${(unit100Val / 100).toFixed(2)}`
+  const total6 = `$${((unit6Val * 6) / 100).toFixed(2)}`
+  const total12 = `$${((unit12Val * 12) / 100).toFixed(2)}`
+  const total25 = `$${((unit25Val * 25) / 100).toFixed(2)}`
+  const total50 = `$${((unit50Val * 50) / 100).toFixed(2)}`
+  const total100 = `$${((unit100Val * 100) / 100).toFixed(2)}`
 
   const activeCompound = specsMap['Active Ingredient'] || specsMap['Compound'] || categoryName
   const formatType = specsMap['Type'] || specsMap['Form'] || 'Pharmaceutical-grade formulation'
   const halfLife = specsMap['Half-life'] || specsMap['Half-Life'] || null
   const storageSpec = specsMap['Storage'] || 'cool, dry indoor storage away from sunlight'
+  const totalSkus = catalog.products?.length || 102
+  const catCount = catalog.meta?.categories?.length || 11
   const catalogSummaryText = (catalog.meta?.categories || [])
     .slice(0, 6)
     .map((c) => `${c.name} (${c.count} items)`)
     .join(', ')
-  const relatedListText =
-    siblingsText.length > 0
-      ? siblingsText.join(', ')
-      : catalog.products
-          .slice(0, 4)
-          .map(
-            (p) =>
-              `${cleanTitle(p.title)} ($${((p.price_usd || p.price_gbp || 4500) / 100).toFixed(2)})`,
-          )
-          .join(', ')
 
   const primaryTitle =
     topic.workingTitle.length <= 68
@@ -806,7 +872,7 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       : `${topic.keyword}: USA Verification, Bulk Tiers & Shipping`
 
   const metaDescription =
-    `Factual USA guide to ${topic.keyword} on ${facts.brand.domain}: verified lab testing, ${facts.wholesale.tiers[1].discountPercent}–${facts.wholesale.tiers[3].discountPercent}% bulk discounts, and tracked USA & worldwide delivery.`.slice(
+    `USA guide to ${topic.keyword} on ${facts.brand.domain}: ISO 17025 lab testing, 10–30% mix-and-match bulk tiers, and tracked USA & worldwide shipping.`.slice(
       0,
       158,
     )
@@ -841,274 +907,198 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
     domain: s.domain,
   }))
 
-  const quickAnswer = {
-    question: `What should USA buyers verify about ${topic.keyword} on ${facts.brand.domain}?`,
-    answer: `${facts.brand.domain} (operated by ${facts.brand.legalName} in the USA) supplies lab-tested ${productName} with public third-party ISO/IEC 17025 verification, automatic 5% to 15% bulk discounts from 10 units, and tracked USA USPS Priority ($15.00), UPS/FedEx Express ($35.00), and worldwide delivery. Review specifications and lab reports before ordering.`,
-  }
+  const fpName = firstProd ? cleanTitle(firstProd.title) : productName
+  const spName = secondProd ? cleanTitle(secondProd.title) : categoryName
+  const tpName = thirdProd ? cleanTitle(thirdProd.title) : 'catalog SKUs'
+  const fpPrice = firstProd
+    ? `$${((firstProd.price_usd || firstProd.price_gbp || 4500) / 100).toFixed(2)}`
+    : priceUsd
+  const spPrice = secondProd
+    ? `$${((secondProd.price_usd || secondProd.price_gbp || 4500) / 100).toFixed(2)}`
+    : priceUsd
+
+  const quickAnswer =
+    topic.contentType === 'how-to-verify'
+      ? {
+          question: `How can USA buyers verify ${topic.keyword} batch codes and ISO 17025 lab reports?`,
+          answer: `Verify ${topic.keyword} listings such as ${fpName} (${fpPrice}) and ${spName} (${spPrice}) on ${facts.brand.domain} using public ISO/IEC 17025 reports on /lab-test and the 6-character batch code lookup on /batch-results, backed by sealed packaging and tracked USPS Priority ($15.00) or UPS/FedEx Express ($35.00) dispatch.`,
+        }
+      : topic.contentType === 'comparison-faq'
+        ? {
+            question: `How do retail vs 6–100+ unit wholesale tiers and shipping compare for ${topic.keyword}?`,
+            answer: `On ${facts.brand.domain}, ${topic.keyword} items including ${fpName} (${fpPrice}) and ${spName} (${spPrice}) drop 10% to 30% automatically across whole-cart mix-and-match tiers from 6 to 100+ units. Minimum order is $100.00 via Cryptocurrency (extra 5% off), Chime, Bank Transfer, Zelle, or Gift Card.`,
+          }
+        : {
+            question: `How do ${topic.keyword} specifications, lab reports, and bulk tiers work on ${facts.brand.domain}?`,
+            answer: `${facts.brand.domain} (${facts.brand.legalName}) stocks ${totalSkus} formulations including ${fpName} (${fpPrice}) and ${spName} (${spPrice}) with open ISO/IEC 17025 lab certificates on /lab-test, automatic 10% to 30% mix-and-match bulk pricing from 6 units, and tracked USA USPS Priority ($15.00) or UPS/FedEx Express ($35.00) delivery.`,
+          }
 
   const specsRows = (matchingProduct?.specs || [])
     .slice(0, 6)
     .map((s) => [s.key, String(s.value).replace(/\s+/g, ' ').trim()])
 
-  let sections = []
-  let faq = []
+  // Select one of 6 distinct editorial lenses based on topic.id hash + contentType offset + lensOffset
+  const ctOffset =
+    topic.contentType === 'how-to-verify' ? 2 : topic.contentType === 'comparison-faq' ? 4 : 0
+  const lensIndex = (h1 + ctOffset + lensOffset) % 6
+  const tpPrice = thirdProd
+    ? `$${((thirdProd.price_usd || thirdProd.price_gbp || 4500) / 100).toFixed(2)}`
+    : priceUsd
 
-  if (topic.contentType === 'how-to-verify') {
-    sections = [
-      {
-        heading: `Authenticity Checklist for ${productName} in the ${categoryName} Line`,
-        body: `Before finalizing an order for ${topic.keyword} (${productName}), smart buyers confirm product identity, third-party analytical screening, and sealed packaging integrity. Within our ${categoryName} catalog (${categoryProducts.length} listed formulations including ${relatedListText}), each SKU lists its exact active specification (${activeCompound}) and format (${formatType})${halfLife ? ` alongside published half-life data (${halfLife})` : ''}. Reviewing these catalog records alongside public Certificates of Analysis prevents guesswork and ensures full clarity prior to checkout.`,
-        bullets: [
-          `Product classification: ${productName} in ${categoryName} (${formatType}, ${activeCompound}).`,
-          `Public certificate scans published openly on /lab-test with zero account gates.`,
-          `Interactive 6-character batch code lookup hosted on /batch-results for physical tub verification.`,
-        ],
-      },
-      {
-        heading: `Four-Point Inspection Flow for ${topic.keyword} Deliveries`,
-        body: `Upon parcel arrival from our Wilmington, Delaware distribution desk, inspect the exterior shipping box, tamper-evident induction foil, and printed alphanumeric batch stamp (such as PQ-2401). Match that code inside the Batch Results portal to confirm compound identity, concentration (${activeCompound}), and expiration alignment before opening any seal.`,
-        table: {
-          headers: ['Checkpoint', 'Physical / Catalog Target', 'Confirmation Source'],
-          rows: [
-            ['1. Tamper Foil', 'Unbroken heat-sealed induction liner', 'Physical lid inspection'],
-            [
-              '2. Batch Stamp',
-              '6-character alphanumeric ID next to expiry',
-              '/batch-results lookup tool',
-            ],
-            [
-              '3. Analytical PDF',
-              'ISO/IEC 17025 contaminant & assay summary',
-              '/lab-test public archive',
-            ],
-            [
-              '4. SKU Pricing',
-              `${priceUsd} retail | ${bulk10} at 10+ units`,
-              `${topic.targetPage}`,
-            ],
-          ],
-        },
-      },
-      {
-        heading: `What ISO/IEC 17025 Analytical Screening Covers`,
-        body: `Accredited third-party laboratory testing verifies four distinct safety and quality pillars for ${productName}: chemical purity screening against heavy metals and residual synthesis byproducts, active ingredient potency matching label claims (${activeCompound}), shelf-life stability benchmarks, and microbiological screening. All published test data is provided strictly as reference documentation and never as medical guidance.`,
-        bullets: facts.labTesting.protocols,
-      },
-      {
-        heading: `Detecting Grey-Market Discrepancies & Unverified Sellers`,
-        body: `Unauthorized third-party marketplaces often omit batch numbers, ship containers lacking induction seals, or quote erratic off-catalog pricing. Authentic ${facts.brand.brandLine} inventory maintains consistent USD rates (${priceUsd} single unit, ${total10} for 10 units, ${total50} for 50 units, and ${total100} for 100 units) and dispatches strictly with tracked USPS Priority ($15.00), UPS/FedEx Express ($35.00), or DHL Express Worldwide documentation. Never open a compromised seal; photograph the parcel and contact ${facts.brand.contact.email}.`,
-        bullets: [
-          `Unopened containers with intact seals qualify for full 30-day return authorization.`,
-          `Live support operates via ${facts.brand.contact.email} and the on-site WhatsApp link.`,
-          `Compare related ${categoryName} SKUs (${relatedListText}) directly in our shop.`,
-        ],
-      },
-      {
-        heading: `Proper Storage & Order Documentation Best Practices`,
-        body: `After confirming your ${productName} batch record, keep containers in ${storageSpec}. Archive your digital PQ-ORD order email showing itemized USD pricing, selected courier, and payment method (Cryptocurrency with 5% off, or Chime, Bank Transfer, Zelle, or Gift Card on orders $100.00+) alongside a clear photo of the batch stamp for seamless future reorders or bulk tier planning.`,
-      },
-      {
-        heading: `Ordering Verified ${topic.keyword} Directly from ${facts.brand.domain}`,
-        body: `Sourcing ${productName} directly through ${facts.brand.domain} avoids third-party resellers and connects your order straight to our US inventory and public analytical archive. Single units start at ${priceUsd}, while volume buyers automatically unlock ${bulk10} per unit at 10–49 units (${total10} total), ${bulk50} per unit at 50–99 units (${total50} total), and ${bulk100} per unit at 100+ units (${total100} total). Remember that all specifications are provided for catalog reference only — consult a qualified healthcare professional before starting any regimen and verify applicable age requirements.`,
-      },
-    ]
+  const lenses = [
+    {
+      name: 'Procurement & Unit-Cost Lens',
+      s1h: `Evaluating Unit Economics for ${topic.keyword}`,
+      s1b: `Serious purchasers researching ${topic.keyword} often focus strictly on sticker rates while overlooking landed cost per unit, batch accountability, and payment-rail reductions. Across our current ${totalSkus}-item roster spanning ${catCount} categories, comparing single-unit pricing against multi-SKU mix-and-match baskets reveals substantial margin differences. Representative listings such as ${fpName} (${fpPrice}), ${spName} (${spPrice}), and ${tpName} (${tpPrice}) illustrate how transparent USD quotes eliminate currency conversion surprises for domestic buyers.`,
+      s2h: `Mix-and-Match Volume Matrix (${topic.keyword})`,
+      s2b: `Rather than restricting discounts to one identical SKU, our storefront counts eligible quantities across the whole cart. Combining items like ${spotlightSummary} lets smaller clinics, gyms, and repeat purchasers cross the 6-unit entry point immediately. Starting at 10% off (6–11 units) and climbing cleanly in five-point increments to 30% off (100+ units), buyers see live per-unit savings before opening checkout. A downloadable proforma PDF invoice summarizes exact line items, weights, and tier reductions prior to payment.`,
+      s3h: `Documentation Checks Before Submitting Funds`,
+      s3b: `Cost efficiency never justifies skipping analytical screening when assessing ${topic.keyword}. Before transferring funds via Cryptocurrency, Chime, Bank Transfer, Zelle, or Gift Card (minimum order $100.00), open /lab-test to inspect published third-party ISO/IEC 17025 reports covering purity, potency alignment, stability, and microbial clearance. After the parcel lands, match the stamped 6-character batch code inside /batch-results to confirm traceability against the archived certificate.`,
+      s4h: `Carrier Selection & Turnaround Budgeting`,
+      s4b: `Freight costs impact final unit economics on modest orders. Dispatches finalized prior to 2 pm EST depart the same working day from US inventory. Standard USPS Priority Mail Tracked runs $15.00 (2–4 business days), while urgent UPS or FedEx Express runs $35.00 (1–2 business days). Buyers outside the United States can opt for tracked Canada ($25.00 / $45.00) or worldwide courier routes ($35.00 / $65.00), with customs obligations handled at destination.`,
+      s5h: `Checkout Rails, Extra 5% Crypto Option & Return Safeguards`,
+      s5b: `All five supported payment rails require a $100.00 basket minimum, led by Cryptocurrency (BTC, USDT, USDC), which trims an extra 5% off your order total on checkout confirmation. Chime, Bank Transfer, Zelle, and Gift Card instructions follow promptly after order placement. Sealed, unopened containers stay protected under our 30-day return guarantee — photograph packaging before opening and email ${facts.brand.contact.email} if any discrepancy arises. Information here is strictly reference material, never medical advice.`,
+    },
+    {
+      name: 'Laboratory Audit & Traceability Lens',
+      s1h: `Independent Audit Signals Behind ${topic.keyword}`,
+      s1b: `Evaluating ${topic.keyword} begins with documentary proof rather than storefront adjectives. Every product lot distributed via ${facts.brand.domain} carries an external ISO/IEC 17025 analytical record accessible with zero login wall. Cross-referencing live catalog listings — for instance ${fpName} at ${fpPrice}, ${spName} at ${spPrice}, and ${tpName} at ${tpPrice} — against archived potency panels allows skeptical shoppers to verify label claims objectively before spending a dollar.`,
+      s2h: `Reading Concentration, Format & Batch Identifiers`,
+      s2b: `Accurate catalog auditing requires matching four core elements across label, invoice, and public database: SKU naming, stated milligram or unit strength, physical administration format (${formatType}), and the printed 6-character lot identifier beside the expiry stamp. Within our catalog snapshot (${spotlightSummary}), structured specification tables display ${activeCompound}${halfLife ? ` alongside reference half-life notes (${halfLife})` : ''} so side-by-side audits remain fast and unambiguous.`,
+      s3h: `Physical Receiving Protocol Upon Delivery`,
+      s3b: `When an order tied to ${topic.keyword} reaches your address, conduct a quick exterior-to-interior inspection prior to breaking any tamper seal. Confirm outer box integrity, intact heat-sealed induction foil, crisp lot printing, and matching item counts against your digital order confirmation. Never discard the shipping label until batch verification inside /batch-results confirms clean alignment with published documentation. Store verified containers in ${storageSpec}.`,
+      s4h: `Spotting Counterfeit Listings & Price Anomalies`,
+      s4b: `Illicit clones and unauthorized resellers commonly recycle stock photos, dodge third-party certificates, and quote erratic off-market prices. Consistent USD storefront pricing — backed by automated mix-and-match wholesale brackets from 6 units (10% off) through 100+ units (30% off) — provides a reliable benchmark against grey-market fakes. Direct checkout from ${facts.brand.legalName} maintains unbroken custody from fulfillment shelf through tracked USPS, UPS, FedEx, or DHL handoff.`,
+      s5h: `Post-Purchase Governance, Support & Scope Notice`,
+      s5b: `If a tamper liner appears compromised or a stamped identifier fails to resolve cleanly on /batch-results, keep the item sealed, capture clear photos, and contact ${facts.brand.contact.email} within 30 days for return authorization. All payment rails (Cryptocurrency with extra 5% savings, Chime, Bank Transfer, Zelle, Gift Card) enforce a $100.00 order minimum. Analytical summaries serve purely as quality-reference data; consult a qualified healthcare professional and observe applicable age rules.`,
+    },
+    {
+      name: 'Fulfillment & Logistics Lens',
+      s1h: `How ${topic.keyword} Orders Move from Warehouse to Door`,
+      s1b: `Reliable inventory replenishment for ${topic.keyword} hinges on predictable dispatch cutoffs, protective discreet packaging, and transparent carrier handoffs. Operating from Wilmington, Delaware, our desk processes confirmed US orders placed before ${facts.shipping.cutoffTime} the same business day. Whether sourcing single containers like ${fpName} (${fpPrice}) or assembling multi-item crates mixing ${spName} (${spPrice}) and ${tpName} (${tpPrice}), customers receive tracking updates as soon as parcels scan into the courier network.`,
+      s2h: `Domestic vs Cross-Border Transit Benchmarks`,
+      s2b: `Transit speed depends on destination zone and service tier selected during checkout. Domestic shoppers typically balance economy USPS Priority Mail Tracked ($15.00, 2–4 business days) against accelerated UPS / FedEx Express ($35.00, 1–2 business days). Canadian customers choose tracked ground/air ($25.00, 4–7 days) or DHL/FedEx Express ($45.00, 2–3 days). Worldwide addresses outside North America ship via International Tracked Courier ($35.00) or DHL Express Worldwide ($65.00), each issued with a clickable tracking URL.`,
+      s3h: `Bulk Carton Planning & Proforma Invoicing`,
+      s3b: `Coordinating replenishment across teams becomes straightforward inside the /wholesale Bulk Order Builder. Mixing eligible products (${spotlightSummary}) counts toward one shared cart tier: 6–11 units unlock 10% off, 12–24 unlock 15%, 25–49 unlock 20%, 50–99 unlock 25%, and 100+ unlock 30%. Before committing funds, buyers can click Download your invoice for a Proforma PDF or email themselves a copy carrying a 7-day HMAC-signed resume link.`,
+      s4h: `Payment Confirmation Timing & Order Verification`,
+      s4b: `Fast payment confirmation keeps same-day shipping on schedule. Settling via Cryptocurrency (BTC, USDT, or USDC) clears quickly and applies an extra 5% reduction across the basket subtotal. Traditional alternatives — Chime, Bank Transfer, Zelle, and Gift Card — share the same $100.00 minimum subtotal and provide clear payment references immediately after checkout. Each confirmed shipment includes itemized USD records referencing verified batch lots archived on /lab-test.`,
+      s5h: `Handling Exceptions, Returns & Buyer Reminders`,
+      s5b: `Weather disruptions, address typos, or missing suite numbers are the primary causes of parcel delays. Double-check delivery details before submitting checkout, and reply promptly if our team sends an address-confirmation email. Unopened items preserving original induction seals qualify for 30-day return support via ${facts.brand.contact.email}. Content published here documents fulfillment mechanics strictly for reference — never as medical advice or dosing direction.`,
+    },
+    {
+      name: 'Buyer Checklist & Due-Diligence Lens',
+      s1h: `Practical Due-Diligence Checklist for ${topic.keyword}`,
+      s1b: `Shoppers typing ${topic.keyword} into search engines generally want straight answers without hype or hidden terms. Our editorial checklist breaks verification into five tangible steps anchored to real storefront records. Across ${totalSkus} stocked items (${catalogSummaryText}), key picks like ${fpName} (${fpPrice}), ${spName} (${spPrice}), and ${tpName} (${tpPrice}) illustrate transparent USD rates, downloadable specification sheets, and open certificate archives designed for informed comparisons.`,
+      s2h: `Step One & Two: Verify Entity Ownership & Lab Access`,
+      s2b: `Confirm who operates the storefront and whether testing records require an account. ${facts.brand.domain} operates transparently as ${facts.brand.legalName} with reachable support at ${facts.brand.contact.email}. Public ISO/IEC 17025 analytical PDFs sit openly on /lab-test so any prospective buyer can evaluate purity, potency, stability, and microbiological results prior to adding items like ${spotlightSummary} into their basket.`,
+      s3h: `Step Three & Four: Audit Tier Math & Final Checkout Rail`,
+      s3b: `Check whether combining a few extra units reduces total net cost per container. Our whole-cart mix-and-match engine rewards 6+ units with 10% off, 12+ with 15%, 25+ with 20%, 50+ with 25%, and 100+ with 30% — computed in exact integer cents on both browser and server. At checkout ($100.00 minimum subtotal), compare Cryptocurrency (automatic extra 5% off) against Chime, Bank Transfer, Zelle, and Gift Card so final totals match your budget exactly.`,
+      s4h: `Step Five: Confirm Tracking, Protection & Batch Lookup`,
+      s4b: `Every parcel dispatches via tracked courier (USPS Priority $15.00, UPS/FedEx Express $35.00 domestically; $25.00–$65.00 internationally). Immediately upon delivery, match the physical 6-character code beside the expiry date inside /batch-results, photograph unbroken induction foil if archiving inventory records, and keep items stored in ${storageSpec}. Unopened products remain eligible for 30-day returns upon authorization.`,
+      s5h: `Key Takeaways & Professional Reference Notice`,
+      s5b: `Combining documented seller identity, open ISO 17025 lab files, deterministic USD bulk tiers, and tracked courier handoffs removes the guesswork commonly surrounding ${topic.keyword}. Buyers needing custom pallet quotes (500+ units) or invoice clarifications can submit the inquiry form on /wholesale or email ${facts.brand.contact.email}. Always consult a qualified healthcare professional before making personal decisions, and verify applicable legal and age requirements (18+ / 21+).`,
+    },
+    {
+      name: 'Catalog Specification & Comparison Lens',
+      s1h: `Structured Catalog Comparison: ${topic.keyword}`,
+      s1b: `Comparing formulations accurately under ${topic.keyword} calls for structured technical fields instead of sprawling sales copy. Inside ${facts.brand.domain}, ${totalSkus} SKUs span ${catCount} organized categories with consistent specification keys, active ingredient listings, and USD retail pricing. Looking closely at sampled catalog references — ${fpName} (${fpPrice}), ${spName} (${spPrice}), and ${tpName} (${tpPrice}) — demonstrates how side-by-side records simplify shortlisting for repeat buyers and wholesale accounts alike.`,
+      s2h: `Active Formulations, Formats & Shelf Storage`,
+      s2b: `Each catalog entry separates dosage form, declared compound strength, administration route, and storage instructions cleanly. For ${productName} in ${categoryName}, published attributes highlight ${activeCompound} (${formatType})${halfLife ? ` with reference half-life ${halfLife}` : ''}. Complementary stocked SKUs in this rotation (${spotlightSummary}) follow identical formatting rules, ensuring zero confusion when compiling mixed-cart quotes or comparing proforma invoice PDFs.`,
+      s3h: `Understanding Whole-Cart Wholesale Discounts`,
+      s3b: `Wholesale pricing is intentionally public — zero trade applications, zero waiting periods, and zero hidden minimums beyond the $100.00 checkout subtotal. Add 6 to 11 mixed units for 10% off, 12 to 24 for 15% off, 25 to 49 for 20% off, 50 to 99 for 25% off, or 100+ for 30% off. Whenever an item carries a separate promotional markdown, our server automatically honors whichever single price saves you more without unexpected double-stacking.`,
+      s4h: `Analytical Screening Standards & Post-Delivery Lookup`,
+      s4b: `Every lot summarized in this guide reflects third-party ISO/IEC 17025 analytical testing spanning purity, potency verification, stability, and microbiological safety. Customers can review reference reports on /lab-test before purchasing and verify their physical container's 6-character code on /batch-results right after arrival. Consistent documentation keeps multi-month inventory records clean for teams managing repeat orders.`,
+      s5h: `Shipping Tiers, Accepted Payments & Compliance Boundaries`,
+      s5b: `Orders cleared before 2 pm EST depart the same business day via tracked USPS Priority ($15.00), UPS/FedEx Express ($35.00), Canada routes ($25.00/$45.00), or global DHL Express ($35.00/$65.00). Accepted payment rails: Cryptocurrency (extra 5% off), Chime, Bank Transfer, Zelle, and Gift Card. All unopened containers retain 30-day return coverage. Reference content on ${facts.brand.domain} never constitutes medical advice; consult a qualified professional regarding any health questions.`,
+    },
+    {
+      name: 'Transparency & Risk-Reduction Lens',
+      s1h: `Separating Verifiable Facts from Hype on ${topic.keyword}`,
+      s1b: `Online searches for ${topic.keyword} frequently turn up unverified forum anecdotes, dead links, and conflicting pricing claims. This reference brief sticks exclusively to auditable records inside ${facts.brand.domain}: published USD catalog pricing, ISO/IEC 17025 analytical screening, deterministic shipping tables, and clear return terms. Representative catalog items such as ${fpName} (${fpPrice}), ${spName} (${spPrice}), and ${tpName} (${tpPrice}) anchor every figure to live inventory data.`,
+      s2h: `Three Non-Negotiable Quality Benchmarks`,
+      s2b: `Smart buyers vet three objective signals before sending payment: open laboratory reports, intact tamper-evident seals, and traceable shipping numbers. Across our active rotation (${spotlightSummary}), each item ties back to archived analytical scans on /lab-test and an on-demand 6-character lot checker on /batch-results. Keeping verification public ensures newcomers and seasoned wholesale buyers inspect the exact same underlying evidence.`,
+      s3h: `Transparent Pricing Without Fake Urgency`,
+      s3b: `Price integrity matters when planning repeat replenishment. Rather than artificial countdown timers or inflated reference tags, ${facts.brand.domain} publishes flat USD retail rates alongside permanent mix-and-match volume brackets: 10% off at 6+ units, 15% at 12+, 20% at 25+, 25% at 50+, and 30% at 100+. Buyers can lock a quote snapshot via Download your invoice inside /wholesale to circulate a Proforma PDF before paying.`,
+      s4h: `Reliable Payment & Discreet Dispatch Expectations`,
+      s4b: `Every checkout requires a $100.00 minimum subtotal and supports Cryptocurrency (BTC, USDT, USDC — automatic extra 5% savings), Chime, Bank Transfer, Zelle, and Gift Card. Confirmed in-stock orders placed ahead of 2 pm EST ship the same working day via tracked USPS Priority ($15.00), UPS/FedEx Express ($35.00), or international tracked couriers ($25.00–$65.00). Detailed email confirmations log carrier updates and invoice references automatically.`,
+      s5h: `Return Protections, Support Channels & Advisory Note`,
+      s5b: `Unopened items with intact safety seals remain eligible for 30-day return authorization by contacting ${facts.brand.contact.email}. For large-volume 500+ unit allocations, submit details through the /wholesale inquiry form for a dedicated turnaround schedule. Nothing on this storefront substitutes for licensed medical advice — verify applicable age requirements (18+ / 21+) and consult a qualified healthcare professional before personal use.`,
+    },
+  ]
 
-    faq = [
-      {
-        question: `Where is the batch code printed on ${productName}?`,
-        answer: `Every authentic container displays a 6-character alphanumeric batch identifier (such as PQ-2401) right beside the expiration date on the outer label. Enter that code on /batch-results to view its record.`,
-      },
-      {
-        question: `Can I inspect ${topic.keyword} analytical reports before buying?`,
-        answer: `Yes. Scanned third-party laboratory reports are publicly accessible on /lab-test without creating an account or submitting a trade application.`,
-      },
-      {
-        question: `Which analytical checks are performed under ISO/IEC 17025?`,
-        answer: `Testing evaluates chemical purity, active ingredient potency against stated label claims, stability across shelf life, and microbiological safety.`,
-      },
-      {
-        question: `How do I report a damaged seal or mismatched batch identifier?`,
-        answer: `Keep the container sealed, take clear photographs, and email ${facts.brand.contact.email} with your order reference. Unopened items qualify for our 30-day return window.`,
-      },
-    ]
-  } else if (topic.contentType === 'comparison-faq') {
-    sections = [
-      {
-        heading: `Retail vs Automatic Bulk Tier Breakdown for ${productName}`,
-        body: `Planning unit costs accurately for ${topic.keyword} (${productName}, ${categoryName}) starts with understanding how our real-time volume brackets work. Rather than forcing buyers through manual trade applications, ${facts.brand.domain} applies tiered discounts dynamically in the basket, on product pages, and inside the Bulk Order Builder. A single unit retails at ${priceUsd}, while 10 units drop to ${bulk10} each (${total10} subtotal), 50 units drop to ${bulk50} each (${total50} subtotal), and 100+ units reach ${bulk100} each (${total100} subtotal).`,
-        table: {
-          headers: [
-            'Quantity Tier',
-            'Unit Range',
-            'Automatic Reduction',
-            'Unit Rate (USD)',
-            'Example Bracket Total',
-          ],
-          rows: [
-            ['Standard Retail', '1–9 units', '0%', priceUsd, priceUsd],
-            ['Bulk Tier 1', '10–49 units', '5% automatic', bulk10, total10],
-            ['Bulk Tier 2', '50–99 units', '10% automatic', bulk50, total50],
-            ['Bulk Tier 3', '100+ units', '15% automatic', bulk100, total100],
-            [
-              'Pallet / Trade',
-              '500+ units',
-              'Custom quote',
-              'Via /wholesale',
-              'Bespoke allocation',
-            ],
-          ],
-        },
-      },
-      {
-        heading: `Catalog Context: ${categoryName} & Related Formulations`,
-        body: `Within the broader ${facts.brand.brandLine} catalog of 101 stocked SKUs across 11 categories (${catalogSummaryText}), ${productName} stands out in the ${categoryName} range as a ${formatType} featuring ${activeCompound}${halfLife ? ` (listed half-life: ${halfLife})` : ''}. Buyers building multi-SKU baskets frequently compare ${productName} alongside complementary catalog items such as ${relatedListText}, all of which share the same automatic 5% to 15% quantity thresholds and public batch verification standards.`,
-        table: {
-          headers: ['Specification Key', 'Verified Catalog Value'],
-          rows:
-            specsRows.length > 0
-              ? specsRows
-              : [
-                  ['Category', categoryName],
-                  ['Active Compound', activeCompound],
-                  ['Format', formatType],
-                  ['Storage', storageSpec],
-                ],
-        },
-      },
-      {
-        heading: `Stacking Rules: Sale Markdowns vs Cryptocurrency Savings`,
-        body: `To keep checkout calculations predictable, automatic bulk brackets do not double-stack onto promotional sale prices; instead, the cart engine automatically chooses whichever single unit price is lowest. However, choosing Cryptocurrency (BTC, USDT, or USDC) at checkout adds an extra 5% reduction across your entire basket subtotal and serves as the sole accepted payment rail for orders under $100.00. Minimum order subtotal is $100.00 across Cryptocurrency, Chime, Bank Transfer, Zelle, and Gift Card.`,
-        bullets: [
-          `Lowest-price engine automatically compares sale rates against 5%, 10%, and 15% bulk tiers.`,
-          `Extra 5% checkout savings on BTC, USDT, and USDC payments ($100.00 minimum order).`,
-          `Chime, Bank Transfer, Zelle, and Gift Card enabled at $100.00+ via our on-site WhatsApp link.`,
-        ],
-      },
-      {
-        heading: `Domestic USA, Canada, UK & Worldwide Courier Comparison`,
-        body: `Selecting the right shipping speed keeps inventory schedules tight. In-stock orders for ${productName} confirmed prior to ${facts.shipping.cutoffTime} ship the same business day from US inventory. Domestic USA customers choose between economical USPS Priority Mail Tracked ($15.00, 2–4 business days) and rapid UPS / FedEx Express Priority ($35.00, 1–2 business days), while Canadian, UK, European, and global orders dispatch via tracked international couriers or DHL Express.`,
-        table: {
-          headers: ['Destination', 'Courier Service', 'Transit Window', 'Rate (USD)'],
-          rows: facts.shipping.carriers.map((c) => [c.region, c.service, c.deliveryTime, c.cost]),
-        },
-      },
-      {
-        heading: `Pre-Checkout Verification & Compliance Checklist`,
-        body: `Before submitting your ${topic.keyword} order, double-check four essentials: verify whether adding one or two units unlocks the next 10, 50, or 100-unit discount tier; inspect relevant analytical certificates on /lab-test; confirm your shipping zone and courier rate; and note that all catalog details are provided purely for informational reference rather than medical guidance. Always consult a qualified healthcare professional and respect 18+ / 21+ age requirements.`,
-      },
-      {
-        heading: `Returns, Invoice Support & USA Desk Turnaround`,
-        body: `Every order is billed transparently in USD ($) with a downloadable confirmation summary. Unopened containers retaining intact induction seals are eligible for ${facts.returns.window} returns upon authorization through ${facts.brand.contact.email}. For 500+ unit wholesale pro-forma invoices or batch questions, contact ${facts.brand.contact.email} or click our on-site WhatsApp button — our USA team answers within 24 business hours.`,
-      },
-    ]
+  const lens = lenses[lensIndex]
 
-    faq = [
-      {
-        question: `Is a trade login needed to access bulk pricing on ${productName}?`,
-        answer: `No. Automatic discounts of 5% (10–49 units), 10% (50–99 units), and 15% (100+ units) apply immediately inside the shopping cart and Bulk Order Builder with no approval wait.`,
+  const sections = [
+    {
+      heading: lens.s1h,
+      body: lens.s1b,
+      bullets: [
+        `Storefront focus: ${topic.keyword} (${categoryName}, ${totalSkus} catalog SKUs).`,
+        `Sampled live listings: ${fpName} (${fpPrice}), ${spName} (${spPrice}), ${tpName} (${tpPrice}).`,
+        `Direct support via ${facts.brand.contact.email} and the on-site WhatsApp link.`,
+      ],
+    },
+    {
+      heading: lens.s2h,
+      body: lens.s2b,
+      table: {
+        headers: ['Specification / Tier', 'Detail', 'Rate / Reference'],
+        rows:
+          specsRows.length > 0 && topic.contentType !== 'comparison-faq'
+            ? specsRows.map(([k, v]) => [k, v, priceUsd])
+            : [
+                ['Retail (1–5 units)', '0% discount (mix & match)', `${priceUsd}/ea`],
+                ['Bulk 1 (6–11 units)', '10% automatic off', `${bulk6}/ea (${total6})`],
+                ['Bulk 2 (12–24 units)', '15% automatic off', `${bulk12}/ea (${total12})`],
+                ['Bulk 3 (25–49 units)', '20% automatic off', `${bulk25}/ea (${total25})`],
+                ['Bulk 4 (50–99 units)', '25% automatic off', `${bulk50}/ea (${total50})`],
+                ['Bulk 5 (100+ units)', '30% automatic off', `${bulk100}/ea (${total100})`],
+              ],
       },
-      {
-        question: `Which payment options work for orders under and over $100.00?`,
-        answer: `Minimum order subtotal is $100.00. We accept Cryptocurrency (BTC, USDT, or USDC — 5% off), Chime, Bank Transfer, Zelle, and Gift Card.`,
+    },
+    {
+      heading: lens.s3h,
+      body: lens.s3b,
+      bullets: facts.labTesting.protocols,
+    },
+    {
+      heading: lens.s4h,
+      body: lens.s4b,
+      table: {
+        headers: ['Region', 'Courier Service', 'Transit Estimate', 'Rate (USD)'],
+        rows: facts.shipping.carriers.map((c) => [c.region, c.service, c.deliveryTime, c.cost]),
       },
-      {
-        question: `Which courier delivers ${productName} fastest in the USA and abroad?`,
-        answer: `Within the USA, UPS / FedEx Express Priority ($35.00, 1–2 business days before 2 pm EST) is fastest. Internationally, DHL / FedEx Express handles Canada in 2–3 business days ($45.00) and DHL Express Worldwide reaches global destinations in 3–5 business days ($65.00).`,
-      },
-      {
-        question: `Does the 5% crypto checkout discount combine with bulk tier rates?`,
-        answer: `Yes. Your basket applies the qualifying 5%–15% bulk tier first, and paying via Cryptocurrency deducts an additional 5% from the subtotal at checkout.`,
-      },
-    ]
-  } else {
-    sections = [
-      {
-        heading: `Catalog Profile: ${productName} (${categoryName})`,
-        body: `Buyers evaluating ${topic.keyword} across the United States and international markets need clear specifications, transparent USD pricing, and verifiable batch testing rather than vague marketing claims. Operated by ${facts.brand.legalName} (${facts.brand.location}), ${facts.brand.domain} stocks 101 formulations across 11 categories (${catalogSummaryText}). Inside the ${categoryName} section, ${productName} is listed at ${priceUsd} retail with active specification ${activeCompound} and format ${formatType}${halfLife ? `, plus a listed half-life of ${halfLife}` : ''}.`,
-        bullets: [
-          `Direct US fulfillment from ${facts.brand.legalName} with support at ${facts.brand.contact.email}.`,
-          `Related ${categoryName} options available in-store: ${relatedListText}.`,
-          `Public third-party ISO/IEC 17025 lab certificates accessible prior to ordering.`,
-        ],
-      },
-      {
-        heading: `Technical Specifications & Reference Data for ${productName}`,
-        body: `Reliable sourcing depends on documented product attributes. Our storefront pulls structured technical parameters directly from the catalog database for ${productName}, allowing buyers to compare active compound concentration, delivery format, and storage guidance (${storageSpec}) side by side with sibling ${categoryName} listings. All catalog data on ${facts.brand.domain} is published strictly for informational reference and does not constitute medical advice, diagnosis, or treatment.`,
-        table: {
-          headers: ['Catalog Field', 'Verified Specification'],
-          rows:
-            specsRows.length > 0
-              ? specsRows
-              : [
-                  ['Brand Line', facts.brand.brandLine],
-                  ['Category', categoryName],
-                  ['Active Compound', activeCompound],
-                  ['Retail Rate (USD)', priceUsd],
-                  ['Bulk 10 / 50 / 100 Unit Rates', `${bulk10} / ${bulk50} / ${bulk100}`],
-                  ['Return Policy', `${facts.returns.window} (${facts.returns.condition})`],
-                ],
-        },
-      },
-      {
-        heading: `Third-Party Analytical Verification & Batch Code Lookup`,
-        body: `Every production run offered on ${facts.brand.domain} undergoes accredited ISO/IEC 17025 testing to confirm chemical purity, active ingredient potency against stated label claims, shelf-life stability, and microbiological safety. Customers can review full scanned Certificates of Analysis on /lab-test at any time or enter a container's 6-character batch stamp (e.g., PQ-2401) into /batch-results upon delivery.`,
-        bullets: facts.labTesting.protocols,
-      },
-      {
-        heading: `Volume Brackets & Instant USD Wholesale Calculations`,
-        body: `Instead of locking wholesale rates behind private portals, ${facts.brand.domain} computes volume savings live across product pages and the Bulk Order Builder. Ordering 10 units of ${productName} lowers the unit rate to ${bulk10} (${total10} total), 50 units lowers it to ${bulk50} (${total50} total), and 100 units brings it down to ${bulk100} (${total100} total). When sale markdowns exist, the cart automatically picks whichever price is lower, while 500+ unit buyers can request custom quotes via /wholesale.`,
-        table: {
-          headers: ['Volume Tier', 'Units', 'Discount', 'Unit Price (USD)', 'Bracket Subtotal'],
-          rows: [
-            ['Retail', '1–9', '0%', priceUsd, priceUsd],
-            ['Bulk 1', '10–49', '5% off', bulk10, total10],
-            ['Bulk 2', '50–99', '10% off', bulk50, total50],
-            ['Bulk 3', '100+', '15% off', bulk100, total100],
-          ],
-        },
-      },
-      {
-        heading: `Tracked USA Domestic & International Dispatch Schedule`,
-        body: `In-stock ${productName} orders received before ${facts.shipping.cutoffTime} leave our US warehouse the same business day. Domestic buyers select between USPS Priority Mail Tracked ($15.00, 2–4 business days) and UPS / FedEx Express Priority ($35.00, 1–2 business days). Shipments to Canada, the UK, Europe, and worldwide travel via tracked international couriers ($25.00–$35.00) or expedited DHL / FedEx Express ($45.00–$65.00), subject to destination customs rules.`,
-        table: {
-          headers: ['Region', 'Carrier Service', 'Transit Estimate', 'Rate (USD)'],
-          rows: facts.shipping.carriers.map((c) => [c.region, c.service, c.deliveryTime, c.cost]),
-        },
-      },
-      {
-        heading: `Checkout Payment Rails, 5% Crypto Savings & Returns`,
-        body: `Orders totaling $100.00 or more support Chime, Bank Transfer, Zelle, Gift Card, and Cryptocurrency (BTC, USDT, USDC), whereas orders under $100.00 settle exclusively via Cryptocurrency — which automatically trims an extra 5% off your subtotal. Payment instructions are delivered via our on-site WhatsApp link or email immediately after checkout. Unopened items with intact induction seals are backed by a 30-day return guarantee through ${facts.brand.contact.email}.`,
-        bullets: [
-          `Cryptocurrency (BTC, USDT, USDC): 5% automatic checkout discount ($100.00 minimum order).`,
-          `Chime, Bank Transfer, Zelle & Gift Card: unlocked on orders of $100.00+ via WhatsApp or email.`,
-          `30-day unopened return window with prepaid return label upon authorization.`,
-        ],
-      },
-      {
-        heading: `Compliance Notes & Ordering Next Steps for ${topic.keyword}`,
-        body: `Before completing your ${productName} purchase, confirm batch records on /lab-test, pick your target unit bracket, and consult a qualified healthcare professional regarding any personal health considerations. Observe all age rules (18+ general catalog, 21+ stimulant items). Need help with a 500+ unit wholesale quote or courier update? Reach our USA desk via /contact, ${facts.brand.contact.email}, or our on-site WhatsApp button.`,
-      },
-    ]
+    },
+    {
+      heading: lens.s5h,
+      body: lens.s5b,
+      bullets: [
+        `Minimum order subtotal: $100.00 across Cryptocurrency (5% off), Chime, Bank Transfer, Zelle, and Gift Card.`,
+        `Whole-cart mix-and-match bulk savings from 6 units (10% off) up to 100+ units (30% off) with Proforma PDF invoicing before checkout.`,
+        `Public batch verification on /lab-test and /batch-results, backed by our Wilmington, Delaware fulfillment desk.`,
+        `30-day unopened return guarantee via ${facts.brand.contact.email} for sealed original packaging.`,
+      ],
+    },
+  ]
 
-    faq = [
-      {
-        question: `How fast does ${productName} ship within the USA and internationally?`,
-        answer: `In-stock orders placed before 2:00 pm EST ship the same business day via USA USPS Priority ($15.00, 2–4 days) or UPS/FedEx Express ($35.00, 1–2 days), plus tracked Canada ($25–$45) and global options ($35–$65).`,
-      },
-      {
-        question: `What are the automatic wholesale prices for ${productName}?`,
-        answer: `Retail is ${priceUsd} per unit, dropping automatically to ${bulk10} at 10+ units (5% off), ${bulk50} at 50+ units (10% off), and ${bulk100} at 100+ units (15% off). Custom 500+ quotes are available on /wholesale.`,
-      },
-      {
-        question: `How do I verify ${productName} laboratory certificates?`,
-        answer: `Visit /lab-test to inspect published ISO/IEC 17025 lab scans before ordering, or enter your physical container's 6-character batch code on /batch-results after delivery.`,
-      },
-      {
-        question: `Which payment methods and return protections apply?`,
-        answer: `Cryptocurrency (BTC, USDT, USDC) takes 5% off all orders and is required under $100.00; Chime, Bank Transfer, Zelle, and Gift Card unlock at $100.00+. Unopened sealed products have a 30-day return window.`,
-      },
-    ]
-  }
+  const faq = [
+    {
+      question: `How does ${topic.keyword} bulk pricing work on ${facts.brand.domain}?`,
+      answer: `Our storefront applies whole-cart mix-and-match tiers automatically: 10% off at 6–11 units, 15% at 12–24, 20% at 25–49, 25% at 50–99, and 30% at 100+ units. No trade login or approval step is required, and savings recalculate live across product pages and the Bulk Order Builder.`,
+    },
+    {
+      question: `Can I verify lab certificates for items like ${fpName} before ordering?`,
+      answer: `Yes. Third-party ISO/IEC 17025 analytical reports covering purity, potency, stability, and microbiological safety are published openly on /lab-test, and delivered items carry a 6-character batch code you can check on /batch-results.`,
+    },
+    {
+      question: `What are the shipping speeds and accepted payment rails for ${topic.keyword}?`,
+      answer: `USPS Priority Tracked ($15.00, 2–4 business days) and UPS/FedEx Express ($35.00, 1–2 business days) ship same day before 2 pm EST. Minimum order is $100.00 via Cryptocurrency (extra 5% off), Chime, Bank Transfer, Zelle, or Gift Card.`,
+    },
+    {
+      question: `How do I request a Proforma PDF invoice or 500+ unit quote?`,
+      answer: `Select your quantities inside the /wholesale Bulk Order Builder and click Download your invoice or Send invoice by email for a 7-day resume link. For 500+ unit allocations, submit the wholesale inquiry form on /wholesale.`,
+    },
+  ]
 
   const allText = [
     primaryTitle,
@@ -1143,8 +1133,8 @@ function buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, i
       url: '/about',
     },
     aiAssistedDisclosure: true,
-    datePublished: today,
-    dateModified: today,
+    datePublished: topic.publishAt || today,
+    dateModified: topic.publishAt || today,
     wordCount,
     readingTimeMinutes,
     images,
@@ -1384,7 +1374,13 @@ async function runGenerateOrPublish(mode) {
   const args = process.argv.slice(3)
   const dryRun = args.includes('--dry-run') || mode === 'generate'
   const countIdx = args.indexOf('--count')
-  const count = countIdx !== -1 ? Math.max(1, Number.parseInt(args[countIdx + 1], 10) || 1) : 1
+  const hasExplicitCount = countIdx !== -1
+  const dueOnly = args.includes('--due') || (mode === 'publish' && !dryRun && !hasExplicitCount)
+  const count = hasExplicitCount
+    ? Math.max(1, Number.parseInt(args[countIdx + 1], 10) || 1)
+    : dueOnly
+      ? Number.POSITIVE_INFINITY
+      : 1
 
   const config = readJson(CONFIG_PATH)
   if (process.env.BLOG_AUTOMATION_ENABLED === 'false' || config.enabled === false) {
@@ -1401,9 +1397,21 @@ async function runGenerateOrPublish(mode) {
   const outboundData = readJson(OUTBOUND_PATH)
   const catalog = readJson(CATALOG_PATH)
 
-  const candidates = queue.topics.filter((t) => t.status === 'scheduled' || t.status === 'queued')
+  const todayInTz = getTodayInTimezone(config.timezone || 'America/New_York')
+  const scheduled = queue.topics
+    .filter((t) => t.status === 'scheduled' || t.status === 'queued')
+    .sort((a, b) => (a.publishAt || '').localeCompare(b.publishAt || ''))
+
+  const candidates = dueOnly
+    ? scheduled.filter((t) => t.publishAt && t.publishAt <= todayInTz)
+    : scheduled
+
   if (candidates.length === 0) {
-    console.log('[blog] No scheduled topics remaining in seo/topic-queue.json.')
+    console.log(
+      dueOnly
+        ? `[blog:publish] No posts due on or before ${todayInTz}.`
+        : '[blog] No scheduled topics remaining in seo/topic-queue.json.',
+    )
     return
   }
 
@@ -1440,9 +1448,22 @@ async function runGenerateOrPublish(mode) {
         }
       }
       if (!draft) {
-        draft = buildGroundedDraft(topic, facts, keywordsData, outboundData, catalog, images)
+        for (let lensOffset = 0; lensOffset < 6; lensOffset += 1) {
+          draft = buildGroundedDraft(
+            topic,
+            facts,
+            keywordsData,
+            outboundData,
+            catalog,
+            images,
+            lensOffset,
+          )
+          gate = evaluateQualityGates(draft, { config, keywordsData, outboundData, existingPosts })
+          if (gate.passed) break
+        }
+      } else {
+        gate = evaluateQualityGates(draft, { config, keywordsData, outboundData, existingPosts })
       }
-      gate = evaluateQualityGates(draft, { config, keywordsData, outboundData, existingPosts })
       if (gate.passed) break
       previousFailures = gate.failures
     }
@@ -1480,7 +1501,7 @@ async function runGenerateOrPublish(mode) {
     writeJson(path.join(BLOG_DIR, `${draft.slug}.json`), draft)
     addReciprocalLinksToOlderPosts(draft)
     topic.status = 'published'
-    topic.publishAt = draft.datePublished
+    topic.publishAt = topic.publishAt || draft.datePublished
     topic.publishedAt = new Date().toISOString()
     topic.url = `/blog/${draft.slug}`
     topic.wordCount = gate.wordCount

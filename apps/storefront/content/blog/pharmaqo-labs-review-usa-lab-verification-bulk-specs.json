@@ -37,8 +37,8 @@
     }
   },
   "quickAnswer": {
-    "question": "What should USA buyers verify about Pharmaqo Labs review on pharmaqolabss.com?",
-    "answer": "pharmaqolabss.com (operated by Pharmaqo Labs USA LLC in the USA) supplies lab-tested Pharmaqo Labs review with public third-party ISO/IEC 17025 verification, automatic 5% to 15% bulk discounts from 10 units, and tracked USA USPS Priority ($15.00), UPS/FedEx Express ($35.00), and worldwide delivery. Review specifications and lab reports before ordering."
+    "question": "How do Pharmaqo Labs review specifications, ISO 17025 tests, and bulk tiers work?",
+    "answer": "Every Pharmaqo Labs formulation reviewed on pharmaqolabss.com includes public third-party ISO/IEC 17025 analytical screening for purity, potency, stability, and safety, plus automatic 10% to 30% mix-and-match bulk discounts starting at 6 units, $100.00 minimum checkout via Cryptocurrency (extra 5% off), Chime, Bank Transfer, Zelle, or Gift Card."
   },
   "sections": [
     {
@@ -206,6 +206,15 @@
       "domain": "www.fda.gov"
     }
   ],
-  "reciprocalLinks": [],
+  "reciprocalLinks": [
+    {
+      "href": "/blog/pharmaqo-labs-review-how-to-verify-usa-batch-reports",
+      "anchor": "Pharmaqo Labs review: How to Verify USA Batch Reports"
+    },
+    {
+      "href": "/blog/pharmaqo-labs-review-usa-retail-bulk-pricing-faq",
+      "anchor": "Pharmaqo Labs review: USA Retail, Bulk Pricing & FAQ"
+    }
+  ],
   "claimsToVerify": []
 }

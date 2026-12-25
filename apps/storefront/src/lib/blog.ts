@@ -78,7 +78,25 @@ const BUNDLED_POSTS: BlogPostRecord[] = Array.isArray(bundledPostsJson)
   ? (bundledPostsJson as unknown as BlogPostRecord[])
   : []
 
-export function getAllBlogPosts(): BlogPostRecord[] {
+export function getTodayInStoreTimezone(tz = 'America/New_York'): string {
+  try {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: tz,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).format(new Date())
+  } catch {
+    return new Date().toISOString().slice(0, 10)
+  }
+}
+
+export function isBlogPostPublishedNow(post: BlogPostRecord, todayIso?: string): boolean {
+  const cutoff = todayIso || getTodayInStoreTimezone()
+  return !post.datePublished || post.datePublished <= cutoff
+}
+
+export function getAllBlogPosts(options?: { includeScheduled?: boolean }): BlogPostRecord[] {
   const bySlug = new Map<string, BlogPostRecord>()
   for (const post of BUNDLED_POSTS) {
     if (post?.slug) bySlug.set(post.slug, post)
@@ -97,22 +115,32 @@ export function getAllBlogPosts(): BlogPostRecord[] {
     }
   }
 
-  return Array.from(bySlug.values()).sort((a, b) =>
-    (b.datePublished || '').localeCompare(a.datePublished || ''),
-  )
+  const todayIso = getTodayInStoreTimezone()
+  return Array.from(bySlug.values())
+    .filter((post) => options?.includeScheduled || isBlogPostPublishedNow(post, todayIso))
+    .sort((a, b) => (b.datePublished || '').localeCompare(a.datePublished || ''))
 }
 
-export function getBlogPostBySlug(slug: string): BlogPostRecord | null {
+export function getBlogPostBySlug(
+  slug: string,
+  options?: { includeScheduled?: boolean },
+): BlogPostRecord | null {
   const safeSlug = slug.replace(/[^a-z0-9-]/gi, '')
   const filePath = path.join(getBlogContentDir(), `${safeSlug}.json`)
+  let found: BlogPostRecord | null = null
   if (fs.existsSync(filePath)) {
     try {
-      return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as BlogPostRecord
+      found = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as BlogPostRecord
     } catch {
       // Fall through to bundled manifest
     }
   }
-  return BUNDLED_POSTS.find((p) => p.slug === safeSlug) || null
+  if (!found) {
+    found = BUNDLED_POSTS.find((p) => p.slug === safeSlug) || null
+  }
+  if (!found) return null
+  if (!options?.includeScheduled && !isBlogPostPublishedNow(found)) return null
+  return found
 }
 
 export function getRelatedBlogPosts(currentSlug: string, limit = 3): BlogPostRecord[] {

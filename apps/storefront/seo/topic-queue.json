@@ -2,7 +2,7 @@
   "version": 1,
   "mode": "provided",
   "keywordsHash": "e52166e0bc3c9ba5",
-  "updatedAt": "2026-12-16T22:07:47.463Z",
+  "updatedAt": "2026-12-25T17:27:43.358Z",
   "topics": [
     {
       "id": "topic_pharmaqo_commercial",
@@ -128,10 +128,14 @@
       ],
       "targetPage": "/lab-test",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-12-16",
       "week": 1,
-      "url": null
+      "url": "/blog/pharmaqo-labs-review-how-to-verify-usa-batch-reports",
+      "publishedAt": "2026-12-25T17:23:44.777Z",
+      "wordCount": 754,
+      "gateResult": "passed",
+      "quarantineReasons": []
     },
     {
       "id": "topic_pharmaqo-labs-review_guide",
@@ -153,10 +157,14 @@
       ],
       "targetPage": "/lab-test",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-12-18",
       "week": 1,
-      "url": null
+      "url": "/blog/pharmaqo-labs-review-usa-retail-bulk-pricing-faq",
+      "gateResult": "passed",
+      "quarantineReasons": [],
+      "publishedAt": "2026-12-25T17:25:59.634Z",
+      "wordCount": 727
     },
     {
       "id": "topic_is-pharmaqo-labs-legit_commercial",
@@ -178,10 +186,14 @@
       ],
       "targetPage": "/batch-results",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-12-21",
       "week": 2,
-      "url": null
+      "url": "/blog/is-pharmaqo-labs-legit-usa-lab-reports-specs",
+      "gateResult": "passed",
+      "quarantineReasons": [],
+      "publishedAt": "2026-12-25T17:25:59.706Z",
+      "wordCount": 771
     },
     {
       "id": "topic_is-pharmaqo-labs-legit_informational",
@@ -203,10 +215,14 @@
       ],
       "targetPage": "/batch-results",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-12-23",
       "week": 2,
-      "url": null
+      "url": "/blog/is-pharmaqo-labs-legit-how-to-verify-batch-reports",
+      "gateResult": "passed",
+      "quarantineReasons": [],
+      "publishedAt": "2026-12-25T17:26:28.158Z",
+      "wordCount": 788
     },
     {
       "id": "topic_is-pharmaqo-labs-legit_guide",
@@ -228,10 +244,14 @@
       ],
       "targetPage": "/batch-results",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-12-25",
       "week": 2,
-      "url": null
+      "url": "/blog/is-pharmaqo-labs-legit-usa-pricing-shipping-faq",
+      "gateResult": "passed",
+      "quarantineReasons": [],
+      "publishedAt": "2026-12-25T17:27:43.350Z",
+      "wordCount": 741
     },
     {
       "id": "topic_pharmaqo-test-c_commercial",

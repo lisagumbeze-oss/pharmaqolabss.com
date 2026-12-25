@@ -1,9 +1,9 @@
 # Pharmaqo Auto Blog — 12-Week Content Calendar
 
-- **Updated:** 2026-12-16T22:07:47.464Z
+- **Updated:** 2026-12-25T17:27:43.366Z
 - **Cadence:** 3 posts/week (Monday, Wednesday, Friday at 09:00 America/New_York)
 - **Automation Enabled:** `true` | **Require Approval:** `false`
-- **Totals:** 48 topics (4 published, 44 scheduled, 0 quarantined)
+- **Totals:** 48 topics (9 published, 39 scheduled, 0 quarantined)
 
 | Week | Publish Date | Status      | Type           | Primary Keyword         | Working Title                                                                                                                       | Target Page                                        |
 | ---: | ------------ | ----------- | -------------- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
@@ -11,11 +11,11 @@
 |   W1 | 2026-12-13   | `published` | how-to-verify  | Pharmaqo                | [How to Verify Pharmaqo Batch Reports & Authenticity in the USA](/blog/how-to-verify-pharmaqo-batch-reports-authenticity-in-the-uk) | `/`                                                |
 |   W1 | 2026-12-15   | `published` | comparison-faq | Pharmaqo                | [Pharmaqo USA Guide: Retail vs Bulk Pricing, Shipping & FAQ](/blog/pharmaqo-usa-guide-retail-vs-bulk-pricing-shipping-faq)          | `/`                                                |
 |   W1 | 2026-12-16   | `published` | buying-guide   | Pharmaqo Labs review    | [Pharmaqo Labs review: USA Lab Verification & Bulk Specs](/blog/pharmaqo-labs-review-usa-lab-verification-bulk-specs)               | `/lab-test`                                        |
-|   W1 | 2026-12-16   | `scheduled` | how-to-verify  | Pharmaqo Labs review    | Pharmaqo Labs review: How to Verify USA Batch Reports                                                                               | `/lab-test`                                        |
-|   W1 | 2026-12-18   | `scheduled` | comparison-faq | Pharmaqo Labs review    | Pharmaqo Labs review: USA Retail, Bulk Pricing & FAQ                                                                                | `/lab-test`                                        |
-|   W2 | 2026-12-21   | `scheduled` | buying-guide   | is Pharmaqo Labs legit  | Is Pharmaqo Labs legit? USA Lab Reports & Specs                                                                                     | `/batch-results`                                   |
-|   W2 | 2026-12-23   | `scheduled` | how-to-verify  | is Pharmaqo Labs legit  | Is Pharmaqo Labs legit? How to Verify Batch Reports                                                                                 | `/batch-results`                                   |
-|   W2 | 2026-12-25   | `scheduled` | comparison-faq | is Pharmaqo Labs legit  | Is Pharmaqo Labs legit? USA Pricing, Shipping & FAQ                                                                                 | `/batch-results`                                   |
+|   W1 | 2026-12-16   | `published` | how-to-verify  | Pharmaqo Labs review    | [Pharmaqo Labs review: How to Verify USA Batch Reports](/blog/pharmaqo-labs-review-how-to-verify-usa-batch-reports)                 | `/lab-test`                                        |
+|   W1 | 2026-12-18   | `published` | comparison-faq | Pharmaqo Labs review    | [Pharmaqo Labs review: USA Retail, Bulk Pricing & FAQ](/blog/pharmaqo-labs-review-usa-retail-bulk-pricing-faq)                      | `/lab-test`                                        |
+|   W2 | 2026-12-21   | `published` | buying-guide   | is Pharmaqo Labs legit  | [Is Pharmaqo Labs legit? USA Lab Reports & Specs](/blog/is-pharmaqo-labs-legit-usa-lab-reports-specs)                               | `/batch-results`                                   |
+|   W2 | 2026-12-23   | `published` | how-to-verify  | is Pharmaqo Labs legit  | [Is Pharmaqo Labs legit? How to Verify Batch Reports](/blog/is-pharmaqo-labs-legit-how-to-verify-batch-reports)                     | `/batch-results`                                   |
+|   W2 | 2026-12-25   | `published` | comparison-faq | is Pharmaqo Labs legit  | [Is Pharmaqo Labs legit? USA Pricing, Shipping & FAQ](/blog/is-pharmaqo-labs-legit-usa-pricing-shipping-faq)                        | `/batch-results`                                   |
 |   W3 | 2026-12-28   | `scheduled` | buying-guide   | Pharmaqo Test C         | Pharmaqo Test C: USA Catalog Specs, Lab Verification & Bulk Pricing                                                                 | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
 |   W3 | 2026-12-30   | `scheduled` | how-to-verify  | Pharmaqo Test C         | How to Verify Pharmaqo Test C Batch Reports & Authenticity in the USA                                                               | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
 |   W3 | 2027-01-01   | `scheduled` | comparison-faq | Pharmaqo Test C         | Pharmaqo Test C USA Guide: Retail vs Bulk Pricing, Shipping & FAQ                                                                   | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
