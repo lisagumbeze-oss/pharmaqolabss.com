@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T11:35:41.518Z",
-  "inputHash": "dbafef81977198e4",
+  "generatedAt": "2026-12-25T16:20:42.452Z",
+  "inputHash": "17b0a23c7c3809c7",
   "stats": {
     "bankTotal": 52,
     "bankReady": 42,
@@ -17,8 +17,8 @@
       "when": 4,
       "is": 2
     },
-    "pagesCovered": 117,
-    "totalRenderedFaqs": 598
+    "pagesCovered": 118,
+    "totalRenderedFaqs": 603
   },
   "pages": {
     "/": {
@@ -443,7 +443,7 @@
           "id": "q-0016",
           "type": "how",
           "question": "How do I choose the right Injectable Steroids product from Pharmaqo?",
-          "answer": "Compare the 52 US-stocked Injectable Steroids formulations in this collection by reviewing each product's listed active ingredients, pack specifications, and independent batch certificates. Always consult a qualified healthcare professional before selecting any compound.",
+          "answer": "Compare the 53 US-stocked Injectable Steroids formulations in this collection by reviewing each product's listed active ingredients, pack specifications, and independent batch certificates. Always consult a qualified healthcare professional before selecting any compound.",
           "answerSource": "catalog.category + facts.labTesting + facts.compliance",
           "links": [
             {
@@ -469,7 +469,7 @@
           "id": "q-0018",
           "type": "how",
           "question": "How much do Injectable Steroids products cost and are bulk discounts available?",
-          "answer": "Injectable Steroids retail prices range from $36.56 to $284.16 per unit across 52 stocked items. Automatic wholesale tiers apply without a trade account: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.",
+          "answer": "Injectable Steroids retail prices range from $36.56 to $284.16 per unit across 53 stocked items. Automatic wholesale tiers apply without a trade account: 5% off at 10+ units, 10% off at 50+ units, and 15% off at 100+ units.",
           "answerSource": "catalog.category + facts.wholesale",
           "links": [
             {
@@ -482,7 +482,7 @@
           "id": "q-0019",
           "type": "what",
           "question": "What Injectable Steroids products are currently stocked in this collection?",
-          "answer": "This Injectable Steroids category currently stocks 52 formulations, including Testosterone-E 300 – Test E, Tri Ester Test 400, Supersus 400, Masteron-E 200, and more. Use the sort and search controls above to filter by price, name, or wholesale eligibility.",
+          "answer": "This Injectable Steroids category currently stocks 53 formulations, including Testosterone-E 300 – Test E, Tri Ester Test 400, Supersus 400, Masteron-E 200, and more. Use the sort and search controls above to filter by price, name, or wholesale eligibility.",
           "answerSource": "catalog.category"
         },
         {
@@ -3638,6 +3638,92 @@
           "type": "how",
           "question": "How much does Tri-Tren cost and how do bulk discounts work?",
           "answer": "Retail pricing for Tri-Tren is $68.08 per unit, dropping to $64.68 at 10+ units, $61.27 at 50+ units, and $57.87 at 100+ units. No trade login is needed—simply adjust quantity on this page or use our Bulk Order Builder for multi-SKU orders.",
+          "answerSource": "catalog.product.price_usd + facts.wholesale.tiers"
+        }
+      ]
+    },
+    "/product/tri-tren-400-pharmaqo-labs": {
+      "path": "/product/tri-tren-400-pharmaqo-labs",
+      "pageType": "product",
+      "heading": "Questions & Answers About Tri-Tren 400",
+      "faqs": [
+        {
+          "id": "q-0002",
+          "type": "where",
+          "question": "Where to buy Tri-Tren 400 in the USA, UK, and Europe?",
+          "answer": "Buy Tri-Tren 400 (Injectable Steroids) online at pharmaqolabss.com, with USA same-business-day dispatch on in-stock orders placed before 2 pm EST. USA parcels ship via USPS Priority Mail Tracked ($15.00, 2–4 business days) or UPS / FedEx Express Priority ($35.00, 1–2 business days), with tracked international delivery available to the UK, Europe, Canada, and worldwide.",
+          "answerSource": "facts.brand + facts.shipping + catalog.product",
+          "links": [
+            {
+              "label": "Full USA & Worldwide Shipping Table",
+              "href": "/shipping"
+            }
+          ]
+        },
+        {
+          "id": "q-0003",
+          "type": "how",
+          "question": "How much does Tri-Tren 400 cost and how do bulk discounts work?",
+          "answer": "Retail pricing for Tri-Tren 400 is $78.08 per unit, dropping to $74.18 at 10+ units, $70.27 at 50+ units, and $66.37 at 100+ units. No trade login is needed—simply adjust quantity on this page or use our Bulk Order Builder for multi-SKU orders.",
+          "answerSource": "catalog.product.price_usd + facts.wholesale.tiers",
+          "links": [
+            {
+              "label": "Wholesale Bulk Order Builder",
+              "href": "/wholesale"
+            }
+          ]
+        },
+        {
+          "id": "q-0005",
+          "type": "what",
+          "question": "What are the verified specifications and active ingredients of Tri-Tren 400?",
+          "answer": "Catalog specifications listed for Tri-Tren 400 (Injectable Steroids) include listed strength/dosage: 400 mg/mL (4,000 mg / 10 mL Multiple Dose Vial). All specification details are provided for reference only—consult a qualified healthcare professional before use.",
+          "answerSource": "catalog.product.specs",
+          "links": [
+            {
+              "label": "View Lab Testing Protocols",
+              "href": "/lab-test"
+            }
+          ]
+        },
+        {
+          "id": "q-0013",
+          "type": "what",
+          "question": "What is the listed administration or dosage information for Tri-Tren 400?",
+          "answer": "Catalog reference details for Tri-Tren 400 list administration: Intramuscular use only; listed specification: 400 mg/mL (4,000 mg / 10 mL Multiple Dose Vial). This summary is strictly informational and is not medical advice—always consult a qualified healthcare professional before starting any regimen.",
+          "answerSource": "catalog.product.specs.Dosage+Administration"
+        },
+        {
+          "id": "q-0001",
+          "type": "how",
+          "question": "How do I order Tri-Tren 400 online in the USA?",
+          "answer": "You can order Tri-Tren 400 directly online from pharmaqolabss.com at $78.08 per unit with tracked USA domestic, UK, European, and worldwide delivery. Select your quantity, add to basket, and complete checkout using Cryptocurrency (BTC, USDT, or USDC for an automatic 5% discount, bringing a single unit to $74.18), or Chime, Bank Transfer, Zelle, or Gift Card ($100.00 minimum order).",
+          "answerSource": "facts.shipping + facts.payments + catalog.product",
+          "links": [
+            {
+              "label": "Shipping & Delivery Rates",
+              "href": "/shipping"
+            },
+            {
+              "label": "All Injectable Steroids",
+              "href": "/category/injectable-steroids"
+            }
+          ]
+        }
+      ],
+      "descriptionQa": [
+        {
+          "id": "q-0005",
+          "type": "what",
+          "question": "What are the verified specifications and active ingredients of Tri-Tren 400?",
+          "answer": "Catalog specifications listed for Tri-Tren 400 (Injectable Steroids) include listed strength/dosage: 400 mg/mL (4,000 mg / 10 mL Multiple Dose Vial). All specification details are provided for reference only—consult a qualified healthcare professional before use.",
+          "answerSource": "catalog.product.specs"
+        },
+        {
+          "id": "q-0003",
+          "type": "how",
+          "question": "How much does Tri-Tren 400 cost and how do bulk discounts work?",
+          "answer": "Retail pricing for Tri-Tren 400 is $78.08 per unit, dropping to $74.18 at 10+ units, $70.27 at 50+ units, and $66.37 at 100+ units. No trade login is needed—simply adjust quantity on this page or use our Bulk Order Builder for multi-SKU orders.",
           "answerSource": "catalog.product.price_usd + facts.wholesale.tiers"
         }
       ]

@@ -2,7 +2,7 @@
   "meta": {
     "source": "https://supremesteroids.co.uk/product-brand/pharmaqo-labs",
     "brand": "Pharmaqo Labs",
-    "total_products": 101,
+    "total_products": 102,
     "scraped_at": "2026-12-13T17:08:16.358Z",
     "categories": [
       {
@@ -13,7 +13,7 @@
       {
         "name": "Injectable Steroids",
         "slug": "injectable-steroids",
-        "count": 52
+        "count": 53
       },
       {
         "name": "Oral Steroids",
@@ -1398,6 +1398,51 @@
       "price_usd": 6808,
       "original_price_usd": 7607,
       "priceAdjustmentId": "adj-2026-12-21T11-33-01-901Z"
+    },
+    {
+      "slug": "tri-tren-400-pharmaqo-labs",
+      "url": "https://pharmaqolabss.com/product/tri-tren-400-pharmaqo-labs",
+      "title": "Tri-Tren 400 – Pharmaqo Labs",
+      "price_gbp": 7808,
+      "price_usd": 7808,
+      "price_raw": "$78.08",
+      "thumbnail": "/images/products/tri-tren-400-pharmaqo-labs.jpg",
+      "images": ["/images/products/tri-tren-400-pharmaqo-labs.jpg"],
+      "source_id": "976-400",
+      "category_breadcrumb": ["Injectable Steroids"],
+      "short_description": "Tri-Ester Trenbolone Blend — 400 mg/mL (4,000 mg / 10 mL Multiple Dose Vial)",
+      "description_html": "<div class=\"product-title\">Tri-Tren 400 Mg/ Ml</div>\n<div class=\"product-add-form\">\n<div class=\"availability\">\n<p>10 mL Multiple Dose Vial — 4,000 mg/10 mL (400 mg/mL) Injectable Solution</p>\n</div>\n</div>\n<div class=\"short_description_block\">\n<table id=\"product-detail-table\">\n<tbody>\n<tr>\n<th colspan=\"2\">API (400 mg/mL):</th>\n</tr>\n<tr>\n<td>Trenbolone Acetate</td>\n<td>50 Mg/ml</td>\n</tr>\n<tr>\n<td>Trenbolone Enanthate</td>\n<td>300 Mg/ml</td>\n</tr>\n<tr>\n<td>Trenbolone Hexyhydrobenzylcarbonate</td>\n<td>50 Mg/ml</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>&nbsp;</p>",
+      "specs": [
+        {
+          "key": "Concentration",
+          "value": "400 mg/mL (4,000 mg / 10 mL Multiple Dose Vial)"
+        },
+        {
+          "key": "Trenbolone Acetate",
+          "value": "50 Mg/ml"
+        },
+        {
+          "key": "Trenbolone Enanthate",
+          "value": "300 Mg/ml"
+        },
+        {
+          "key": "Trenbolone Hexyhydrobenzylcarbonate",
+          "value": "50 Mg/ml"
+        },
+        {
+          "key": "Administration",
+          "value": "Intramuscular use only"
+        }
+      ],
+      "related_product_slugs": [
+        "tri-tren-pharmaqo-labs",
+        "testosterone-e-300-test-e-pharmaqo-labs",
+        "tri-ester-test-400-pharmaqo-labs",
+        "supersus-400-pharmaqo-labs",
+        "masteron-e-200-pharmaqo-labs",
+        "trenabolone-ace-pharmaqo-labs"
+      ],
+      "scraped_at": "2026-12-25T16:20:00.000Z"
     },
     {
       "slug": "proviron-pharmaqo-labs-50tab-25mg",
