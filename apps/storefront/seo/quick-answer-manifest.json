@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "inputHash": "562aa5c806a5abbf",
+  "inputHash": "65ae81156c619cfe",
   "updatedAt": "2026-12-14",
   "summary": {
-    "totalUrls": 140,
-    "done": 133,
+    "totalUrls": 141,
+    "done": 134,
     "excluded": 7,
     "coveragePercent": 100
   },
@@ -2114,6 +2114,20 @@
       },
       "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
+      "schemaOk": true,
+      "lastGenerated": "2026-12-14"
+    },
+    "/blog/pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing": {
+      "url": "/blog/pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing",
+      "templateType": "blog-post",
+      "status": "done",
+      "exclusionReason": null,
+      "id": "qa-blog-pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing",
+      "question": "How do Pharmaqo Test C specifications, lab reports, and bulk tiers work on pharmaqolabss.com?",
+      "answer": "pharmaqolabss.com (Pharmaqo Labs USA LLC) stocks 102 formulations including Methyltrienolone 1mg ($53.41) and Bulking Stack Injectable & Tablets ($271.60) with open ISO/IEC 17025 lab certificates on /lab-test, automatic 10% to 30% mix-and-match bulk pricing from 6 units, and tracked USA USPS Priority ($15.00) or UPS/FedEx Express ($35.00) delivery.",
+      "link": null,
+      "wordCount": 48,
+      "source": "content/blog/pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing.json",
       "schemaOk": true,
       "lastGenerated": "2026-12-14"
     },

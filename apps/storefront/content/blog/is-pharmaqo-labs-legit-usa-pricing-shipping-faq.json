@@ -187,6 +187,11 @@
       "domain": "www.fda.gov"
     }
   ],
-  "reciprocalLinks": [],
+  "reciprocalLinks": [
+    {
+      "href": "/blog/pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing",
+      "anchor": "Pharmaqo Test C: USA Catalog Specs, Lab Verification & Bulk Pricing"
+    }
+  ],
   "claimsToVerify": []
 }

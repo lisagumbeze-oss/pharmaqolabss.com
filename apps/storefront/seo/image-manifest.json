@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:27:43.300Z",
+  "updatedAt": "2026-12-28T23:43:02.349Z",
   "images": [
     {
       "slug": "pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing",
@@ -550,6 +550,16 @@
       "generator": "branded-svg-fallback",
       "aiGenerated": false,
       "date": "2026-12-25"
+    },
+    {
+      "slug": "pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing",
+      "src": "/images/blog/pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing-featured.svg",
+      "width": 1200,
+      "height": 630,
+      "alt": "Editorial laboratory visual for Pharmaqo Test C: USA Catalog Specs, Lab Verification & Bulk Pricing",
+      "generator": "branded-svg-fallback",
+      "aiGenerated": false,
+      "date": "2026-12-28"
     }
   ]
 }
