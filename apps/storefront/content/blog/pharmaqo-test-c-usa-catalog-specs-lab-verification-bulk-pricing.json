@@ -191,6 +191,11 @@
       "domain": "www.fda.gov"
     }
   ],
-  "reciprocalLinks": [],
+  "reciprocalLinks": [
+    {
+      "href": "/blog/how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa",
+      "anchor": "Pharmaqo Test C: USA Verification, Bulk Tiers & Shipping"
+    }
+  ],
   "claimsToVerify": []
 }

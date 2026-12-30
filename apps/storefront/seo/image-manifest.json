@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:43:02.349Z",
+  "updatedAt": "2026-12-30T20:38:19.678Z",
   "images": [
     {
       "slug": "pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing",
@@ -560,6 +560,16 @@
       "generator": "branded-svg-fallback",
       "aiGenerated": false,
       "date": "2026-12-28"
+    },
+    {
+      "slug": "how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa",
+      "src": "/images/blog/how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa-featured.svg",
+      "width": 1200,
+      "height": 630,
+      "alt": "Editorial laboratory visual for How to Verify Pharmaqo Test C Batch Reports & Authenticity in the USA",
+      "generator": "branded-svg-fallback",
+      "aiGenerated": false,
+      "date": "2026-12-30"
     }
   ]
 }

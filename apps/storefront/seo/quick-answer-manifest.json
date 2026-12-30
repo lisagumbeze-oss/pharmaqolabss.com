@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "inputHash": "65ae81156c619cfe",
+  "inputHash": "e222b59c97769ac3",
   "updatedAt": "2026-12-14",
   "summary": {
-    "totalUrls": 141,
-    "done": 134,
+    "totalUrls": 142,
+    "done": 135,
     "excluded": 7,
     "coveragePercent": 100
   },
@@ -2114,6 +2114,20 @@
       },
       "wordCount": 50,
       "source": "catalog.product + seo/facts.json",
+      "schemaOk": true,
+      "lastGenerated": "2026-12-14"
+    },
+    "/blog/how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa": {
+      "url": "/blog/how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa",
+      "templateType": "blog-post",
+      "status": "done",
+      "exclusionReason": null,
+      "id": "qa-blog-how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa",
+      "question": "How can USA buyers verify Pharmaqo Test C batch codes and ISO 17025 lab reports?",
+      "answer": "Verify Pharmaqo Test C listings such as XXX Tabs ($60.69) and Trenbolone E 200mg – PharmaQo Labs [Amps] ($72.41) on pharmaqolabss.com using public ISO/IEC 17025 reports on /lab-test and the 6-character batch code lookup on /batch-results, backed by sealed packaging and tracked USPS Priority ($15.00) or UPS/FedEx Express ($35.00) dispatch.",
+      "link": null,
+      "wordCount": 50,
+      "source": "content/blog/how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa.json",
       "schemaOk": true,
       "lastGenerated": "2026-12-14"
     },
