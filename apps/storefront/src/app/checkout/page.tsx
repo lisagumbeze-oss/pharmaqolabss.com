@@ -231,18 +231,28 @@ export default function CheckoutPage() {
               {getPaymentMethodInstruction(confirmedOrder.paymentMethod, confirmedOrder.reference)}
             </p>
             {wholesaleConfig.whatsappNumber && (
-              <a
-                href={`https://wa.me/${wholesaleConfig.whatsappNumber}?text=${encodeURIComponent(
-                  `Hello Pharmaqo, I just placed order ${confirmedOrder.reference} via ${getPaymentMethodLabel(
-                    confirmedOrder.paymentMethod,
-                  )} (${formatWholesalePrice(confirmedOrder.totalMinor, wholesaleConfig)}). Please share payment details.`,
-                )}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-md bg-[#0E1116] text-[#F6F5F1] font-display font-bold text-xs uppercase tracking-wider hover:bg-black transition-colors"
-              >
-                Contact on WhatsApp →
-              </a>
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <a
+                  href={`https://wa.me/${wholesaleConfig.whatsappNumber}?text=${encodeURIComponent(
+                    `Hello Pharmaqo, I just placed order ${confirmedOrder.reference} via ${getPaymentMethodLabel(
+                      confirmedOrder.paymentMethod,
+                    )} (${formatWholesalePrice(confirmedOrder.totalMinor, wholesaleConfig)}). Please share payment details.`,
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-md bg-[#0E1116] text-[#F6F5F1] font-display font-bold text-xs uppercase tracking-wider hover:bg-black transition-colors"
+                >
+                  Contact on WhatsApp →
+                </a>
+                {confirmedOrder.paymentMethod === 'crypto' && (
+                  <Link
+                    href="/how-to-pay-with-crypto"
+                    className="font-semibold text-[#5D0261] underline hover:text-[#47014A]"
+                  >
+                    How to pay with crypto →
+                  </Link>
+                )}
+              </div>
             )}
           </div>
         </div>
@@ -568,7 +578,14 @@ export default function CheckoutPage() {
                                 Save <strong className="text-[#5D0261]">5%</strong> ( −
                                 {formatWholesalePrice(Math.round(subtotal * 0.05), wholesaleConfig)}
                                 ) when you pay with Cryptocurrency (BTC, USDT, USDC). Wallet details
-                                will be shared via WhatsApp or email after placing your order.
+                                will be shared via WhatsApp or email after placing your order.{' '}
+                                <Link
+                                  href="/how-to-pay-with-crypto"
+                                  onClick={(e) => e.stopPropagation()}
+                                  className="font-semibold text-[#5D0261] underline hover:text-[#47014A]"
+                                >
+                                  How to pay with crypto →
+                                </Link>
                               </>
                             ) : (
                               opt.checkoutDescription

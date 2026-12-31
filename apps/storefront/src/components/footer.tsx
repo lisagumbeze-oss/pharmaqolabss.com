@@ -93,6 +93,12 @@ export default function Footer() {
             <Link href="/shipping" className="hover:text-accent-on-dark transition-colors">
               30-Day Returns
             </Link>
+            <Link
+              href="/how-to-pay-with-crypto"
+              className="hover:text-accent-on-dark transition-colors"
+            >
+              How to Pay with Crypto
+            </Link>
             <Link href="/contact" className="hover:text-accent-on-dark transition-colors">
               Contact Team
             </Link>

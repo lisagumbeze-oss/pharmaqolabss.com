@@ -187,6 +187,12 @@ export default function Header() {
             <Link href="/shipping" className={navLinkClass(pathname === '/shipping')}>
               Shipping
             </Link>
+            <Link
+              href="/how-to-pay-with-crypto"
+              className={navLinkClass(pathname === '/how-to-pay-with-crypto')}
+            >
+              Pay with Crypto
+            </Link>
             <Link href="/about" className={navLinkClass(pathname === '/about')}>
               About
             </Link>
@@ -339,6 +345,13 @@ export default function Header() {
               onClick={() => setMobileOpen(false)}
             >
               Shipping &amp; Delivery
+            </Link>
+            <Link
+              href="/how-to-pay-with-crypto"
+              className="min-h-[42px] flex items-center"
+              onClick={() => setMobileOpen(false)}
+            >
+              How to Pay with Crypto (5% Off)
             </Link>
             <Link
               href="/about"
