@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import type { Category, Product } from '@/lib/data'
 import ProductCard from './product-card'
+import ContactChannelButtons from '@/components/contact-channel-buttons'
 import { useCart } from '@/context/cart-context'
 import { isWholesaleProduct } from '@/lib/wholesale'
 import { trackWholesaleEvent } from '@/lib/analytics'
@@ -293,13 +294,25 @@ export default function ShopCatalogClient({
 
       {/* Product Grid */}
       {filteredProducts.length === 0 ? (
-        <div className="mt-10 bg-white border border-[#E3E1DA] rounded-xl p-10 text-center">
+        <div className="mt-10 bg-white border border-[#E3E1DA] rounded-xl p-10 text-center flex flex-col items-center gap-3">
           <p className="font-display text-xl font-bold uppercase text-[#0E1116]">
             No matching products found
           </p>
-          <p className="mt-1 text-xs text-[#5B6470]">
-            Try clearing your search filter or disabling the bulk-only filter.
+          <p className="text-xs text-[#5B6470]">
+            Try clearing your search filter, disabling the bulk-only filter, or ask our team
+            directly.
           </p>
+          <ContactChannelButtons
+            variant="buttons"
+            location="empty_search"
+            pageType="search"
+            linkParams={{
+              context: 'general',
+              path: activeCategorySlug ? `/category/${activeCategorySlug}` : '/shop',
+              pageTitle: search ? `Product search: ${search}` : 'Product Catalog',
+            }}
+            className="pt-2 justify-center"
+          />
         </div>
       ) : (
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">

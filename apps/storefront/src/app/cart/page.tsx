@@ -9,6 +9,7 @@ import { formatWholesalePrice } from '@/lib/wholesale'
 import { MIN_ORDER_SUBTOTAL_MINOR } from '@/lib/payment-methods'
 import { getProductByHandle, products } from '@/lib/data'
 import WholesaleInvoiceActions from '@/components/wholesale-invoice-actions'
+import ContactChannelButtons from '@/components/contact-channel-buttons'
 
 export default function CartPage() {
   const {
@@ -363,6 +364,21 @@ export default function CartPage() {
                   Add Items ($100.00 Min) →
                 </Link>
               )}
+
+              <ContactChannelButtons
+                variant="product"
+                location="cart"
+                pageType="cart"
+                caption="Need help with your order?"
+                linkParams={{
+                  context: 'cart',
+                  items: items.slice(0, 10).map((it) => ({
+                    productId: it.id,
+                    quantity: it.quantity,
+                    variant: it.variant,
+                  })),
+                }}
+              />
             </div>
           </div>
         )}

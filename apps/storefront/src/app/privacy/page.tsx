@@ -83,6 +83,14 @@ export default function PrivacyPage() {
             order.
           </p>
 
+          <h2 className="font-display font-bold text-lg uppercase text-[#0E1116]">
+            Messaging Channels (WhatsApp &amp; Telegram)
+          </h2>
+          <p>
+            If you contact us through WhatsApp or Telegram, your account name and number are visible
+            to us and handled under those services&apos; terms.
+          </p>
+
           <h2 className="font-display font-bold text-lg uppercase text-[#0E1116]">Cookie Policy</h2>
           <p>
             We only load non-essential analytical cookies after you have provided explicit opt-in

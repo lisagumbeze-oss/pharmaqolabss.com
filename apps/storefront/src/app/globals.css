@@ -105,10 +105,29 @@
   }
 
   body {
+    position: relative;
     font-family: var(--font-sans);
     background-color: var(--color-paper);
     color: var(--color-ink);
     line-height: 1.6;
+  }
+
+  :root {
+    --floating-bottom-offset: 5rem;
+    --floating-side-offset: 12px;
+  }
+
+  @media (min-width: 640px) {
+    :root {
+      --floating-side-offset: 16px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      --floating-bottom-offset: 1.5rem;
+      --floating-side-offset: 16px;
+    }
   }
 
   h1,

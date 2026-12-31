@@ -4,6 +4,7 @@ import React, { useState } from 'react'
 import Link from 'next/link'
 import { brand } from '@/lib/brand'
 import FaqSection from '@/components/faq-section'
+import ContactChannelButtons from '@/components/contact-channel-buttons'
 
 interface ContactSubmissionResult {
   reference: string
@@ -75,11 +76,18 @@ export default function ContactPage() {
 
         <div>
           <span className="text-xs font-bold uppercase tracking-widest text-accent">
-            USA Support (WhatsApp Only)
+            USA Support (WhatsApp &amp; Telegram)
           </span>
           <h1 className="font-display font-bold text-4xl sm:text-6xl uppercase tracking-[0.02em] text-[#0E1116] mt-1">
             Contact Support
           </h1>
+          <ContactChannelButtons
+            variant="buttons"
+            location="contact_page"
+            pageType="contact"
+            linkParams={{ context: 'general', path: '/contact', pageTitle: 'Contact Support' }}
+            className="mt-4"
+          />
         </div>
 
         <div className="bg-white border border-[#E3E1DA] rounded-2xl p-7 sm:p-10 shadow-sm">
@@ -221,15 +229,13 @@ export default function ContactPage() {
               </a>
             </div>
             <div>
-              <span className="font-bold text-ink block">WhatsApp Only</span>
-              <a
-                href={`https://wa.me/${brand.support.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-accent underline"
-              >
-                Chat on WhatsApp →
-              </a>
+              <span className="font-bold text-ink block mb-1.5">Direct Chat</span>
+              <ContactChannelButtons
+                variant="buttons"
+                location="contact_page"
+                pageType="contact"
+                linkParams={{ context: 'general', path: '/contact', pageTitle: 'Contact Support' }}
+              />
             </div>
             <div>
               <span className="font-bold text-ink block">Registered Office</span>

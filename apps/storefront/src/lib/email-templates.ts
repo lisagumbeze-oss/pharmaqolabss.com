@@ -53,10 +53,14 @@ function formatUsDateTime(isoString: string): string {
   }
 }
 
-function getWhatsAppHref(whatsappNumber: string | undefined, prefillText: string): string | null {
-  const digits = (whatsappNumber || brand.support.whatsapp).replace(/[^\d]/g, '')
-  if (!digits) return null
-  return `https://wa.me/${digits}?text=${encodeURIComponent(prefillText)}`
+function getWhatsAppHref(_whatsappNumber: string | undefined, _prefillText: string): string | null {
+  const siteUrl = getPublicSiteUrl()
+  return `${siteUrl}/contact/whatsapp?ctx=general&loc=email`
+}
+
+function getTelegramHref(): string {
+  const siteUrl = getPublicSiteUrl()
+  return `${siteUrl}/contact/telegram?ctx=general&loc=email`
 }
 
 interface LayoutOptions {
@@ -160,7 +164,9 @@ function renderEmailLayout(options: LayoutOptions): string {
                         <td align="right" valign="middle" style="font-size:12px;line-height:1.6;">
                           <a href="mailto:${escapeHtml(brand.support.email)}" style="color:#D98CE6;text-decoration:none;font-weight:600;">${escapeHtml(brand.support.email)}</a>
                           <br />
-                          <a href="https://wa.me/${escapeHtml(brand.support.whatsapp)}" target="_blank" style="color:#C9CDD2;text-decoration:underline;">Chat on WhatsApp →</a>
+                          <a href="${escapeHtml(siteUrl)}/contact/whatsapp?ctx=general&amp;loc=email" target="_blank" style="color:#C9CDD2;text-decoration:underline;">WhatsApp</a>
+                          &nbsp;·&nbsp;
+                          <a href="${escapeHtml(siteUrl)}/contact/telegram?ctx=general&amp;loc=email" target="_blank" style="color:#C9CDD2;text-decoration:underline;">Telegram</a>
                         </td>
                       </tr>
                     </table>
@@ -631,7 +637,7 @@ export function buildOrderStatusCustomerEmail(
     `Order Total: ${totalFormatted}`,
     formatOrderLinesText(order, config),
     ``,
-    `Support: ${brand.support.email} | WhatsApp: https://wa.me/${brand.support.whatsapp}`,
+    `Support: ${brand.support.email} | WhatsApp: ${getPublicSiteUrl()}/contact/whatsapp?ctx=general&loc=email | Telegram: ${getTelegramHref()}`,
   ].join('\n')
 
   return {

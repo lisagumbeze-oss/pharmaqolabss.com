@@ -16,6 +16,8 @@ import {
   type PaymentMethod,
 } from '@/lib/payment-methods'
 import type { WholesaleOrderRecord } from '@/lib/wholesale-server'
+import ContactChannelButtons from '@/components/contact-channel-buttons'
+import { publishContactContext } from '@/lib/contact-channels'
 
 export default function CheckoutPage() {
   const {
@@ -43,6 +45,7 @@ export default function CheckoutPage() {
   const [submitting, setSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
   const [confirmedOrder, setConfirmedOrder] = useState<WholesaleOrderRecord | null>(null)
+  const [contactOrderToken, setContactOrderToken] = useState<string | null>(null)
   const [customerEmailSent, setCustomerEmailSent] = useState(false)
 
   useEffect(() => {
@@ -50,6 +53,17 @@ export default function CheckoutPage() {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior })
     }
   }, [confirmedOrder])
+
+  useEffect(() => {
+    if (confirmedOrder && contactOrderToken) {
+      publishContactContext({
+        context: 'order',
+        orderToken: contactOrderToken,
+      })
+      return () => publishContactContext(null)
+    }
+    return undefined
+  }, [confirmedOrder, contactOrderToken])
 
   const meetsMinimumOrder = subtotal >= MIN_ORDER_SUBTOTAL_MINOR
   const minOrderShortfall = Math.max(0, MIN_ORDER_SUBTOTAL_MINOR - subtotal)
@@ -102,12 +116,14 @@ export default function CheckoutPage() {
       const data = (await res.json()) as {
         error?: string
         order?: WholesaleOrderRecord
+        contactOrderToken?: string
         notified?: { customer?: { sent?: boolean } }
       }
       if (!res.ok || !data.order) {
         setSubmitError(data.error || 'Unable to validate and place order.')
       } else {
         setConfirmedOrder(data.order)
+        setContactOrderToken(data.contactOrderToken || null)
         setCustomerEmailSent(Boolean(data.notified?.customer?.sent))
         clearCart()
       }
@@ -230,30 +246,26 @@ export default function CheckoutPage() {
             <p className="leading-relaxed">
               {getPaymentMethodInstruction(confirmedOrder.paymentMethod, confirmedOrder.reference)}
             </p>
-            {wholesaleConfig.whatsappNumber && (
-              <div className="flex flex-wrap items-center gap-3 pt-1">
-                <a
-                  href={`https://wa.me/${wholesaleConfig.whatsappNumber}?text=${encodeURIComponent(
-                    `Hello Pharmaqo, I just placed order ${confirmedOrder.reference} via ${getPaymentMethodLabel(
-                      confirmedOrder.paymentMethod,
-                    )} (${formatWholesalePrice(confirmedOrder.totalMinor, wholesaleConfig)}). Please share payment details.`,
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-md bg-[#0E1116] text-[#F6F5F1] font-display font-bold text-xs uppercase tracking-wider hover:bg-black transition-colors"
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <ContactChannelButtons
+                variant="buttons"
+                location="order"
+                pageType="order_confirmation"
+                linkParams={
+                  contactOrderToken
+                    ? { context: 'order', orderToken: contactOrderToken }
+                    : { context: 'general', path: '/checkout', pageTitle: 'Order Support' }
+                }
+              />
+              {confirmedOrder.paymentMethod === 'crypto' && (
+                <Link
+                  href="/how-to-pay-with-crypto"
+                  className="font-semibold text-[#5D0261] underline hover:text-[#47014A]"
                 >
-                  Contact on WhatsApp →
-                </a>
-                {confirmedOrder.paymentMethod === 'crypto' && (
-                  <Link
-                    href="/how-to-pay-with-crypto"
-                    className="font-semibold text-[#5D0261] underline hover:text-[#47014A]"
-                  >
-                    How to pay with crypto →
-                  </Link>
-                )}
-              </div>
-            )}
+                  How to pay with crypto →
+                </Link>
+              )}
+            </div>
           </div>
         </div>
 

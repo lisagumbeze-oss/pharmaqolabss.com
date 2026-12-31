@@ -1,0 +1,33 @@
+{
+  "enabled": true,
+  "linkMode": "server",
+  "whatsapp": { "enabled": true },
+  "telegram": { "enabled": true },
+  "dock": { "side": "left", "backToTop": true, "showAfterScrollPx": 300 },
+  "iconStyle": "brand",
+  "showPriceInMessage": true,
+  "messageTemplates": {
+    "product": {
+      "greeting": "Hello {brand}, I'm interested in this product:",
+      "closing": "Is it available?"
+    },
+    "cart": {
+      "greeting": "Hello {brand}, I need help with my basket:"
+    },
+    "wholesale": {
+      "greeting": "Hello {brand}, I'd like a wholesale quote for:",
+      "empty": "Hello {brand}, I'd like to ask about wholesale bulk pricing for {category}."
+    },
+    "order": {
+      "greeting": "Hello {brand}, I have a question about my order #{orderNumber}."
+    },
+    "crypto": {
+      "greeting": "Hello {brand}, I'm ready to send my completed crypto payment screenshot or need help paying with crypto on {domain}."
+    },
+    "general": {
+      "greeting": "Hello {brand}, I have a question about {pageTitle} ({pageUrl})."
+    }
+  },
+  "excludePages": ["/admin"],
+  "telegramClipboardFallback": false
+}

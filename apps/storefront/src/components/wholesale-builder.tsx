@@ -19,6 +19,8 @@ import {
 import { trackWholesaleEvent } from '@/lib/analytics'
 import { TubGraphic } from '@pharmaqo/ui'
 import WholesaleInvoiceActions from './wholesale-invoice-actions'
+import ContactChannelButtons from './contact-channel-buttons'
+import { publishContactContext } from '@/lib/contact-channels'
 
 export default function BulkOrderBuilder() {
   const router = useRouter()
@@ -257,6 +259,23 @@ export default function BulkOrderBuilder() {
     }
     router.push('/checkout')
   }
+
+  useEffect(() => {
+    const selectedCategoryLabel =
+      activeCategory === 'all'
+        ? undefined
+        : categories.find((c) => c.slug === activeCategory)?.name || activeCategory
+    publishContactContext({
+      context: 'wholesale',
+      items: summary.selectedLines.slice(0, 10).map((line) => ({
+        productId: line.product.handle || line.product.id,
+        quantity: line.quantity,
+        variant: line.variant,
+      })),
+      category: selectedCategoryLabel,
+    })
+    return () => publishContactContext(null)
+  }, [summary.selectedLines, activeCategory])
 
   return (
     <div id="bulk-order-builder" className="scroll-mt-24 flex flex-col gap-6">
@@ -792,6 +811,26 @@ export default function BulkOrderBuilder() {
               ✓ {addedFeedback}
             </p>
           )}
+
+          <ContactChannelButtons
+            variant="product"
+            location="wholesale"
+            category={activeCategory === 'all' ? 'wholesale' : activeCategory}
+            pageType="wholesale"
+            caption="Need a bulk quote?"
+            linkParams={{
+              context: 'wholesale',
+              items: summary.selectedLines.slice(0, 10).map((line) => ({
+                productId: line.product.handle || line.product.id,
+                quantity: line.quantity,
+                variant: line.variant,
+              })),
+              category:
+                activeCategory === 'all'
+                  ? 'wholesale catalog'
+                  : categories.find((c) => c.slug === activeCategory)?.name || activeCategory,
+            }}
+          />
 
           <p className="text-[11px] text-[#5B6470] leading-relaxed">
             Invoices include only your selected products with sizes, specifications &amp; tier

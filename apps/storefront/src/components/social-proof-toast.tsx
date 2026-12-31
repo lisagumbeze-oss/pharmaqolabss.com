@@ -194,7 +194,7 @@ export default function SocialProofToast() {
       onBlur={() => {
         pausedRef.current = false
       }}
-      className="fixed bottom-[calc(8.75rem+env(safe-area-inset-bottom))] left-4 right-4 sm:right-auto sm:w-[328px] md:bottom-20 md:left-6 z-30 rounded-xl border border-[#E3E1DA] bg-white/95 backdrop-blur-sm shadow-lg animate-fade-in-up"
+      className="fixed bottom-[calc(15.5rem+env(safe-area-inset-bottom))] left-4 right-4 sm:right-auto sm:w-[328px] md:bottom-6 md:left-[84px] z-30 rounded-xl border border-[#E3E1DA] bg-white/95 backdrop-blur-sm shadow-lg animate-fade-in-up"
     >
       <div className="flex items-start gap-2 p-2.5">
         <Link

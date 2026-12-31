@@ -8,6 +8,7 @@ import { brand } from '@/lib/brand'
 import { useCart } from '@/context/cart-context'
 import { trackPromoEvent, trackWholesaleEvent } from '@/lib/analytics'
 import { getActiveSeasonalPromo } from '@/lib/promo'
+import { publishOverlayState } from '@/lib/contact-channels'
 
 const ANNOUNCEMENT_DISMISSED_KEY = 'pharmaqo_wholesale_announcement_dismissed_v1'
 
@@ -26,6 +27,11 @@ export default function Header() {
       // Ignore storage access errors
     }
   }, [])
+
+  useEffect(() => {
+    publishOverlayState('mobile-nav', mobileOpen)
+    return () => publishOverlayState('mobile-nav', false)
+  }, [mobileOpen])
 
   const handleDismissBanner = () => {
     setBannerDismissed(true)

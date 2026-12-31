@@ -9,7 +9,9 @@ const NO_STORE_HEADERS = { 'Cache-Control': 'no-store, no-cache, must-revalidate
 export async function GET() {
   try {
     const settings = await getWholesaleSettingsServer()
-    return NextResponse.json({ settings }, { headers: NO_STORE_HEADERS })
+    // Never expose raw WhatsApp number in public client API responses
+    const publicSettings = { ...settings, whatsappNumber: '' }
+    return NextResponse.json({ settings: publicSettings }, { headers: NO_STORE_HEADERS })
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : 'Failed to load wholesale settings'
     return NextResponse.json({ error: message }, { status: 500, headers: NO_STORE_HEADERS })

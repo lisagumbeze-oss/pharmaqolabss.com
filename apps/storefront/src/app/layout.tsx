@@ -7,7 +7,8 @@ import { buildOrganizationAndWebsiteGraph } from '@/lib/seo'
 import Header from '@/components/header'
 import Footer from '@/components/footer'
 import MobileBottomNav from '@/components/mobile-bottom-nav'
-import BackToTop from '@/components/back-to-top'
+import ContactIconSprite from '@/components/contact-icon-sprite'
+import FloatingContactDock from '@/components/floating-contact-dock'
 import ScrollToTopOnLoad from '@/components/scroll-to-top'
 import MotionProvider from '@/components/motion-provider'
 import SocialProofToast from '@/components/social-proof-toast'
@@ -91,13 +92,22 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </Script>
         <MotionProvider />
         <JsonLd data={siteGraph} />
+        <ContactIconSprite />
+        <div id="page-top" tabIndex={-1} className="sr-only outline-none">
+          Top of page
+        </div>
+        <div
+          id="dock-scroll-sentinel"
+          aria-hidden="true"
+          className="pointer-events-none absolute top-0 left-0 h-[300px] w-px"
+        />
         <CartProvider>
           <ScrollToTopOnLoad />
           <Header />
           <main className="flex-1 pb-20 md:pb-0">{children}</main>
           <Footer />
           <MobileBottomNav />
-          <BackToTop />
+          <FloatingContactDock />
           <SocialProofToast />
           <CartDrawerShell />
         </CartProvider>

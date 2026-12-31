@@ -143,3 +143,48 @@ export function trackAiReferralIfPresent(): void {
     win.gtag('event', 'ai_search_referral', params)
   }
 }
+
+export interface ContactClickParams {
+  channel: 'whatsapp' | 'telegram'
+  location: string
+  product_id?: string
+  category?: string
+  page_type?: string
+}
+
+/**
+ * Tracks a contact icon/button click. Never records phone numbers,
+ * Telegram usernames, or message contents containing customer data.
+ */
+export function trackContactClick(params: ContactClickParams): void {
+  if (typeof window === 'undefined') return
+
+  const cleanParams: Record<string, string | undefined> = {
+    channel: params.channel,
+    location: params.location,
+    ...(params.product_id ? { product_id: params.product_id } : {}),
+    ...(params.category ? { category: params.category } : {}),
+    ...(params.page_type ? { page_type: params.page_type } : {}),
+  }
+
+  const payload = {
+    event: 'contact_click',
+    ...cleanParams,
+    timestamp: new Date().toISOString(),
+  }
+
+  const win = window as unknown as {
+    dataLayer?: Record<string, unknown>[]
+    gtag?: (cmd: string, name: string, args: Record<string, unknown>) => void
+  }
+
+  if (Array.isArray(win.dataLayer)) {
+    win.dataLayer.push(payload)
+  }
+
+  if (typeof win.gtag === 'function') {
+    win.gtag('event', 'contact_click', cleanParams)
+  }
+
+  window.dispatchEvent(new CustomEvent('pharmaqo:analytics', { detail: payload }))
+}

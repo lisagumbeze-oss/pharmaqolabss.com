@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { brand } from '@/lib/brand'
+import ContactChannelButtons from '@/components/contact-channel-buttons'
 
 export default function NotFound() {
   return (
@@ -35,6 +36,17 @@ export default function NotFound() {
           >
             Lab Test Results
           </Link>
+        </div>
+
+        <div className="pt-4 border-t border-[#E3E1DA] w-full flex flex-col items-center gap-3">
+          <p className="text-xs text-[#5B6470]">Need help finding a product or batch report?</p>
+          <ContactChannelButtons
+            variant="buttons"
+            location="not_found"
+            pageType="404"
+            linkParams={{ context: 'general', path: '/404', pageTitle: 'Page Not Found' }}
+            className="justify-center"
+          />
         </div>
       </div>
     </div>

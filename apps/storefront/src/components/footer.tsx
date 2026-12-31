@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { brand } from '@/lib/brand'
+import ContactChannelButtons from '@/components/contact-channel-buttons'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -34,6 +35,13 @@ export default function Footer() {
             >
               {brand.support.email}
             </a>
+            <ContactChannelButtons
+              variant="footer"
+              location="footer"
+              pageType="footer"
+              linkParams={{ context: 'general', path: '/', pageTitle: `${brand.name} Labs USA` }}
+              className="pt-1"
+            />
           </div>
 
           {/* Shop */}
@@ -142,16 +150,7 @@ export default function Footer() {
           </p>
           <div className="flex flex-wrap gap-4 justify-between items-center text-[11px]">
             <span>
-              © {currentYear} {brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA ·{' '}
-              <a
-                href={`https://wa.me/${brand.support.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:text-white transition-colors"
-              >
-                Chat on WhatsApp
-              </a>
-              .
+              © {currentYear} {brand.legalName} · 1209 Orange Street, Wilmington, DE 19801, USA.
             </span>
             <div className="flex gap-5">
               <Link href="/terms" className="hover:text-white transition-colors">

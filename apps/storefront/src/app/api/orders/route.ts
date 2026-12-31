@@ -171,8 +171,13 @@ export async function POST(req: Request) {
     }
 
     const notified = await notifyOrderParties(result.order)
+    const { signContactOrderToken } = await import('@/lib/contact-order-token')
+    const contactOrderToken = signContactOrderToken(
+      result.order.reference,
+      result.order.paymentMethod,
+    )
 
-    return NextResponse.json({ order: result.order, notified })
+    return NextResponse.json({ order: result.order, notified, contactOrderToken })
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : 'Order validation failed'
     return NextResponse.json({ error: message }, { status: 400 })
