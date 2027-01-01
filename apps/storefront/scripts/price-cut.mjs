@@ -131,14 +131,26 @@ function roundPriceWithGuardrails(originalMinor, targetPercent, config) {
   return { newPriceMinor: candidate, effectivePercent }
 }
 
+function getArgValue(args, prefix) {
+  const match = args.find((a) => a.startsWith(prefix))
+  return match ? match.slice(prefix.length).trim() : ''
+}
+
+function getAdjustmentsPath(roundTag) {
+  return roundTag ? path.join(SEO_DIR, `price-adjustments-${roundTag}.json`) : ADJUSTMENTS_PATH
+}
+
 function buildPlan(config, catalog, existingAdjustments) {
   const excludedCategories = new Set((config.excludeCategories || []).map((s) => s.toLowerCase()))
   const excludedProducts = new Set((config.excludeProducts || []).map((s) => s.toLowerCase()))
 
-  // Map previously recorded original prices for idempotency
+  // Only treat as already adjusted if the existing adjustment record matches the CURRENT seed
+  const sameSeedApplied =
+    existingAdjustments && existingAdjustments.seedId === config.seed ? existingAdjustments : null
+  const sameSeedAdjustmentId = sameSeedApplied?.adjustmentId || null
   const priorOriginalBySlug = new Map()
-  if (existingAdjustments && Array.isArray(existingAdjustments.items)) {
-    for (const item of existingAdjustments.items) {
+  if (sameSeedApplied && Array.isArray(sameSeedApplied.items)) {
+    for (const item of sameSeedApplied.items) {
       if (item.productId && typeof item.originalPrice === 'number') {
         priorOriginalBySlug.set(item.productId, item.originalPrice)
       }
@@ -151,10 +163,12 @@ function buildPlan(config, catalog, existingAdjustments) {
     const category = p.category_breadcrumb?.[0] || 'Uncategorized'
     const catSlug = category.toLowerCase().replace(/[^a-z0-9]+/g, '-')
     const currentMinor = p.price_usd ?? p.price_gbp
-    const originalMinor =
-      typeof p.original_price_usd === 'number'
-        ? p.original_price_usd
-        : (priorOriginalBySlug.get(slug) ?? currentMinor)
+    const isAlreadyAdjustedForSeed = Boolean(
+      sameSeedAdjustmentId && p.priceAdjustmentId === sameSeedAdjustmentId,
+    )
+    const originalMinor = isAlreadyAdjustedForSeed
+      ? (priorOriginalBySlug.get(slug) ?? p.original_price_usd ?? currentMinor)
+      : currentMinor
 
     const flags = []
     if (!originalMinor || originalMinor <= 0) flags.push('invalid_price')
@@ -164,7 +178,7 @@ function buildPlan(config, catalog, existingAdjustments) {
     if (excludedProducts.has(slug.toLowerCase())) {
       flags.push('excluded_product')
     }
-    if (p.priceAdjustmentId) {
+    if (isAlreadyAdjustedForSeed) {
       flags.push('already_adjusted')
     }
 
@@ -212,7 +226,7 @@ function buildPlan(config, catalog, existingAdjustments) {
       targetPercent,
       newMinor: newPriceMinor,
       effectivePercent,
-      status: p.priceAdjustmentId ? 'already_adjusted' : 'changed',
+      status: isAlreadyAdjustedForSeed ? 'already_adjusted' : 'changed',
       flags,
     })
   }
@@ -272,16 +286,20 @@ function escapeCsv(val) {
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s
 }
 
-function runPreview() {
+function runPreview(args = []) {
   const config = readJson(CONFIG_PATH)
   const catalog = readJson(STOREFRONT_CATALOG_PATH)
-  const existingAdjustments = fs.existsSync(ADJUSTMENTS_PATH) ? readJson(ADJUSTMENTS_PATH) : null
+  const roundTag = getArgValue(args, '--round=')
+  const dateArg = getArgValue(args, '--date=')
+  const adjustmentsPath = getAdjustmentsPath(roundTag)
+  const existingAdjustments = fs.existsSync(adjustmentsPath) ? readJson(adjustmentsPath) : null
 
   const rows = buildPlan(config, catalog, existingAdjustments)
   const stats = summarize(rows)
-  const dateStr = new Date().toISOString().slice(0, 10)
+  const dateStr = dateArg || new Date().toISOString().slice(0, 10)
+  const previewSuffix = roundTag ? `${roundTag}-${dateStr}` : dateStr
 
-  const csvPath = path.join(SEO_DIR, `price-cut-preview-${dateStr}.csv`)
+  const csvPath = path.join(SEO_DIR, `price-cut-preview-${previewSuffix}.csv`)
   const header = [
     'slug',
     'title',
@@ -314,7 +332,7 @@ function runPreview() {
 
   fs.writeFileSync(csvPath, [header, ...lines].join('\n') + '\n', 'utf8')
 
-  const htmlPath = path.join(SEO_DIR, `price-cut-preview-${dateStr}.html`)
+  const htmlPath = path.join(SEO_DIR, `price-cut-preview-${previewSuffix}.html`)
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -375,24 +393,37 @@ function runApply(args, requireConfirm = true) {
   const config = readJson(CONFIG_PATH)
   const storefrontCatalog = readJson(STOREFRONT_CATALOG_PATH)
   const backendCatalog = fs.existsSync(BACKEND_CATALOG_PATH) ? readJson(BACKEND_CATALOG_PATH) : null
-  const existingAdjustments = fs.existsSync(ADJUSTMENTS_PATH) ? readJson(ADJUSTMENTS_PATH) : null
+  const roundTag = getArgValue(args, '--round=')
+  const dateArg = getArgValue(args, '--date=')
+  const adjustmentsPath = getAdjustmentsPath(roundTag)
+  const existingAdjustments = fs.existsSync(adjustmentsPath) ? readJson(adjustmentsPath) : null
 
-  const alreadyApplied = storefrontCatalog.products.every((p) => Boolean(p.priceAdjustmentId))
+  const sameSeedAdjustmentId =
+    existingAdjustments && existingAdjustments.seedId === config.seed
+      ? existingAdjustments.adjustmentId
+      : null
+  const alreadyApplied =
+    Boolean(sameSeedAdjustmentId) &&
+    storefrontCatalog.products.every((p) => p.priceAdjustmentId === sameSeedAdjustmentId)
   if (alreadyApplied) {
     console.log(
-      'Idempotent no-op: all products are already adjusted under existing priceAdjustmentId.',
+      `Idempotent no-op: all products are already adjusted under seed ${config.seed} (${sameSeedAdjustmentId}).`,
     )
     return
   }
 
-  const timestamp = new Date().toISOString().replace(/[:.]/g, '-')
-  const adjustmentId = `adj-${timestamp}`
-  const backupPath = path.join(SEO_DIR, `price-backup-${timestamp}.json`)
+  const nowIso = new Date().toISOString()
+  const timestamp = nowIso.replace(/[:.]/g, '-')
+  const dateStr = dateArg || nowIso.slice(0, 10)
+  const adjustmentId = roundTag ? `adj-${roundTag}-${dateStr}` : `adj-${timestamp}`
+  const backupPath = roundTag
+    ? path.join(SEO_DIR, `price-backup-${roundTag}-${dateStr}.json`)
+    : path.join(SEO_DIR, `price-backup-${timestamp}.json`)
 
   // Phase 4 Step 1: Full backup before any mutation
   writeJson(backupPath, {
     adjustmentId,
-    createdAt: new Date().toISOString(),
+    createdAt: nowIso,
     seed: config.seed,
     mode: config.mode,
     products: storefrontCatalog.products.map((p) => ({
@@ -429,7 +460,7 @@ function runApply(args, requireConfirm = true) {
 
   const adjustmentsRecord = {
     adjustmentId,
-    appliedAt: new Date().toISOString(),
+    appliedAt: nowIso,
     mode: config.mode,
     seedId: config.seed,
     backupPath,
@@ -442,20 +473,20 @@ function runApply(args, requireConfirm = true) {
       percent: r.targetPercent,
       newPrice: r.newMinor,
       effectivePercent: r.effectivePercent,
-      appliedAt: new Date().toISOString(),
+      appliedAt: nowIso,
       mode: config.mode,
       seedId: config.seed,
       status: r.status,
     })),
   }
-  writeJson(ADJUSTMENTS_PATH, adjustmentsRecord)
+  writeJson(adjustmentsPath, adjustmentsRecord)
 
   console.log(
     JSON.stringify(
       {
         adjustmentId,
         backupPath,
-        adjustmentsPath: ADJUSTMENTS_PATH,
+        adjustmentsPath,
         stats: summarize(rows),
       },
       null,
@@ -538,7 +569,7 @@ function runRollback(args) {
 
 const [, , cmd = '--dry-run', ...rest] = process.argv
 if (cmd === '--dry-run' || cmd === 'preview') {
-  runPreview()
+  runPreview(rest)
 } else if (cmd === '--apply') {
   runApply(rest, false)
 } else if (cmd === 'apply') {
