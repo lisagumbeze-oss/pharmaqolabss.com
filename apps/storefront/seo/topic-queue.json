@@ -2,7 +2,7 @@
   "version": 1,
   "mode": "provided",
   "keywordsHash": "e52166e0bc3c9ba5",
-  "updatedAt": "2026-12-31T20:50:58.522Z",
+  "updatedAt": "2027-01-01T20:56:03.735Z",
   "topics": [
     {
       "id": "topic_pharmaqo_commercial",
@@ -319,10 +319,14 @@
       ],
       "targetPage": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2027-01-01",
       "week": 3,
-      "url": null
+      "url": "/blog/pharmaqo-test-c-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "gateResult": "passed",
+      "quarantineReasons": [],
+      "publishedAt": "2027-01-01T20:55:55.941Z",
+      "wordCount": 783
     },
     {
       "id": "topic_pharmaqo-usa-shop_commercial",

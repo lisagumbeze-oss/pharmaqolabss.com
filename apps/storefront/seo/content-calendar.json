@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:50:58.524Z",
+  "updatedAt": "2027-01-01T20:56:03.750Z",
   "enabled": true,
   "requireApproval": false,
   "postsPerWeek": 3,
@@ -8,8 +8,8 @@
   "timezone": "America/New_York",
   "summary": {
     "total": 48,
-    "published": 11,
-    "scheduled": 37,
+    "published": 12,
+    "scheduled": 36,
     "quarantined": 0,
     "needsRefresh": 0
   },
@@ -231,10 +231,10 @@
       "contentType": "comparison-faq",
       "workingTitle": "Pharmaqo Test C USA Guide: Retail vs Bulk Pricing, Shipping & FAQ",
       "targetPage": "/product/testosterone-c-200mg-pharmaqo-labs-amps",
-      "status": "scheduled",
-      "url": null,
-      "wordCount": null,
-      "gateResult": null,
+      "status": "published",
+      "url": "/blog/pharmaqo-test-c-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "wordCount": 783,
+      "gateResult": "passed",
       "quarantineReasons": [],
       "promotionChecklist": [
         "Share guide in weekly newsletter",

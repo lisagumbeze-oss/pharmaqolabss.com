@@ -191,6 +191,11 @@
       "domain": "www.fda.gov"
     }
   ],
-  "reciprocalLinks": [],
+  "reciprocalLinks": [
+    {
+      "href": "/blog/pharmaqo-test-c-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "anchor": "Pharmaqo Test C USA Guide: Retail vs Bulk Pricing, Shipping & FAQ"
+    }
+  ],
   "claimsToVerify": []
 }

@@ -1,9 +1,9 @@
 # Pharmaqo Auto Blog — 12-Week Content Calendar
 
-- **Updated:** 2026-12-31T20:50:58.524Z
+- **Updated:** 2027-01-01T20:56:03.750Z
 - **Cadence:** 3 posts/week (Monday, Wednesday, Friday at 09:00 America/New_York)
 - **Automation Enabled:** `true` | **Require Approval:** `false`
-- **Totals:** 48 topics (11 published, 37 scheduled, 0 quarantined)
+- **Totals:** 48 topics (12 published, 36 scheduled, 0 quarantined)
 
 | Week | Publish Date | Status      | Type           | Primary Keyword         | Working Title                                                                                                                                      | Target Page                                        |
 | ---: | ------------ | ----------- | -------------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
@@ -18,7 +18,7 @@
 |   W2 | 2026-12-25   | `published` | comparison-faq | is Pharmaqo Labs legit  | [Is Pharmaqo Labs legit? USA Pricing, Shipping & FAQ](/blog/is-pharmaqo-labs-legit-usa-pricing-shipping-faq)                                       | `/batch-results`                                   |
 |   W3 | 2026-12-28   | `published` | buying-guide   | Pharmaqo Test C         | [Pharmaqo Test C: USA Catalog Specs, Lab Verification & Bulk Pricing](/blog/pharmaqo-test-c-usa-catalog-specs-lab-verification-bulk-pricing)       | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
 |   W3 | 2026-12-30   | `published` | how-to-verify  | Pharmaqo Test C         | [How to Verify Pharmaqo Test C Batch Reports & Authenticity in the USA](/blog/how-to-verify-pharmaqo-test-c-batch-reports-authenticity-in-the-usa) | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
-|   W3 | 2027-01-01   | `scheduled` | comparison-faq | Pharmaqo Test C         | Pharmaqo Test C USA Guide: Retail vs Bulk Pricing, Shipping & FAQ                                                                                  | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
+|   W3 | 2027-01-01   | `published` | comparison-faq | Pharmaqo Test C         | [Pharmaqo Test C USA Guide: Retail vs Bulk Pricing, Shipping & FAQ](/blog/pharmaqo-test-c-usa-guide-retail-vs-bulk-pricing-shipping-faq)           | `/product/testosterone-c-200mg-pharmaqo-labs-amps` |
 |   W4 | 2027-01-04   | `scheduled` | buying-guide   | Pharmaqo USA shop       | Pharmaqo USA shop: Catalog Specs, Lab Verification & Bulk Pricing                                                                                  | `/shop`                                            |
 |   W4 | 2027-01-06   | `scheduled` | how-to-verify  | Pharmaqo USA shop       | How to Verify Pharmaqo USA shop Batch Reports & Authenticity                                                                                       | `/shop`                                            |
 |   W4 | 2027-01-08   | `scheduled` | comparison-faq | Pharmaqo USA shop       | Pharmaqo USA shop Guide: Retail vs Bulk Pricing, Shipping & FAQ                                                                                    | `/shop`                                            |

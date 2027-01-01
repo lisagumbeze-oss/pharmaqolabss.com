@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:38:19.678Z",
+  "updatedAt": "2027-01-01T20:54:57.999Z",
   "images": [
     {
       "slug": "pharmaqo-uk-catalog-specs-lab-verification-bulk-pricing",
@@ -570,6 +570,16 @@
       "generator": "branded-svg-fallback",
       "aiGenerated": false,
       "date": "2026-12-30"
+    },
+    {
+      "slug": "pharmaqo-test-c-usa-guide-retail-vs-bulk-pricing-shipping-faq",
+      "src": "/images/blog/pharmaqo-test-c-usa-guide-retail-vs-bulk-pricing-shipping-faq-featured.svg",
+      "width": 1200,
+      "height": 630,
+      "alt": "Editorial laboratory visual for Pharmaqo Test C USA Guide: Retail vs Bulk Pricing, Shipping & FAQ",
+      "generator": "branded-svg-fallback",
+      "aiGenerated": false,
+      "date": "2027-01-01"
     }
   ]
 }
