@@ -24,14 +24,14 @@ export async function GET() {
   if (!config.enabled) {
     return NextResponse.json(
       { enabled: false, mode: 'off', items: [] },
-      { headers: { 'Cache-Control': 'public, max-age=60, s-maxage=180' } },
+      { headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' } },
     )
   }
 
   const now = Date.now()
   if (cachedPayload && cachedPayload.expiresAt > now) {
     return NextResponse.json(cachedPayload.data, {
-      headers: { 'Cache-Control': 'public, max-age=60, s-maxage=180' },
+      headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' },
     })
   }
 
@@ -45,13 +45,13 @@ export async function GET() {
     }
     cachedPayload = { expiresAt: now + CACHE_TTL_MS, data }
     return NextResponse.json(data, {
-      headers: { 'Cache-Control': 'public, max-age=60, s-maxage=180' },
+      headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' },
     })
   } catch {
     const fallback = buildSanitizedSocialProofNotices([], config, now)
     return NextResponse.json(
       { enabled: fallback.mode !== 'off', mode: fallback.mode, items: fallback.items },
-      { headers: { 'Cache-Control': 'public, max-age=60, s-maxage=180' } },
+      { headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' } },
     )
   }
 }

@@ -5,7 +5,7 @@ import { buildBreadcrumbSchema, buildCollectionSchema, buildPageMetadata } from 
 import JsonLd from '@/components/json-ld'
 import QuickAnswer from '@/components/quick-answer'
 
-export const dynamic = 'force-dynamic'
+export const revalidate = 300
 
 const BLOG_TITLE = 'Pharmaqo USA Guides & Lab Verification Journal'
 const BLOG_DESC =

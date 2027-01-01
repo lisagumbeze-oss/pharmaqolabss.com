@@ -14,6 +14,8 @@ import ProductCard from '@/components/product-card'
 import PromoCountdown from '@/components/promo-countdown'
 import JsonLd from '@/components/json-ld'
 
+export const revalidate = 300
+
 const promoRaw = getSeasonalPromoRaw()
 
 export async function generateMetadata(): Promise<Metadata> {
