@@ -1403,9 +1403,9 @@
       "slug": "tri-tren-400-pharmaqo-labs",
       "url": "https://pharmaqolabss.com/product/tri-tren-400-pharmaqo-labs",
       "title": "Tri-Tren 400 – Pharmaqo Labs",
-      "price_gbp": 7808,
-      "price_usd": 7808,
-      "price_raw": "$78.08",
+      "price_gbp": 6832,
+      "price_usd": 6832,
+      "price_raw": "$68.32",
       "thumbnail": "/images/products/tri-tren-400-pharmaqo-labs.jpg",
       "images": ["/images/products/tri-tren-400-pharmaqo-labs.jpg"],
       "source_id": "976-400",
@@ -1442,7 +1442,9 @@
         "masteron-e-200-pharmaqo-labs",
         "trenabolone-ace-pharmaqo-labs"
       ],
-      "scraped_at": "2026-12-25T16:20:00.000Z"
+      "scraped_at": "2026-12-25T16:20:00.000Z",
+      "original_price_usd": 7808,
+      "priceAdjustmentId": "adj-2027-01-01T15-25-36-118Z"
     },
     {
       "slug": "proviron-pharmaqo-labs-50tab-25mg",

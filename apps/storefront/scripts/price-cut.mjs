@@ -366,8 +366,8 @@ function runPreview() {
   console.log(JSON.stringify({ csvPath, htmlPath, stats }, null, 2))
 }
 
-function runApply(args) {
-  if (!args.includes('--confirm')) {
+function runApply(args, requireConfirm = true) {
+  if (requireConfirm && !args.includes('--confirm')) {
     console.error('Refusing to apply without --confirm flag. Run preview first and confirm.')
     process.exit(1)
   }
@@ -466,18 +466,24 @@ function runApply(args) {
 
 function runRollback(args) {
   const targetId = args[0]
-  const backups = fs
-    .readdirSync(SEO_DIR)
-    .filter((f) => f.startsWith('price-backup-') && f.endsWith('.json'))
-    .sort()
-    .reverse()
-
   let backupFile = null
-  for (const file of backups) {
-    const data = readJson(path.join(SEO_DIR, file))
-    if (!targetId || data.adjustmentId === targetId) {
-      backupFile = { file, data }
-      break
+  if (targetId && fs.existsSync(targetId)) {
+    backupFile = { file: path.basename(targetId), data: readJson(targetId) }
+  } else if (targetId && fs.existsSync(path.join(SEO_DIR, targetId))) {
+    backupFile = { file: targetId, data: readJson(path.join(SEO_DIR, targetId)) }
+  } else {
+    const backups = fs
+      .readdirSync(SEO_DIR)
+      .filter((f) => f.startsWith('price-backup-') && f.endsWith('.json'))
+      .sort()
+      .reverse()
+
+    for (const file of backups) {
+      const data = readJson(path.join(SEO_DIR, file))
+      if (!targetId || data.adjustmentId === targetId) {
+        backupFile = { file, data }
+        break
+      }
     }
   }
 
@@ -530,14 +536,18 @@ function runRollback(args) {
   )
 }
 
-const [, , cmd = 'preview', ...rest] = process.argv
-if (cmd === 'preview') {
+const [, , cmd = '--dry-run', ...rest] = process.argv
+if (cmd === '--dry-run' || cmd === 'preview') {
   runPreview()
+} else if (cmd === '--apply') {
+  runApply(rest, false)
 } else if (cmd === 'apply') {
-  runApply(rest)
-} else if (cmd === 'rollback') {
+  runApply(rest, true)
+} else if (cmd === '--rollback' || cmd === 'rollback') {
   runRollback(rest)
 } else {
-  console.error(`Unknown command: ${cmd}. Use preview | apply --confirm | rollback [adjustmentId]`)
+  console.error(
+    `Unknown command: ${cmd}. Use --dry-run | --apply | --rollback <backupFile> (or preview | apply --confirm | rollback [adjustmentId])`,
+  )
   process.exit(1)
 }

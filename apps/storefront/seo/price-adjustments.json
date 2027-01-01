@@ -1,12 +1,12 @@
 {
-  "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
-  "appliedAt": "2026-12-21T11:33:01.922Z",
+  "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
+  "appliedAt": "2027-01-01T15:25:36.162Z",
   "mode": "permanent",
   "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-  "backupPath": "D:\\PROJECTS\\Home\\pharmaqolabss.com\\apps\\storefront\\seo\\price-backup-2026-12-21T11-33-01-901Z.json",
+  "backupPath": "D:\\PROJECTS\\Home\\pharmaqolabss.com\\apps\\storefront\\seo\\price-backup-2027-01-01T15-25-36-118Z.json",
   "items": [
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testosterone-e-300-test-e-pharmaqo-labs",
       "variantId": "testosterone-e-300-test-e-pharmaqo-labs",
       "currency": "USD",
@@ -14,13 +14,13 @@
       "percent": 12,
       "newPrice": 4693,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "anavar-10mg-pharmaqo-labs",
       "variantId": "anavar-10mg-pharmaqo-labs",
       "currency": "USD",
@@ -28,13 +28,13 @@
       "percent": 12.5,
       "newPrice": 5222,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "anavar-50mg-pharmaqo-labs",
       "variantId": "anavar-50mg-pharmaqo-labs",
       "currency": "USD",
@@ -42,13 +42,13 @@
       "percent": 12.5,
       "newPrice": 9101,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "tri-ester-test-400-pharmaqo-labs",
       "variantId": "tri-ester-test-400-pharmaqo-labs",
       "currency": "USD",
@@ -56,13 +56,13 @@
       "percent": 13,
       "newPrice": 4861,
       "effectivePercent": 12.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "supersus-400-pharmaqo-labs",
       "variantId": "supersus-400-pharmaqo-labs",
       "currency": "USD",
@@ -70,13 +70,13 @@
       "percent": 14.5,
       "newPrice": 4767,
       "effectivePercent": 14.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "masteron-e-200-pharmaqo-labs",
       "variantId": "masteron-e-200-pharmaqo-labs",
       "currency": "USD",
@@ -84,13 +84,13 @@
       "percent": 13,
       "newPrice": 6618,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "clenbuterol-pharmaqo-labs",
       "variantId": "clenbuterol-pharmaqo-labs",
       "currency": "USD",
@@ -98,13 +98,13 @@
       "percent": 11.5,
       "newPrice": 3652,
       "effectivePercent": 11.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenabolone-ace-pharmaqo-labs",
       "variantId": "trenabolone-ace-pharmaqo-labs",
       "currency": "USD",
@@ -112,13 +112,13 @@
       "percent": 12,
       "newPrice": 4906,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "dianabol-10mg-pharmaqo-labs",
       "variantId": "dianabol-10mg-pharmaqo-labs",
       "currency": "USD",
@@ -126,13 +126,13 @@
       "percent": 12.5,
       "newPrice": 3666,
       "effectivePercent": 12.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testex-c-200-pharmaqo-labs",
       "variantId": "testex-c-200-pharmaqo-labs",
       "currency": "USD",
@@ -140,13 +140,13 @@
       "percent": 11,
       "newPrice": 4397,
       "effectivePercent": 10.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "tamoxifen-nolvadex-20mg-pharmaqo-labs",
       "variantId": "tamoxifen-nolvadex-20mg-pharmaqo-labs",
       "currency": "USD",
@@ -154,13 +154,13 @@
       "percent": 13,
       "newPrice": 3856,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "sustanon-250-pharmaqo-labs",
       "variantId": "sustanon-250-pharmaqo-labs",
       "currency": "USD",
@@ -168,13 +168,13 @@
       "percent": 12,
       "newPrice": 4347,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "superbolan-400-pharmaqo-labs",
       "variantId": "superbolan-400-pharmaqo-labs",
       "currency": "USD",
@@ -182,13 +182,13 @@
       "percent": 10.5,
       "newPrice": 6808,
       "effectivePercent": 10.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "pct-tabs-pharmaqo-labs-60tab100mg",
       "variantId": "pct-tabs-pharmaqo-labs-60tab100mg",
       "currency": "USD",
@@ -196,13 +196,13 @@
       "percent": 13.5,
       "newPrice": 5811,
       "effectivePercent": 13.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenbolone-e-200-pharmaqo-labs",
       "variantId": "trenbolone-e-200-pharmaqo-labs",
       "currency": "USD",
@@ -210,13 +210,13 @@
       "percent": 13.5,
       "newPrice": 6141,
       "effectivePercent": 13.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "boldenone-300-pharmaqo-labs",
       "variantId": "boldenone-300-pharmaqo-labs",
       "currency": "USD",
@@ -224,13 +224,13 @@
       "percent": 13.5,
       "newPrice": 4603,
       "effectivePercent": 13.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "winstrol-50mg-pharmaqo-labs",
       "variantId": "winstrol-50mg-pharmaqo-labs",
       "currency": "USD",
@@ -238,13 +238,13 @@
       "percent": 11,
       "newPrice": 6782,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "arimidex-1mg-pharmaqo-labs",
       "variantId": "arimidex-1mg-pharmaqo-labs",
       "currency": "USD",
@@ -252,13 +252,13 @@
       "percent": 10.5,
       "newPrice": 4988,
       "effectivePercent": 10.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "nandrodec-300-pharmaqo-labs",
       "variantId": "nandrodec-300-pharmaqo-labs",
       "currency": "USD",
@@ -266,13 +266,13 @@
       "percent": 11.5,
       "newPrice": 4934,
       "effectivePercent": 11.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "hcg-5000iu-pharmaqo-labs",
       "variantId": "hcg-5000iu-pharmaqo-labs",
       "currency": "USD",
@@ -280,13 +280,13 @@
       "percent": 13.5,
       "newPrice": 4822,
       "effectivePercent": 13.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "winstrol-10mg-pharmaqo-labs",
       "variantId": "winstrol-10mg-pharmaqo-labs",
       "currency": "USD",
@@ -294,13 +294,13 @@
       "percent": 11,
       "newPrice": 3831,
       "effectivePercent": 11.01,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "qomatropin-hgh-100iu-pharmaqo-labs",
       "variantId": "qomatropin-hgh-100iu-pharmaqo-labs",
       "currency": "USD",
@@ -308,13 +308,13 @@
       "percent": 10,
       "newPrice": 22288,
       "effectivePercent": 10,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "anadrol-50mg-pharmaqo-labs",
       "variantId": "anadrol-50mg-pharmaqo-labs",
       "currency": "USD",
@@ -322,13 +322,13 @@
       "percent": 10,
       "newPrice": 5943,
       "effectivePercent": 10.01,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenbolone-hexy-pharmaqo-labs",
       "variantId": "trenbolone-hexy-pharmaqo-labs",
       "currency": "USD",
@@ -336,13 +336,13 @@
       "percent": 11,
       "newPrice": 6770,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "rad-140-20mg-pharmaqo-labs",
       "variantId": "rad-140-20mg-pharmaqo-labs",
       "currency": "USD",
@@ -350,13 +350,13 @@
       "percent": 11,
       "newPrice": 9935,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "superdrol-25-pharmaqo-labs",
       "variantId": "superdrol-25-pharmaqo-labs",
       "currency": "USD",
@@ -364,13 +364,13 @@
       "percent": 12.5,
       "newPrice": 7877,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "turinabol-10mg-pharmaqo-labs",
       "variantId": "turinabol-10mg-pharmaqo-labs",
       "currency": "USD",
@@ -378,13 +378,13 @@
       "percent": 12,
       "newPrice": 5465,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "tri-tren-pharmaqo-labs",
       "variantId": "tri-tren-pharmaqo-labs",
       "currency": "USD",
@@ -392,13 +392,27 @@
       "percent": 10.5,
       "newPrice": 6808,
       "effectivePercent": 10.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
+      "mode": "permanent",
+      "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
+      "status": "already_adjusted"
+    },
+    {
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
+      "productId": "tri-tren-400-pharmaqo-labs",
+      "variantId": "tri-tren-400-pharmaqo-labs",
+      "currency": "USD",
+      "originalPrice": 7808,
+      "percent": 12.5,
+      "newPrice": 6832,
+      "effectivePercent": 12.5,
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
       "status": "changed"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "proviron-pharmaqo-labs-50tab-25mg",
       "variantId": "proviron-pharmaqo-labs-50tab-25mg",
       "currency": "USD",
@@ -406,13 +420,13 @@
       "percent": 13.5,
       "newPrice": 4273,
       "effectivePercent": 13.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "igf1-des-1-3-pharmaqo-labs",
       "variantId": "igf1-des-1-3-pharmaqo-labs",
       "currency": "USD",
@@ -420,13 +434,13 @@
       "percent": 14,
       "newPrice": 4248,
       "effectivePercent": 14.01,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "semaglutide-5mg-pharmaqo",
       "variantId": "semaglutide-5mg-pharmaqo",
       "currency": "USD",
@@ -434,13 +448,13 @@
       "percent": 10,
       "newPrice": 9819,
       "effectivePercent": 10.01,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "igf1-lr3-pharmaqo-labs",
       "variantId": "igf1-lr3-pharmaqo-labs",
       "currency": "USD",
@@ -448,13 +462,13 @@
       "percent": 14,
       "newPrice": 21298,
       "effectivePercent": 14,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "oxydrol-pharmaqo-labs",
       "variantId": "oxydrol-pharmaqo-labs",
       "currency": "USD",
@@ -462,13 +476,13 @@
       "percent": 13.5,
       "newPrice": 4822,
       "effectivePercent": 13.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "buy-t3-pharmaqo-online-uk",
       "variantId": "buy-t3-pharmaqo-online-uk",
       "currency": "USD",
@@ -476,13 +490,13 @@
       "percent": 14,
       "newPrice": 4369,
       "effectivePercent": 14,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "bulking-tablets-stack-oral-only-pharmaqo-labs",
       "variantId": "bulking-tablets-stack-oral-only-pharmaqo-labs",
       "currency": "USD",
@@ -490,13 +504,13 @@
       "percent": 12,
       "newPrice": 12616,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "ment-50-pharmaqo-labs",
       "variantId": "ment-50-pharmaqo-labs",
       "currency": "USD",
@@ -504,13 +518,13 @@
       "percent": 10.5,
       "newPrice": 8626,
       "effectivePercent": 10.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "androbolan-400-pharmaqo-labs",
       "variantId": "androbolan-400-pharmaqo-labs",
       "currency": "USD",
@@ -518,13 +532,13 @@
       "percent": 11,
       "newPrice": 8579,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "mgf-pharmaqo-labs",
       "variantId": "mgf-pharmaqo-labs",
       "currency": "USD",
@@ -532,13 +546,13 @@
       "percent": 13,
       "newPrice": 4309,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "lgd-403-12mg-pharmaqo-labs",
       "variantId": "lgd-403-12mg-pharmaqo-labs",
       "currency": "USD",
@@ -546,13 +560,13 @@
       "percent": 13,
       "newPrice": 6013,
       "effectivePercent": 12.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenbolone-hex-100mg-pharmaqo-labs-amps",
       "variantId": "trenbolone-hex-100mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -560,13 +574,13 @@
       "percent": 11,
       "newPrice": 7789,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "fermaprovi-5mg-100-tabs-pharmaqo-labs",
       "variantId": "fermaprovi-5mg-100-tabs-pharmaqo-labs",
       "currency": "USD",
@@ -574,13 +588,13 @@
       "percent": 13,
       "newPrice": 4298,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "fermawin-2-5mg-100-tabs-pharmaqo-labs",
       "variantId": "fermawin-2-5mg-100-tabs-pharmaqo-labs",
       "currency": "USD",
@@ -588,13 +602,13 @@
       "percent": 12.5,
       "newPrice": 3545,
       "effectivePercent": 12.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "methyltrienolone-1mg-pharmaqo-labs",
       "variantId": "methyltrienolone-1mg-pharmaqo-labs",
       "currency": "USD",
@@ -602,13 +616,13 @@
       "percent": 14,
       "newPrice": 5341,
       "effectivePercent": 13.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "halotestin-pharmaqo-labs-10mg-60tabs",
       "variantId": "halotestin-pharmaqo-labs-10mg-60tabs",
       "currency": "USD",
@@ -616,13 +630,13 @@
       "percent": 14,
       "newPrice": 6542,
       "effectivePercent": 14,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "masteron-p-pharmaqo-labs",
       "variantId": "masteron-p-pharmaqo-labs",
       "currency": "USD",
@@ -630,13 +644,13 @@
       "percent": 14,
       "newPrice": 4358,
       "effectivePercent": 13.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills",
       "variantId": "dapoxetine-60mg-pharmaqo-labs-60mg-x-50-pills",
       "currency": "USD",
@@ -644,13 +658,13 @@
       "percent": 14.5,
       "newPrice": 5961,
       "effectivePercent": 14.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "cutting-stack-injectable-tablets-pharmaqo-labs",
       "variantId": "cutting-stack-injectable-tablets-pharmaqo-labs",
       "currency": "USD",
@@ -658,13 +672,13 @@
       "percent": 13,
       "newPrice": 25996,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "beginners-bulking-stack-injectable-tablets-pharmaqo-labs",
       "variantId": "beginners-bulking-stack-injectable-tablets-pharmaqo-labs",
       "currency": "USD",
@@ -672,13 +686,13 @@
       "percent": 12.5,
       "newPrice": 24523,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "weight-loss-tablets-stack-pharmaqo-labs",
       "variantId": "weight-loss-tablets-stack-pharmaqo-labs",
       "currency": "USD",
@@ -686,13 +700,13 @@
       "percent": 11,
       "newPrice": 17100,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "bulking-stack-injectable-tablets-pharmaqo-labs",
       "variantId": "bulking-stack-injectable-tablets-pharmaqo-labs",
       "currency": "USD",
@@ -700,13 +714,13 @@
       "percent": 14,
       "newPrice": 27160,
       "effectivePercent": 14,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "cutting-tablets-stack-oral-only-pharmaqo-labs",
       "variantId": "cutting-tablets-stack-oral-only-pharmaqo-labs",
       "currency": "USD",
@@ -714,13 +728,13 @@
       "percent": 10.5,
       "newPrice": 21195,
       "effectivePercent": 10.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "yk11-5mg-pharmaqo-labs",
       "variantId": "yk11-5mg-pharmaqo-labs",
       "currency": "USD",
@@ -728,13 +742,13 @@
       "percent": 14.5,
       "newPrice": 4224,
       "effectivePercent": 14.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "sr-9009-pharmaqo-labs",
       "variantId": "sr-9009-pharmaqo-labs",
       "currency": "USD",
@@ -742,13 +756,13 @@
       "percent": 13.5,
       "newPrice": 8459,
       "effectivePercent": 13.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "npp-pharmaqo-labs",
       "variantId": "npp-pharmaqo-labs",
       "currency": "USD",
@@ -756,13 +770,13 @@
       "percent": 10,
       "newPrice": 4446,
       "effectivePercent": 10,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
       "variantId": "beginners-cutting-stack-injectable-tablets-pharmaqo-labs",
       "currency": "USD",
@@ -770,13 +784,13 @@
       "percent": 13.5,
       "newPrice": 21122,
       "effectivePercent": 13.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testosterone-aq-50-pharmaqo-labs",
       "variantId": "testosterone-aq-50-pharmaqo-labs",
       "currency": "USD",
@@ -784,13 +798,13 @@
       "percent": 10.5,
       "newPrice": 4649,
       "effectivePercent": 10.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "caber-cabergoline-pharmaqo-labs-10tab1mg",
       "variantId": "caber-cabergoline-pharmaqo-labs-10tab1mg",
       "currency": "USD",
@@ -798,13 +812,13 @@
       "percent": 12,
       "newPrice": 8929,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "pharmaqo-labs-ultimate-precontest-stack",
       "variantId": "pharmaqo-labs-ultimate-precontest-stack",
       "currency": "USD",
@@ -812,13 +826,13 @@
       "percent": 10.5,
       "newPrice": 28416,
       "effectivePercent": 10.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "sarms-advanced-hardness-stack",
       "variantId": "sarms-advanced-hardness-stack",
       "currency": "USD",
@@ -826,13 +840,13 @@
       "percent": 11,
       "newPrice": 14694,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "primobolan-depot-pharmaqo-labs",
       "variantId": "primobolan-depot-pharmaqo-labs",
       "currency": "USD",
@@ -840,13 +854,13 @@
       "percent": 13,
       "newPrice": 6077,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "fastrip150-pharmaqo-labs",
       "variantId": "fastrip150-pharmaqo-labs",
       "currency": "USD",
@@ -854,13 +868,13 @@
       "percent": 13.5,
       "newPrice": 5372,
       "effectivePercent": 13.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "clomid-50mg-pharmaqo-labs",
       "variantId": "clomid-50mg-pharmaqo-labs",
       "currency": "USD",
@@ -868,13 +882,13 @@
       "percent": 11.5,
       "newPrice": 4597,
       "effectivePercent": 11.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trt-formula-pharmaqo-labs-200-5mg",
       "variantId": "trt-formula-pharmaqo-labs-200-5mg",
       "currency": "USD",
@@ -882,13 +896,13 @@
       "percent": 14.5,
       "newPrice": 4224,
       "effectivePercent": 14.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenbolone-aq-50-pharmaqo-labs",
       "variantId": "trenbolone-aq-50-pharmaqo-labs",
       "currency": "USD",
@@ -896,13 +910,13 @@
       "percent": 11,
       "newPrice": 5527,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
       "variantId": "dhb-1-testosterone-cypionate-test-cyp-dhb-pharmaqo-labs",
       "currency": "USD",
@@ -910,13 +924,13 @@
       "percent": 13,
       "newPrice": 5414,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "superdrol-10mg-100-tabs-pharmaqo-labs",
       "variantId": "superdrol-10mg-100-tabs-pharmaqo-labs",
       "currency": "USD",
@@ -924,13 +938,13 @@
       "percent": 12.5,
       "newPrice": 5989,
       "effectivePercent": 12.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "primobol-5mg-pharmaqo-labs",
       "variantId": "primobol-5mg-pharmaqo-labs",
       "currency": "USD",
@@ -938,13 +952,13 @@
       "percent": 11.5,
       "newPrice": 4821,
       "effectivePercent": 11.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
       "variantId": "masteron-drostanolone-propionate-100mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -952,13 +966,13 @@
       "percent": 12,
       "newPrice": 5588,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "mt-2-melanotan-10mg-pharmaqo-labs",
       "variantId": "mt-2-melanotan-10mg-pharmaqo-labs",
       "currency": "USD",
@@ -966,13 +980,13 @@
       "percent": 12,
       "newPrice": 4012,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "drostanolone-e-200mg-pharmaqo-labs-amps",
       "variantId": "drostanolone-e-200mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -980,13 +994,13 @@
       "percent": 12.5,
       "newPrice": 4656,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testoprop-100-pharmaqo-labs",
       "variantId": "testoprop-100-pharmaqo-labs",
       "currency": "USD",
@@ -994,13 +1008,13 @@
       "percent": 10.5,
       "newPrice": 3739,
       "effectivePercent": 10.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "eq-tren-400mg-pharmaqo-labs",
       "variantId": "eq-tren-400mg-pharmaqo-labs",
       "currency": "USD",
@@ -1008,13 +1022,13 @@
       "percent": 12,
       "newPrice": 6706,
       "effectivePercent": 11.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "mk677-25mg-pharmaqo-labs",
       "variantId": "mk677-25mg-pharmaqo-labs",
       "currency": "USD",
@@ -1022,13 +1036,13 @@
       "percent": 12.5,
       "newPrice": 8434,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "xxx-tabs-pharmaqo-labs",
       "variantId": "xxx-tabs-pharmaqo-labs",
       "currency": "USD",
@@ -1036,13 +1050,13 @@
       "percent": 11.5,
       "newPrice": 6069,
       "effectivePercent": 11.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "bpc-157-pharmaqo-labs-5mg",
       "variantId": "bpc-157-pharmaqo-labs-5mg",
       "currency": "USD",
@@ -1050,13 +1064,13 @@
       "percent": 11,
       "newPrice": 5527,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "drostanolone-e-100mg-pharmaqo",
       "variantId": "drostanolone-e-100mg-pharmaqo",
       "currency": "USD",
@@ -1064,13 +1078,13 @@
       "percent": 12.5,
       "newPrice": 5556,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "super-lean-tab-pharmaqo-labs-60tabs-100mg",
       "variantId": "super-lean-tab-pharmaqo-labs-60tabs-100mg",
       "currency": "USD",
@@ -1078,13 +1092,13 @@
       "percent": 10,
       "newPrice": 9134,
       "effectivePercent": 10,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "masteron-p-100-pharmaqo-labs",
       "variantId": "masteron-p-100-pharmaqo-labs",
       "currency": "USD",
@@ -1092,13 +1106,13 @@
       "percent": 14,
       "newPrice": 4358,
       "effectivePercent": 13.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenbolone-e-200mg-pharmaqo-labs-amps",
       "variantId": "trenbolone-e-200mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1106,13 +1120,13 @@
       "percent": 13.5,
       "newPrice": 7241,
       "effectivePercent": 13.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "nandrolone-d-300mg-pharmaqo-labs-amps",
       "variantId": "nandrolone-d-300mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1120,13 +1134,13 @@
       "percent": 12,
       "newPrice": 5465,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "ostarine-mk2866-pharmaqo-labs",
       "variantId": "ostarine-mk2866-pharmaqo-labs",
       "currency": "USD",
@@ -1134,13 +1148,13 @@
       "percent": 14.5,
       "newPrice": 5310,
       "effectivePercent": 14.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "winstrol-100-inject-pharmaqo-labs",
       "variantId": "winstrol-100-inject-pharmaqo-labs",
       "currency": "USD",
@@ -1148,13 +1162,13 @@
       "percent": 11,
       "newPrice": 4849,
       "effectivePercent": 10.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testosterone-c-200mg-pharmaqo-labs-amps",
       "variantId": "testosterone-c-200mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1162,13 +1176,13 @@
       "percent": 13.5,
       "newPrice": 5372,
       "effectivePercent": 13.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "eq-test-500mg-pharmaqo-labs",
       "variantId": "eq-test-500mg-pharmaqo-labs",
       "currency": "USD",
@@ -1176,13 +1190,13 @@
       "percent": 13,
       "newPrice": 8397,
       "effectivePercent": 13,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testosterone-p-100mg-pharmaqo-labs-amps",
       "variantId": "testosterone-p-100mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1190,13 +1204,13 @@
       "percent": 12.5,
       "newPrice": 3656,
       "effectivePercent": 12.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "tadalafil-pharmaqo-labs-50tab20mg",
       "variantId": "tadalafil-pharmaqo-labs-50tab20mg",
       "currency": "USD",
@@ -1204,13 +1218,13 @@
       "percent": 10.5,
       "newPrice": 5672,
       "effectivePercent": 10.49,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "dianabolan-50-pharmaqo-labs",
       "variantId": "dianabolan-50-pharmaqo-labs",
       "currency": "USD",
@@ -1218,13 +1232,13 @@
       "percent": 15,
       "newPrice": 4523,
       "effectivePercent": 15,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "ett-500-pharmaqo-labs",
       "variantId": "ett-500-pharmaqo-labs",
       "currency": "USD",
@@ -1232,13 +1246,13 @@
       "percent": 14.5,
       "newPrice": 6395,
       "effectivePercent": 14.51,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "gw-501516-cardarine-20mg-pharmaqo-labs",
       "variantId": "gw-501516-cardarine-20mg-pharmaqo-labs",
       "currency": "USD",
@@ -1246,13 +1260,13 @@
       "percent": 14,
       "newPrice": 6760,
       "effectivePercent": 14.01,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "trenbolone-acetate-100mg-pharmaqo-labs-amps",
       "variantId": "trenbolone-acetate-100mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1260,13 +1274,13 @@
       "percent": 12,
       "newPrice": 5353,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
       "variantId": "primobolan-methenolone-e-100mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1274,13 +1288,13 @@
       "percent": 12,
       "newPrice": 7814,
       "effectivePercent": 11.99,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "testosterone-e-300mg-pharmaqo-labs-amps",
       "variantId": "testosterone-e-300mg-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1288,13 +1302,13 @@
       "percent": 12,
       "newPrice": 6594,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "qomatropin-12mg-36iu-cartridge-pharmaqo-labs",
       "variantId": "qomatropin-12mg-36iu-cartridge-pharmaqo-labs",
       "currency": "USD",
@@ -1302,13 +1316,13 @@
       "percent": 10,
       "newPrice": 11316,
       "effectivePercent": 10,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "tb-500-pharmaqo-labs-10mg",
       "variantId": "tb-500-pharmaqo-labs-10mg",
       "currency": "USD",
@@ -1316,13 +1330,13 @@
       "percent": 12.5,
       "newPrice": 5434,
       "effectivePercent": 12.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "sustanon-250-pharmaqo-labs-amps",
       "variantId": "sustanon-250-pharmaqo-labs-amps",
       "currency": "USD",
@@ -1330,13 +1344,13 @@
       "percent": 12,
       "newPrice": 5018,
       "effectivePercent": 12,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "primobolan175-pharmaqo-labs",
       "variantId": "primobolan175-pharmaqo-labs",
       "currency": "USD",
@@ -1344,13 +1358,13 @@
       "percent": 15,
       "newPrice": 9489,
       "effectivePercent": 15,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "old-scool-cut-cycle",
       "variantId": "old-scool-cut-cycle",
       "currency": "USD",
@@ -1358,13 +1372,13 @@
       "percent": 11.5,
       "newPrice": 69460,
       "effectivePercent": 11.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "beginner-cut-cycle-pharmaqo-labs-transform-your-physique",
       "variantId": "beginner-cut-cycle-pharmaqo-labs-transform-your-physique",
       "currency": "USD",
@@ -1372,13 +1386,13 @@
       "percent": 13.5,
       "newPrice": 28672,
       "effectivePercent": 13.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "beginner-bulk-cycle",
       "variantId": "beginner-bulk-cycle",
       "currency": "USD",
@@ -1386,13 +1400,13 @@
       "percent": 11.5,
       "newPrice": 20456,
       "effectivePercent": 11.5,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "advanced-cut-cycle",
       "variantId": "advanced-cut-cycle",
       "currency": "USD",
@@ -1400,13 +1414,13 @@
       "percent": 11,
       "newPrice": 68044,
       "effectivePercent": 11,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     },
     {
-      "adjustmentId": "adj-2026-12-21T11-33-01-901Z",
+      "adjustmentId": "adj-2027-01-01T15-25-36-118Z",
       "productId": "advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast",
       "variantId": "advanced-bulk-cycle-pharmaqo-labs-build-muscle-fast",
       "currency": "USD",
@@ -1414,10 +1428,10 @@
       "percent": 15,
       "newPrice": 37999,
       "effectivePercent": 15,
-      "appliedAt": "2026-12-21T11:33:01.922Z",
+      "appliedAt": "2027-01-01T15:25:36.162Z",
       "mode": "permanent",
       "seedId": "7f3c9a12e84b05d62a91c4f03e8b7d15",
-      "status": "changed"
+      "status": "already_adjusted"
     }
   ]
 }
