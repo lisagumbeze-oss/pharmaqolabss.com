@@ -155,7 +155,6 @@ export function buildSanitizedSocialProofNotices(
         const prod =
           getProductByHandle(line.productId) || products.find((p) => p.id === line.productId)
         if (!prod) continue
-        if (prod.stock === 0) continue
         if (
           excludedProds.has(prod.id.toLowerCase()) ||
           excludedProds.has(prod.handle.toLowerCase())

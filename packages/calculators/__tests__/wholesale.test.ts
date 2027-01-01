@@ -258,11 +258,11 @@ describe('Wholesale Pricing Engine', () => {
       expect(result.subtotalMinor).toBe(8 * 2000)
     })
 
-    it('flags requested quantity exceeding stock', () => {
+    it('treats inventory as unlimited regardless of product stock', () => {
       const line = getLineTotal(prodWithStock, 30)
-      expect(line.stockValid).toBe(false)
-      expect(line.maxStock).toBe(25)
-      expect(line.stockMessage).toContain('25')
+      expect(line.stockValid).toBe(true)
+      expect(line.maxStock).toBeNull()
+      expect(line.stockMessage).toBeNull()
     })
   })
 })

@@ -46,10 +46,6 @@ export async function GET(req: Request) {
       warnings.push(`Removed unavailable product (${line.productId}).`)
       continue
     }
-    if (prod.stock === 0) {
-      warnings.push(`${prod.name} is currently out of stock.`)
-      continue
-    }
     restoredItems.push({
       productId: prod.id,
       variant: line.variant || 'Standard',
